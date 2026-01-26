@@ -38,7 +38,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## 5) Interview Template (Used)  
+## 5) Interview Template   
 **Goal:** Understand real behaviors and barriers in donating/reusing clothes in Bogotá.
 
 1. Tell me about the last time you got rid of clothes. What happened step-by-step?  
@@ -57,11 +57,10 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 # 6) Method 1 — What? How? Why? Who?  
 **Deliverable:** 4 insights per interview (4 different situations per interview).
 
-> Replace the placeholders with your interview findings and include 2–3 real quotes per interview.
 
 ---
 
-## Interview I1 — Code/Name: ____ | Profile: ____ | Date: ____  
+## Interview I1 — Name: ____ | Profile: ____ | Date: ____  
 ### Insight 1
 - **What?** __________________________________________  
 - **How?** __________________________________________  
@@ -93,7 +92,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## Interview I2 — Code/Name: ____ | Profile: ____ | Date: ____  
+## Interview I2 — Name: ____ | Profile: ____ | Date: ____  
 ### Insight 1
 - **What?** __________________________________________  
 - **How?** __________________________________________  
@@ -125,7 +124,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## Interview I3 — Code/Name: ____ | Profile: ____ | Date: ____  
+## Interview I3 — Name: ____ | Profile: ____ | Date: ____  
 ### Insight 1
 - **What?** __________________________________________  
 - **How?** __________________________________________  
@@ -157,7 +156,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## Interview I4 — Code/Name: ____ | Profile: ____ | Date: ____  
+## Interview I4 — Name: ____ | Profile: ____ | Date: ____  
 ### Insight 1
 - **What?** __________________________________________  
 - **How?** __________________________________________  
@@ -189,8 +188,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-# 7) Method 2 — Journey Maps (2 per group)  
-**Deliverable:** 2 journey maps derived from the interviews.
+# 7) Method 2 — Journey Maps  
 
 ---
 
@@ -228,7 +226,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## 8) Summary to Share in Class (Fill after interviews)  
+## 8) Summary 
 - **Most frequent barriers observed:** __________________________________________  
 - **Strongest validated hypothesis (H1–H4):** __________________________________  
 - **Top opportunity areas for a mobile app:**  
