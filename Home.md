@@ -111,19 +111,71 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 9. Would make you feel comfortable receiving food from someone else or giving food to someone you don’t know?
 10. Imagine an app that helps match surplus food with nearby people who can pick it up quickly, with clear info and simple steps—would you use it?
 ## 6) Interview video/audio
-
+There was no way we could upload the interview video so we uploaded google photos links, wich can´t be modified after created
 https://photos.app.goo.gl/QuivkrCnpEtDeTAM6
 
 
 ## 7) Interview transcript
 
+**Pablo:** Hola, esta es la entrevista para construcción de aplicaciones móviles. Estoy aquí con Juliana Pineda para hacer la entrevista.
+
+**Juliana:** Hola, ¿cómo están? Mi nombre es Juliana Pineda, tengo 20 años y estudio administración de empresas.
+
+**Pablo:** Juliana, ¿cuándo fue la última vez que te tocó botar comida a la basura?
+
+**Juliana:** Generalmente soy antibotar comida y procuro siempre guardarla o dársela a alguna persona que lo pueda necesitar más que yo. Pero la última vez quizá fue en algún restaurante: estuve muy llena y ya no quise comer más.
+
+**Pablo:** ¿Y qué hiciste con la comida? Es decir, ¿la botaste a la basura o la dejaste en la calle o se la diste a alguien? ¿Qué hiciste?
+
+**Juliana:** Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.
+
+**Pablo:** Bueno, y en caso de tener que botarla, ¿qué piensas sobre botar comida a la basura que todavía se puede comer?
+
+**Juliana:** Me parece que es un desperdicio de los más grandes que hay en este planeta y me parece muy doloroso que, sabiendo que se puede aprovechar de muchas formas, decidan botarla a la basura sin ningún otro propósito.
+
+**Pablo:** Juliana, otra pregunta: ¿cómo decides dónde tirar la comida que no te vas a comer?
+
+**Juliana:** En mi casa tenemos una opción que es el compost y normalmente la comida que no se come se tira al compost. Estamos afiliados con una empresa que nos recoge el compost todos los martes y nos trae abono a cambio para las plantas.
+
+**Pablo:** Qué interesante. Si pudieras cambiar una cosa sobre cómo se maneja la comida que ya no se va a comer en el día a día, ¿qué sería?
+
+**Juliana:** Creo que en Europa hay una iniciativa que impacta, que tiene un impacto muy positivo, y es *Too Good To Go*. Es una iniciativa que se usa y básicamente todos los productos que no se vendieron en el día se guardan para que, a las últimas horas antes de cerrar el local o el restaurante o lo que sea, se vendan a menor precio para gastar toda la comida que no se vendió, que no sea botada a la basura y otras personas la puedan aprovechar.
+
+**Pablo:** Ok, qué interesante. Tú personalmente, ¿cómo decides si la comida todavía se puede comer o si ya toca botarla?
+
+**Juliana:** Creo que el punto de no retorno es cuando vence, que definitivamente ni a mí ni a ninguna otra persona va a poder aprovechar ese alimento. Pero si no está vencida, si está en buen estado, si es consumible y hace bien al organismo, pues es aprovechable de muchas formas.
+
+**Pablo:** Bueno, entonces tú, ¿alguna vez has tenido la oportunidad de dar comida que ya no te vas a comer y no lo has hecho?
+
+**Juliana:** Creo que desde chiquita me educaron con el lema de “la comida no se bota”. Entonces no recuerdo alguna vez que lo haya hecho, más allá de quizá darle comida a mi perrita o, no sé, si hay algo en el plato a lo que soy alérgica y no voy a poder comerlo. En vez de botarlo, se lo doy a alguien que sí lo pueda consumir.
+
+**Pablo:** Bueno, ¿y qué tan seguido te pasan este tipo de cosas? O sea, ¿qué tan seguido te enfrentas a la situación de botar comida?
+
+**Juliana:** Yo creo que uno se enfrenta a eso día a día, diariamente. Casi sí, diariamente. Ya sea porque estás muy llena, o porque no te gustó, o porque eres alérgica, o porque simplemente cambiaste de opinión. Creo que es un problema bastante frecuente que muchas veces pasamos por alto.
+
+**Pablo:** Ven, ¿y tú te sentirías cómoda recibiendo comida o dándole comida a un extraño?
+
+**Juliana:** No sé qué tanto recibiendo, pero dando, claro que sí.
+
+**Pablo:** Ok. Ahora, imagínate una aplicación que solucione este problema y pueda conectar comida que ya no se va a comer y que va a ser botada a la basura con personas que la necesitan. ¿La usarías?
+
+**Juliana:** Claro que sí, claro que sí. La usaría. Siento que sería muy provechosa, sobre todo en un país como Colombia, en donde tanta comida es desperdiciada y hay tanta gente que la podría estar necesitando.
+
+**Pablo:** Muchísimas gracias, Juliana. Que tengas un buen día.
+
+**Juliana:** Claro que sí, con gusto.
+
 ## 8) Interview resume 
+
+This interview was conducted as part of a mobile app development project focused on reducing food waste. Juliana Pineda, a 20-year-old business administration student, explained that she almost never throws away edible food, when she has leftovers from restaurants, she typically asks for them to-go and, on her way home, gives them to someone who might need them. At home, she manages unavoidable food scraps through composting, using a service that collects compost weekly and returns fertilizer for plants.
+
+Juliana strongly believes wasting food is one of the most harmful and painful forms of waste, especially when it can still be used. She highlighted Too Good To Go as an effective model to reduce waste by selling unsold food at discounted prices near closing time. For her, food becomes “unusable” only once it has expired; if it is still in good condition, she considers it reusable. She also noted that people face this situation almost daily and said she would definitely use an app that connects surplus food with people who need it—particularly in Colombia, where she sees both high levels of food waste and many people who could benefit from that food.
 
 ## 9) Interview Insights
 #### Interviewed 
-- Name:
-- Profile: 
-- Date:
+- Name: Juliana Pineda
+- Profile: Juliana Pineda is a 20 year old business administration student who strongly avoids food waste by taking leftovers to-go, giving edible food to people who need it, composting scraps at home, and would use an app to connect surplus food with those in need in Colombia.
+- Date:28/01/2026
 
 #### Insight 1
 - **What?**
