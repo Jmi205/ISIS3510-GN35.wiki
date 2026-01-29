@@ -111,7 +111,7 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 9. Would make you feel comfortable receiving food from someone else or giving food to someone you don’t know?
 10. Imagine an app that helps match surplus food with nearby people who can pick it up quickly, with clear info and simple steps—would you use it?
 ## 6) Interview video/audio
-There was no way we could upload the interview video so we uploaded google photos links, wich can´t be modified after created
+There was no way we could upload the interview video so we uploaded google photos links, wich can´t be modified after created:
 https://photos.app.goo.gl/QuivkrCnpEtDeTAM6
 
 
@@ -167,7 +167,7 @@ https://photos.app.goo.gl/QuivkrCnpEtDeTAM6
 
 ## 8) Interview resume 
 
-This interview was conducted as part of a mobile app development project focused on reducing food waste. Juliana Pineda, a 20-year-old business administration student, explained that she almost never throws away edible food, when she has leftovers from restaurants, she typically asks for them to-go and, on her way home, gives them to someone who might need them. At home, she manages unavoidable food scraps through composting, using a service that collects compost weekly and returns fertilizer for plants.
+This interview was conducted as part of a mobile app development project focused on reducing food waste. Juliana Pineda, a 20 year old business administration student, explained that she almost never throws away edible food, when she has leftovers from restaurants, she typically asks for them to-go and, on her way home, gives them to someone who might need them. At home, she manages unavoidable food scraps through composting, using a service that collects compost weekly and returns fertilizer for plants.
 
 Juliana strongly believes wasting food is one of the most harmful and painful forms of waste, especially when it can still be used. She highlighted Too Good To Go as an effective model to reduce waste by selling unsold food at discounted prices near closing time. For her, food becomes “unusable” only once it has expired; if it is still in good condition, she considers it reusable. She also noted that people face this situation almost daily and said she would definitely use an app that connects surplus food with people who need it—particularly in Colombia, where she sees both high levels of food waste and many people who could benefit from that food.
 
@@ -202,9 +202,9 @@ Juliana strongly believes wasting food is one of the most harmful and painful fo
 - **Who?** Households that already compost, plus potential app users who want a practical way to reduce edible food waste
 
 ### Key quotes
-- “Generalmente soy antibotar comida y procuro siempre guardarla o dársela a alguna persona que lo pueda necesitar más que yo.”___
-- “Creo que el punto de no retorno es cuando vence.”___
-- “Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.”___
+- “Generalmente soy antibotar comida y procuro siempre guardarla o dársela a alguna persona que lo pueda necesitar más que yo.”
+- “Creo que el punto de no retorno es cuando vence.”
+- “Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.”
 
 ---
 ## Selected Problem 3: **Problem 3**
