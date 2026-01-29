@@ -1,20 +1,15 @@
 Welcome to the ISIS3510-GN35 wiki!
-# MS2-O1 — Identifying Problems & Validation  
+# MS2-O1 — Identifying Problems & Validation 
+--- 
 ## Selected Problem 1: **Clothes in Bogotá (Reuse)**
-
----
 
 ## 1) Problem Statement  
 In Bogotá, many clothes in good condition end up in landfills because people don’t know **where/how to donate or reuse them**, and the process feels **uncertain, time-consuming, and inconvenient**. This increases textile waste and reduces opportunities for reuse, donation, and circular economy participation.
-
----
 
 ## 2) Target Users  
 - **Primary:** People who want to get rid of clothes (students, young professionals, families).  
 - **Secondary:** People looking for affordable second-hand clothing (thrift buyers).  
 - **Stakeholders:** NGOs, churches, thrift stores, donation centers, recyclers.
-
----
 
 ## 3) Hypotheses to Validate  
 - **H1 (Awareness):** People don’t donate because they lack **verified information** (what is accepted, condition rules, hours, and locations).  
@@ -22,12 +17,9 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 - **H3 (Trust):** People donate less if they don’t trust where clothes end up (reuse vs landfill/resale).  
 - **H4 (Motivation):** Adoption increases if the process includes **simple steps + impact feedback** (kg diverted / CO₂ saved) and optional pickup logistics.
 
----
-
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
----
 
 ## 5) Interview Template   
 **Goal:** Understand real behaviors and barriers in donating/reusing clothes in Bogotá.
@@ -42,8 +34,6 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 8. Do you trust where donated clothes end up? What makes you trust/distrust?  
 9. What would make you more likely to donate instead of throwing away?  
 10. If there was a tool showing verified points + acceptance rules + hours + pickup options, would you use it? When?
-
----
 
 ## Insights Interview 1
 ### Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
@@ -80,18 +70,14 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ## Selected Problem 2: **Food Waste in Bogota**
 
----
-
 ## 1) Problem Statement  
 In Bogotá, a significant amount of food is wasted by restaurants, cafés, bakeries, and other food businesses due to demand uncertainty, overproduction, and limited ways to redirect food before it turns bad. This gap leads to unnecessary waste, higher disposal costs for businesses, and avoidable environmental impacts.
 
----
 
 ## 2) Target Users  
 - **Primary:** Food businesses that regularly end up with food that turns into waste.
 - **Secondary:** People who want affordable meals/snacks and are willing to pick up nearby (students, young professionals, families).
 - **Stakeholders:** food banks, community kitchens, local government waste, sustainability programs, delivery partners, volunteers.
----
 
 ## 3) Hypotheses to Validate  
 - **H1 (Awareness):** Food businesses waste food because they lack clear, simple guidance on safe redistribution.
@@ -99,12 +85,9 @@ In Bogotá, a significant amount of food is wasted by restaurants, cafés, baker
 - **H3 (Trust):** Consumers avoid "second hand" food because they don’t trust food quality, hygiene, and seller reliability without verification.
 - **H4 (Motivation):** Adoption increases when users get incentives and feedback like savings, points, or rewards, and flexible pickup windows.
 
----
-
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
----
 
 ## 5) Interview Template   
 Goal: Understand real behaviors and barriers around food waste in Bogotá.
@@ -119,8 +102,6 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 8. How often do moments like this happen for you?
 9. Would make you feel comfortable receiving food from someone else or giving food to someone you don’t know?
 10. Imagine an app that helps match surplus food with nearby people who can pick it up quickly, with clear info and simple steps—would you use it?
-
----
 
 ## Insights Interview 2
 ### Name: | Profile:  | Date:
@@ -152,21 +133,15 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 ### Key quotes
 
 
-
+---
 ## Selected Problem 3: **Problem 3**
 
----
-
 ## 1) Problem Statement  
-
-
----
 
 ## 2) Target Users  
 - **Primary:** 
 - **Secondary:**
 - **Stakeholders:** 
----
 
 ## 3) Hypotheses to Validate  
 - **H1 (Awareness):** 
@@ -174,12 +149,9 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 - **H3 (Trust):**
 - **H4 (Motivation):** 
 
----
-
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
----
 
 ## 5) Interview Template   
 Goal: 
@@ -194,8 +166,6 @@ Goal:
 8. 
 9. 
 10. 
-
----
 
 ## Insights Interview 3
 ### Name: | Profile:  | Date:
@@ -226,21 +196,15 @@ Goal:
 
 ### Key quotes
 
-
+---
 ## Selected Problem 4: **Problem 4**
 
----
-
 ## 1) Problem Statement  
-
-
----
 
 ## 2) Target Users  
 - **Primary:** 
 - **Secondary:**
 - **Stakeholders:** 
----
 
 ## 3) Hypotheses to Validate  
 - **H1 (Awareness):** 
@@ -248,12 +212,10 @@ Goal:
 - **H3 (Trust):**
 - **H4 (Motivation):** 
 
----
 
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
----
 
 ## 5) Interview Template   
 Goal: 
@@ -269,7 +231,6 @@ Goal:
 9. 
 10. 
 
----
 
 ## Insights Interview 4
 ### Name: | Profile:  | Date:
@@ -301,7 +262,35 @@ Goal:
 ### Key quotes
 
 
+## Insights Interview 5
+### Name: | Profile:  | Date:
 
+#### Insight 1
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 2
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 3
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 4
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+### Key quotes
+---
 
 
 
