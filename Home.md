@@ -1,6 +1,6 @@
 Welcome to the ISIS3510-GN35 wiki!
 # MS2-O1 — Identifying Problems & Validation  
-## Selected Problem: **Clothes in Bogotá (Reuse)**
+## Selected Problem 1: **Clothes in Bogotá (Reuse)**
 
 ---
 
@@ -27,15 +27,6 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
-
-### Interviewees (replace with your real interviewees)
-| Interview | Interviewee profile | Why this person? | Channel | Date |
-|---|---|---|---|---|
-| I1 | Donor (student/young professional) | Does closet clean-outs and discards/donates | Call / in person | ____ |
-| I2 | Donor (seller) | Uses Marketplace/IG to sell or give away | Call | ____ |
-| I3 | Receiver (second-hand buyer) | Buys thrift/ferias, knows pain points | In person / call | ____ |
-| I4 | Organization / volunteer | Receives donations, knows rules/logistics | Call | ____ |
-
 ---
 
 ## 5) Interview Template   
@@ -54,10 +45,8 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-## Method 1 — What? How? Why? Who?
-**Deliverable:** 4 insights per interview (4 different situations per interview).
-
-### Interview I1 — Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
+## Insights Interview 1
+### Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
 
 #### Insight 1
 - **What?** Cuando decide deshacerse de ropa, vacía todo el clóset para separar qué se queda vs. qué sale y revisar talla/estado.
@@ -89,103 +78,241 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 - “Si veo como puntuaciones buenas… me gustaría ver reviews antes.”
 ---
 
-## Interview I2 — Name: ____ | Profile: ____ | Date: ____  
-### Insight 1
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 2
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 3
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 4
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-**Key quotes (2–3):**  
-- “__________________________________________”  
-- “__________________________________________”  
-- “__________________________________________”  
+## Selected Problem 2: **Food Waste in Bogota**
 
 ---
 
-## Interview I3 — Name: ____ | Profile: ____ | Date: ____  
-### Insight 1
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 2
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 3
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 4
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-**Key quotes (2–3):**  
-- “__________________________________________”  
-- “__________________________________________”  
-- “__________________________________________”  
+## 1) Problem Statement  
+In Bogotá, a significant amount of food is wasted by restaurants, cafés, bakeries, and other food businesses due to demand uncertainty, overproduction, and limited ways to redirect food before it turns bad. This gap leads to unnecessary waste, higher disposal costs for businesses, and avoidable environmental impacts.
 
 ---
 
-## Interview I4 — Name: ____ | Profile: ____ | Date: ____  
-### Insight 1
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
+## 2) Target Users  
+- **Primary:** Food businesses that regularly end up with food that turns into waste.
+- **Secondary:** People who want affordable meals/snacks and are willing to pick up nearby (students, young professionals, families).
+- **Stakeholders:** food banks, community kitchens, local government waste, sustainability programs, delivery partners, volunteers.
+---
 
-### Insight 2
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 3
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-### Insight 4
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-**Key quotes (2–3):**  
-- “__________________________________________”  
-- “__________________________________________”  
-- “__________________________________________”  
+## 3) Hypotheses to Validate  
+- **H1 (Awareness):** Food businesses waste food because they lack clear, simple guidance on safe redistribution.
+- **H2 (Convenience):** Even if they want to reduce waste, businesses don’t act because solving it is extra work for the business. 
+- **H3 (Trust):** Consumers avoid "second hand" food because they don’t trust food quality, hygiene, and seller reliability without verification.
+- **H4 (Motivation):** Adoption increases when users get incentives and feedback like savings, points, or rewards, and flexible pickup windows.
 
 ---
 
-# 7) Method 2 — Journey Maps  
+## 4) Interview Plan  
+**Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
+**Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
+---
+
+## 5) Interview Template   
+Goal: Understand real behaviors and barriers around food waste in Bogotá.
+
+1. When was the last time you got to throw food away?
+2. What did you do with that food?
+3. What did you think about throwing away food that was still edible?  
+4. How did you decide where to throw the food away? 
+5. If you could change one thing about how food gets shared or saved in your everyday life, what would it be? 
+6. How do you personally decide if food is still good or not worth the risk?
+7. Have you ever thought I should give this away but then didn’t? 
+8. How often do moments like this happen for you?
+9. Would make you feel comfortable receiving food from someone else or giving food to someone you don’t know?
+10. Imagine an app that helps match surplus food with nearby people who can pick it up quickly, with clear info and simple steps—would you use it?
+
+---
+
+## Insights Interview 2
+### Name: | Profile:  | Date:
+
+#### Insight 1
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 2
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 3
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 4
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+### Key quotes
+
+
+
+## Selected Problem 3: **Problem 3**
+
+---
+
+## 1) Problem Statement  
+
+
+---
+
+## 2) Target Users  
+- **Primary:** 
+- **Secondary:**
+- **Stakeholders:** 
+---
+
+## 3) Hypotheses to Validate  
+- **H1 (Awareness):** 
+- **H2 (Convenience):** 
+- **H3 (Trust):**
+- **H4 (Motivation):** 
+
+---
+
+## 4) Interview Plan  
+**Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
+**Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
+---
+
+## 5) Interview Template   
+Goal: 
+
+1. 
+2. 
+3. 
+4. 
+5.  
+6.
+7. 
+8. 
+9. 
+10. 
+
+---
+
+## Insights Interview 3
+### Name: | Profile:  | Date:
+
+#### Insight 1
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 2
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 3
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 4
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+### Key quotes
+
+
+## Selected Problem 4: **Problem 4**
+
+---
+
+## 1) Problem Statement  
+
+
+---
+
+## 2) Target Users  
+- **Primary:** 
+- **Secondary:**
+- **Stakeholders:** 
+---
+
+## 3) Hypotheses to Validate  
+- **H1 (Awareness):** 
+- **H2 (Convenience):** 
+- **H3 (Trust):**
+- **H4 (Motivation):** 
+
+---
+
+## 4) Interview Plan  
+**Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
+**Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
+---
+
+## 5) Interview Template   
+Goal: 
+
+1. 
+2. 
+3. 
+4. 
+5.  
+6.
+7. 
+8. 
+9. 
+10. 
+
+---
+
+## Insights Interview 4
+### Name: | Profile:  | Date:
+
+#### Insight 1
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 2
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 3
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+#### Insight 4
+- **What?**
+- **How?** 
+- **Why? (assumption)** 
+- **Who?** 
+
+### Key quotes
+
+
+
+
+
+
+
+
+
+
+
+---
+
+## Journey Maps  
 
 ---
 
