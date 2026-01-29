@@ -41,7 +41,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 ## 8) Interview resume 
 
 ## 9) Interview Insights
-
+#### Interviewed 
 - Name: Shari
 - Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas)
 - Date: 28/01/2026
@@ -117,7 +117,7 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 ## 8) Interview resume 
 
 ## 9) Interview Insights
-
+#### Interviewed 
 - Name:
 - Profile: 
 - Date:
@@ -183,8 +183,17 @@ Goal:
 9. 
 10. 
 
-## Insights Interview 3
-### Name: | Profile:  | Date:
+## 6) Interview video/audio
+
+## 7) Interview transcript
+
+## 8) Interview resume 
+
+## 9) Interview Insights
+#### Interviewed 
+- Name:
+- Profile: 
+- Date:
 
 #### Insight 1
 - **What?**
@@ -246,11 +255,17 @@ Goal:
 8. 
 9. 
 10. 
+## 6) Interview video/audio
 
+## 7) Interview transcript
 
-## Insights Interview 4
-### Name: | Profile:  | Date:
+## 8) Interview resume 
 
+## 9) Interview Insights
+#### Interviewed 
+- Name:
+- Profile: 
+- Date:
 #### Insight 1
 - **What?**
 - **How?** 
@@ -278,8 +293,17 @@ Goal:
 ### Key quotes
 
 
-## Insights Interview 5
-### Name: | Profile:  | Date:
+## 6) Interview video/audio
+
+## 7) Interview transcript
+
+## 8) Interview resume 
+
+## 9) Interview Insights
+#### Interviewed 
+- Name:
+- Profile: 
+- Date:
 
 #### Insight 1
 - **What?**
