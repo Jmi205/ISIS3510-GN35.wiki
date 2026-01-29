@@ -292,18 +292,7 @@ Goal:
 ### Key quotes
 ---
 
-
-
-
-
-
-
-
----
-
 ## Journey Maps  
-
----
 
 ## Journey Map 1 — Donating Clothes  
 **Persona:** _________________________  
@@ -337,12 +326,4 @@ Goal:
 | 5. Completion | Hands off item | “Finally” | Relief | Payment/coordination issues | In-app confirmation + reminders |
 | 6. Reflection | Decides future behavior | “Worth it / not worth it” | Satisfied/annoyed | Bad experiences reduce reuse | Ratings + fewer steps |
 
----
 
-## 8) Summary 
-- **Most frequent barriers observed:** __________________________________________  
-- **Strongest validated hypothesis (H1–H4):** __________________________________  
-- **Top opportunity areas for a mobile app:**  
-  1) __________________________________________  
-  2) __________________________________________  
-  3) __________________________________________  
