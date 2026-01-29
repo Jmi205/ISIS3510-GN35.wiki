@@ -42,7 +42,9 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ## 9) Interview Insights
 
-Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
+- Name: Shari
+- Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas)
+- Date: 28/01/2026
 
 #### Insight 1
 - **What?** Cuando decide deshacerse de ropa, vacía todo el clóset para separar qué se queda vs. qué sale y revisar talla/estado.
