@@ -54,42 +54,39 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 
 ---
 
-# 6) Method 1 — What? How? Why? Who?  
+## Method 1 — What? How? Why? Who?
 **Deliverable:** 4 insights per interview (4 different situations per interview).
 
+### Interview I1 — Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
 
----
+#### Insight 1
+- **What?** Cuando decide deshacerse de ropa, vacía todo el clóset para separar qué se queda vs. qué sale y revisar talla/estado.
+- **How?** Saca absolutamente todo, se prueba prendas, valida qué le queda y evalúa el estado para decidir si donar o desechar.
+- **Why? (assumption)** Necesita control y claridad para tomar decisiones; el “todo afuera” le permite comparar y evitar acumulación.
+- **Who?** Personas con clóset lleno que hacen depuración periódica (ej. anual) y deciden según talla/uso/estado.
 
-## Interview I1 — Name: ____ | Profile: ____ | Date: ____  
-### Insight 1
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
+#### Insight 2
+- **What?** El volumen de ropa vuelve el proceso abrumador y puede hacer que lo abandone a mitad.
+- **How?** Tras sacar todo y ver la cantidad, se frustra (“no puedo doblar esto”) y termina embutiendo/guardando sin concluir.
+- **Why? (assumption)** La carga de tiempo y esfuerzo supera el beneficio percibido; falta una forma de dividir el proceso en pasos manejables.
+- **Who?** Usuarios que quieren organizarse pero se bloquean con tareas grandes y terminan postergando por saturación.
 
-### Insight 2
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
+#### Insight 3
+- **What?** Prefiere donar a destinatarios conocidos/cercanos para asegurar buen uso y sentirse tranquila con el destino de la ropa.
+- **How?** Dona a la señora que le ayuda a arreglar la ropa porque conoce su situación (dos hijas) y confía en que la aprovecharán más que ella.
+- **Why? (assumption)** La confianza aumenta con vínculo y “trazabilidad” (saber quién la recibe y cómo la usa).
+- **Who?** Donantes que prefieren donación “persona a persona” o a redes de confianza, más que a puntos anónimos.
 
-### Insight 3
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
+#### Insight 4
+- **What?** La confianza en puntos de donación depende de reputación social (reviews) y transparencia; además influyen creencias personales sobre la “energía” de la ropa.
+- **How?** No confía en dejar ropa en cualquier sitio; sí usaría una herramienta con puntos verificados si ve buenas puntuaciones/reviews, reglas claras (estado aceptado), horarios y opciones de recolección; si es nueva, esperaría validación.
+- **Why? (assumption)** Requiere señales fuertes de credibilidad (prueba social) y claridad del proceso para reducir incertidumbre.
+- **Who?** Personas que donan pero son selectivas con el destino, sensibles a “confianza” y a creencias/percepciones culturales.
 
-### Insight 4
-- **What?** __________________________________________  
-- **How?** __________________________________________  
-- **Why? (assumption)** _______________________________  
-- **Who?** __________________________________________  
-
-**Key quotes (2–3):**  
-- “__________________________________________”  
-- “__________________________________________”  
-- “__________________________________________”  
-
+### Key quotes (2–3)
+- “Una vez que la saqué toda, vi la cantidad de ropa que era y solo la cogí y la embutí…”
+- “Siempre se la doy a ella… porque las niñas la aprovechan demasiado.”
+- “Si veo como puntuaciones buenas… me gustaría ver reviews antes.”
 ---
 
 ## Interview I2 — Name: ____ | Profile: ____ | Date: ____  
