@@ -62,7 +62,7 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 - **Why? (assumption)** Requiere señales fuertes de credibilidad (prueba social) y claridad del proceso para reducir incertidumbre.
 - **Who?** Personas que donan pero son selectivas con el destino, sensibles a “confianza” y a creencias/percepciones culturales.
 
-### Key quotes (2–3)
+### Key quotes
 - “Una vez que la saqué toda, vi la cantidad de ropa que era y solo la cogí y la embutí…”
 - “Siempre se la doy a ella… porque las niñas la aprovechan demasiado.”
 - “Si veo como puntuaciones buenas… me gustaría ver reviews antes.”
