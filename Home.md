@@ -178,31 +178,33 @@ Juliana strongly believes wasting food is one of the most harmful and painful fo
 - Date:28/01/2026
 
 #### Insight 1
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Leftover food is often generated in restaurants rather than in house
+- **How?** Juliana usually asks for a to-go box instead of throwing it away on the spot.
+- **Why? (assumption)** She wants to avoid wasting edible food, but leftovers still depend on what happens after leaving the restaurant.
+- **Who?** Restaurant diners who frequently leave food unfinished.
 
 #### Insight 2
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Food “donation” happens, but it’s informal and depends on chance encounters.
+- **How?** She gives leftovers to someone in need only if she sees them while going home.
+- **Why? (assumption)** There is no reliable way to find a recipient at the right moment, so giving is opportunistic.
+- **Who?** People with leftovers who are willing to share, and people in need who are not easily reachable.
 
 #### Insight 3
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** The decision to keep/share vs. discard food is driven by simple safety cues (mainly expiration and visible condition).
+- **How?** She considers food unusable only when it is expired, otherwise, if it looks safe, she treats it as reusable.
+- **Why? (assumption)** Clear and easy rules reduce hesitation and make action feel responsible and safe.
+- **Who?** Everyday consumers making quick still okay decisions.
 
 #### Insight 4
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Composting exists as a strong habit for scraps, but it doesn’t address edible food
+- **How?** Her household uses compost and a weekly pickup service, which turns waste into fertilizer.
+- **Why? (assumption)** compost solves inedible leftovers, but the real opportunity is rescuing food before it becomes waste
+- **Who?** Households that already compost, plus potential app users who want a practical way to reduce edible food waste
 
 ### Key quotes
-
+- “Generalmente soy antibotar comida y procuro siempre guardarla o dársela a alguna persona que lo pueda necesitar más que yo.”___
+- “Creo que el punto de no retorno es cuando vence.”___
+- “Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.”___
 
 ---
 ## Selected Problem 3: **Problem 3**
