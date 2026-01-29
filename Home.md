@@ -34,8 +34,13 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 8. Do you trust where donated clothes end up? What makes you trust/distrust?  
 9. What would make you more likely to donate instead of throwing away?  
 10. If there was a tool showing verified points + acceptance rules + hours + pickup options, would you use it? When?
+## 6) Interview video/audio
 
-## Insights Interview 1
+## 7) Interview transcript
+
+## 8) Interview resume 
+
+## 9) Interview Insights
 ### Name: Shari | Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas) | Date: 28/01/2026
 
 #### Insight 1
