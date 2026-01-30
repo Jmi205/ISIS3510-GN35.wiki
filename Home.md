@@ -344,13 +344,14 @@ Goal:
 - **Who?** All students seeking to reduce "logistic" friction in their daily routine.
 
 ### Key quotes
--"I’m not a very organized person... the most frustrating part is wanting to automate everything but not knowing where to start."
+-"No soy una persona muy organizada... creo que lo más frustrante es justamente querer yo automatizarlo todo, pero no saber por dónde empezar".
 
--"If I have a low grade, I’ll obviously have to use more of my free time to catch up... it affects my social life a lot."
+-"Si es una nota baja, obviamente voy a tener que ocupar mucho más espacio de mi tiempo libre para ponerme al día... entonces afecta un montón [mi vida social]".
 
--"If I could visually see my grades and schedules in one place, it would help me a lot to then focus my time on planning things with my friends."
+-"Si yo puedo visualmente ver las notas y también puedo ver los horarios, eso podría ayudarme un montón para luego ya ocuparme o enfocar mi tiempo en planear cosas con mis amigos".
 
--"It would be very cool if exams, quizzes, and fixed projects could be automated immediately in my schedule without me having to do it manually."
+-"Sería muy chévere si se pudiera automatizar todos los exámenes, los quizzes, como los proyectos fijos... que se automatice inmediatamente en mi horario sin que yo tenga que hacerlo a mano".
+
 ---
 ## Selected Problem 4: **Campus interactive map application**
 
