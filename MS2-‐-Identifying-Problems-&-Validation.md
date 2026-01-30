@@ -4,9 +4,9 @@ Welcome to the ISIS3510-GN35 wiki!
 # Problems and Interviews
 
 ## Activity summary
-**1) Audio**
+- Audio
 https://youtu.be/cOfES2aEiqo?si=UGl-aoEFnxGc6dBx
-**2) Transcript**
+- Transcript
 This activity used interviews to validate our initial hypotheses about real user experiences, focusing on what people currently do, what frustrates them, what prevents adoption, and which features would make a solution truly valuable.
 
 In clothing disposal, Zharick described an “all-or-nothing” process that takes about five hours and happens roughly once a year. Her biggest pain point is feeling overwhelmed by the amount of clothing, which has led her to postpone the task entirely. She prefers giving clothes to someone she trusts rather than donating anonymously, and she would only use a tool if it offered strong trust signals such as verified locations and high ratings.
