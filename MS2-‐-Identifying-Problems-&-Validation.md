@@ -4,9 +4,16 @@ Welcome to the ISIS3510-GN35 wiki!
 # Problems and Interviews
 
 ## Activity summary
-1) Audio
+**1) Audio**
+https://youtu.be/cOfES2aEiqo?si=UGl-aoEFnxGc6dBx
+**2) Transcript**
+This activity used interviews to validate our initial hypotheses about real user experiences, focusing on what people currently do, what frustrates them, what prevents adoption, and which features would make a solution truly valuable.
 
-2) Transcript
+In clothing disposal, Zharick described an “all-or-nothing” process that takes about five hours and happens roughly once a year. Her biggest pain point is feeling overwhelmed by the amount of clothing, which has led her to postpone the task entirely. She prefers giving clothes to someone she trusts rather than donating anonymously, and she would only use a tool if it offered strong trust signals such as verified locations and high ratings.
+
+In food waste reduction, Juliana explained that she almost never throws away edible food. She reuses restaurant leftovers by taking them to-go and giving them to someone who might need them, and she composts unavoidable scraps through a weekly collection service. She views food waste as especially harmful and pointed to Too Good To Go as a strong model, saying she would use an app that connects surplus food with people who need it especially in Colombia.
+
+For planning and campus navigation, Allison highlighted organization and automation needs: she uses a hybrid system (manual planning, then Notion and Google Calendar), coordinates with friends through WhatsApp polls, and said grades strongly impact her social life. Her ideal solution would automatically sync academic deadlines from the syllabus into her calendar while respecting privacy. Meanwhile, Santiago and Emily showed that navigation pain is strongest indoors and for newcomers: Santiago struggled mainly with finding classrooms and bathrooms inside buildings, and Emily often got lost and arrived late, also lacking reliable information on study spaces and food options. Both suggest that a free, simple, highly precise app—enhanced by student recommendations—would be compelling.
 ---
 ## Selected Problem 1: **Clothes in Bogotá (Reuse)**
 
