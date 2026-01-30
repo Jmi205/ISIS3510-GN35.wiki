@@ -35,10 +35,55 @@ In Bogotá, many clothes in good condition end up in landfills because people do
 9. What would make you more likely to donate instead of throwing away?  
 10. If there was a tool showing verified points + acceptance rules + hours + pickup options, would you use it? When?
 ## 6) Interview video/audio
-
+https://youtu.be/CeY2ZK6VybU?si=QJdjLS5hXMDm1fip
 ## 7) Interview transcript
+**Catalina:** Bueno, aquí estamos con Zharick y vamos a hacer la primera entrevista. Entonces, cuéntame sobre la última vez, ¿qué te deshiciste de tu ropa? ¿Qué pasó? ¿Cómo paso a paso qué hiciste con ella?
+
+**Zharick:** Eh, pues lo primero que hice fue sacarla de mi closet. Saqué absolutamente todo para dividir como qué quería y qué no, probarme qué me quedaba y pues qué no, así ir decidiendo. También viendo como el estado de la ropa para saber qué ropa podía donar o qué ropa ya en verdad pues no daba más.
+
+**Catalina:** Okay. Entonces, pues, ¿qué hiciste con ella? Básicamente, pues la… eh, ¿cuál fue la parte más frustrante?
+
+**Zharick:** Que había prendas que me quería quedar, pero sabía en el fondo como que en verdad no usaba, solo las dejaba en mi closet.
+
+**Catalina:** Okay. ¿Qué información necesitabas, pero no tenías como…?
+
+**Zharick:** Qué voy a hacer con mi ropa. Hm. ¿Dónde podía donarla? Pero me di cuenta que la señora que me ayuda a cortar la ropa tenía dos hijas. Entonces siempre se la doy a ella porque las niñas la aprovechan demasiado.
+
+**Catalina:** Okay. Eh, y okay. ¿Cómo decidiste pues que se lo querías dar a esta persona?
+
+**Zharick:** Porque siempre que voy es muy linda, siempre me habla de sus hijas, me dice que le recuerdo mucho a ellas. Entonces, pues un día yo le pregunté que iba a sacar pues ropa que ella no usaba porque ya no me quedaba, pero que estaba muy buena, que si ella pues la quería para sus niñas, y ella me dijo que sí. Entonces siento que son personas que la aprovecharían mucho más que yo dejándola en el closet.
+
+**Catalina:** Okay. ¿Alguna vez pospusiste o abandonaste el proceso como de sacar la ropa?
+
+**Zharick:** Sí, una vez que la saqué toda, vi la cantidad de ropa que era y solo la cogí y la embutí porque yo decía: “No puedo doblar esto.”
+
+**Catalina:** Okay. Mmm, ¿cuánto tiempo te tomó y qué tan seguido haces esto de deshacerte de tu ropa?
+
+**Zharick:** Me tomó, yo creo que por ahí unas 5 horas porque saqué todo, como ropa que tenía doblada, colgada, zapatos, todo. Y lo hago cada año, que es literal. Yo siempre en diciembre compro ropa, entonces saco ropa.
+
+**Catalina:** Okay. ¿Y confías en dónde terminan como estas donaciones que haces? O sea, digamos que pues asumo que todas las veces se las das a pues esta persona, pero si no, o sea, ¿confiarías como en dejarla en otro sitio?
+
+**Zharick:** No sé, es que siento que las prendas también se pueden llenar de mala energía. Yo tengo una energía muy bonita, entonces no sé, no me daría confianza. Por eso no compro como ropa usada, no por el hecho de que esté usada, sino como porque la ropa también guarda energías, entonces eso no me gusta.
+
+**Catalina:** Okay. Y mmm… ¿crees que eres propensa como a donarla en vez de votarla?
+
+**Zharick:** Sí, siempre, no la voto. Tiene que estar ya muy dañada. O sea, lo único que voto es la ropa interior.
+
+**Catalina:** Okay. Y si vieras una herramienta que mostrara como puntos verificados donde tú pudieras donar esta ropa, como las reglas de aceptación, en qué estado está la ropa, los horarios, las opciones de recolección, ¿crees que la usarías?
+
+**Zharick:** Sí, tal vez sí. Si veo como puntuaciones buenas y eso, sí. Si recién está empezando, no. Me gustaría ver como reviews y eso antes.
+
+**Catalina:** Okay. O sea, ¿te daría confianza que más usuarios como que la usaran y dieran su perspectiva?
+
+**Zharick:** Sí. Si no, no lo haría.
+
+**Catalina:** Okay. Muchas gracias.
+
+**Zharick:** De nada.
+
 
 ## 8) Interview resume 
+Zharick cuenta que cuando se deshace de su ropa hace un proceso largo y todo o nada (saca absolutamente todo, se prueba, clasifica por uso y estado), que le toma alrededor de 5 horas y suele hacerlo una vez al año, especialmente en diciembre cuando compra ropa nueva. El principal dolor no es solo decidir qué va o qué se queda, sino enfrentar la cantidad, llegó a posponerlo porque le abrumó la cantidad y simplemente volvió a guardar todo. En vez de buscar puntos de donación, prefiere entregar la ropa a alguien cercano y de confianza (la señora que le ayuda a arreglarla cuanod algo no le queda) porque siente seguridad de que se aprovecha y, además, expresa una barrera de confianza hacia donaciones anónimas por creencias sobre energia asociada a las prendas. Aun así, ve valor en una herramienta de donación si incluye señales fuertes de confianza (puntos verificados + buenas calificaciones/reviews); sin reputación social no la usaría.
 
 ## 9) Interview Insights
 #### Interviewed 
