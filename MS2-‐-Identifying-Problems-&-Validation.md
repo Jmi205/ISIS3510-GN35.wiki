@@ -156,9 +156,8 @@ Goal: Understand real behaviors and barriers around food waste in Bogotá.
 9. Would make you feel comfortable receiving food from someone else or giving food to someone you don’t know?
 10. Imagine an app that helps match surplus food with nearby people who can pick it up quickly, with clear info and simple steps—would you use it?
 ## 6) Interview video/audio
-There was no way we could upload the interview video so we uploaded google photos links, wich can´t be modified after created:
-https://photos.app.goo.gl/QuivkrCnpEtDeTAM6
 
+https://youtu.be/MFJTeFqNc1U?si=aLAK1rH3ZajpWs5l
 
 ## 7) Interview transcript
 
