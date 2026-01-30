@@ -320,31 +320,37 @@ Goal:
 - Date: 29/01/2026
 
 #### Insight 1
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Manual and fragmented scheduling process. 
+- **How?** She starts with a manual draft before manually migrating the data to Notion and Google Calendar.
+- **Why? (assumption)** Current digital tools lack an intuitive "onboarding" for initial planning, forcing users to do double work.
+- **Who?** Students who value organization but feel frustrated by the lack of initial structure.
 
 #### Insight 2
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Inefficient group coordination via chat.
+- **How?** Using WhatsApp groups and polls to find a "time average" for meetings.
+- **Why? (assumption)** There is no shared visual interface that allows for immediate identification of overlaps.
+- **Who?** Students collaborating on group projects or social hangouts.
 
 #### Insight 3
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Grade-driven time prioritization.
+- **How?** She manually calculates her averages to decide how much free time she can "sacrifice" for social life.
+- **Why? (assumption)** Academic performance is the primary driver for schedule adjustments; a visual link between grades and time would optimize decision-making.
+- **Who?** Performance-oriented students who struggle to balance study and social life.
 
 #### Insight 4
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** High demand for administrative automation.
+- **How?** The user wishes for automatic synchronization of exam dates and projects directly from the syllabus.
+- **Why? (assumption)** Manual entry of fixed dates is perceived as a low-value, high-effort task that leads to human error.
+- **Who?** All students seeking to reduce "logistic" friction in their daily routine.
 
 ### Key quotes
+-"I’m not a very organized person... the most frustrating part is wanting to automate everything but not knowing where to start."
 
+-"If I have a low grade, I’ll obviously have to use more of my free time to catch up... it affects my social life a lot."
+
+-"If I could visually see my grades and schedules in one place, it would help me a lot to then focus my time on planning things with my friends."
+
+-"It would be very cool if exams, quizzes, and fixed projects could be automated immediately in my schedule without me having to do it manually."
 ---
 ## Selected Problem 4: **Campus interactive map application**
 
