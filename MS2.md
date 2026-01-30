@@ -628,7 +628,19 @@ This interview was conducted for the Mobile App Development course with Emily, a
 | 4. Meet-up | Coordinates location/time | “Is this safe?” | Anxious | Safety concerns | Safe pickup points + identity verification |
 | 5. Completion | Hands off item | “Finally” | Relief | Payment/coordination issues | In-app confirmation + reminders |
 | 6. Reflection | Decides future behavior | “Worth it / not worth it” | Satisfied/annoyed | Bad experiences reduce reuse | Ratings + fewer steps |
+---
 
+# Brainstorming
+AQUI HAY QUE PEGAR LA FOTO DEL PADLET Y LUEGO EN UNO O DOS PARRAFOS EXPLICAR COMO LO HICIMOS 
+
+
+---
+
+# PROTYPE
+
+AQUI HAY QUE PEGAR EL VIDEO DEL PROTOTIPO
+
+---
 
 
 
