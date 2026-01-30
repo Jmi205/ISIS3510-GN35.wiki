@@ -207,20 +207,21 @@ Juliana strongly believes wasting food is one of the most harmful and painful fo
 - “Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.”
 
 ---
-## Selected Problem 3: **Problem 3**
+## Selected Problem 3: Smart Schedule and friends planner app
 
-## 1) Problem Statement  
+## 1) Problem Statement
+Students currently waste significant mental energy and time manually cross-referencing schedules across multiple platforms to find shared free time. This fragmented process leads to missed social opportunities and inefficient study group planning. Furthermore, without a centralized way to link their daily schedule to their academic performance, students struggle to adjust their time management based on real-time grade tracking.  
 
 ## 2) Target Users  
-- **Primary:** 
-- **Secondary:**
-- **Stakeholders:** 
+- **Primary:** University students with high-density schedules who frequently collaborate on group projects or belong to social organizations.
+- **Secondary:** Student athletes or working students who have extremely limited windows of availability and need precise time management.
+- **Stakeholders:** University administration (for potential integration), academic advisors, and student union organizers.
 
 ## 3) Hypotheses to Validate  
-- **H1 (Awareness):** 
-- **H2 (Convenience):** 
-- **H3 (Trust):**
-- **H4 (Motivation):** 
+- **H1 (Awareness):** Students are consciously frustrated by the time it takes to coordinate "hangouts" or study sessions and are looking for a more automated way to see friend availability.
+- **H2 (Convenience):** Users will find more value in an "all-in-one" academic/social hub than in using separate apps for calendars (Google/Outlook) and grade calculators.
+- **H3 (Trust):** Students are willing to share their specific course schedules with friends if it means eliminating the "back-and-forth" of planning, provided they have granular privacy controls.
+- **H4 (Motivation):** Having a visible "remaining percentage needed to pass" directly next to their free time will motivate students to convert "chill time" into productive study blocks when necessary.
 
 ## 4) Interview Plan  
 **Requirement:** 1 interview per team member (minimum 4 interviews if the team has 4 members).  
