@@ -369,7 +369,7 @@ Universidad de los Andes is a large institution, not only in name but also in in
 
 - **H2 (Convenience):** Even there is some platforms to access campus maps and information, students usually avoid using them because they are not friendly, requiere to many steps and is not centralized 
 
-- **H3 (Trust):**Users do not fully trust existing campus maps or directions because they may be outdated, inaccurate, or not reflect real-time conditions. 
+- **H3 (Trust):** Users do not fully trust existing campus maps or directions because they may be outdated, inaccurate, or not reflect real-time conditions. 
 
 - **H4 (Motivation):** Users are more likely to adopt and regularly use a campus map application if it provides personalized recommendations, real-time updates, and clear benefits such as saving time, reducing stress, or discovering useful places.
 
