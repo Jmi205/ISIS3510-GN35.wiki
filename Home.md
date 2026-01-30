@@ -242,6 +242,7 @@ Goal:
 10. If you could automate one single part of your daily student "logistics," what would it be and why?
 
 ## 6) Interview video/audio
+[Audio interview] https://drive.google.com/file/d/1_VlHhGmbsx5QHpnA5QcFOpxlfr1yInzJ/view?usp=drive_link
 
 ## 7) Interview transcript
 **Kevin:** Bueno, la primera pregunta es: ¿Cómo llevas el control de tu horario?
