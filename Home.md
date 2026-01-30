@@ -280,20 +280,23 @@ Goal:
 ### Key quotes
 
 ---
-## Selected Problem 4: **Problem 4**
+## Selected Problem 4: **Campus interactive map application**
 
 ## 1) Problem Statement  
 
 ## 2) Target Users  
-- **Primary:** 
-- **Secondary:**
-- **Stakeholders:** 
+- **Primary:**  New students, exchange students, guests and newcomers in general. 
+- **Secondary:** Every student in the campus, also everyone who uses the campus.  
+- **Stakeholders:** University Administration, Campus services and DECA.
 
 ## 3) Hypotheses to Validate  
-- **H1 (Awareness):** 
-- **H2 (Convenience):** 
-- **H3 (Trust):**
-- **H4 (Motivation):** 
+- **H1 (Awareness):** Many students and visitors are not aware of all the spaces, services, and efficient routes available on campus because information is scattered across different platforms. 
+
+- **H2 (Convenience):** Even there is some platforms to access campus maps and information, students usually avoid using them because they are not friendly, requiere to many steps and is not centralized 
+
+- **H3 (Trust):**Users do not fully trust existing campus maps or directions because they may be outdated, inaccurate, or not reflect real-time conditions. 
+
+- **H4 (Motivation):** Users are more likely to adopt and regularly use a campus map application if it provides personalized recommendations, real-time updates, and clear benefits such as saving time, reducing stress, or discovering useful places.
 
 
 ## 4) Interview Plan  
@@ -301,19 +304,21 @@ Goal:
 **Recruitment strategy:** classmates, friends/family, second-hand buyers, and one person linked to an organization (NGO/thrift store/church).
 
 ## 5) Interview Template   
-Goal: 
+Goal: Understand how newcomers navigate campus, what difficulties they face and what motivations they might have to use a campus navigation app
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-9. 
-10. 
+1. Can you describe your experience the first time in the University?
+2. Was there any tool to help you out in the first days?
+3. Have you ever been late to a class because you could not find a place in campus?
+4. How do you find places to study?
+5. How do you find places to eat?
+6. If you do not know where a campus building is located, what do you do to find out?
+7. What information do you think is missing or hard to find when moving around in campus?
+8. What would make you trust a campus map or navigation app more?
+9. What would motivate you to download and keep using a campus application?
+10. Imagine an interactive campus map that shows routes, building info, services, and recommendations—would you use it? Why or why not? 
+
 ## 6) Interview video/audio
-
+[Audio Interview](url)
 ## 7) Interview transcript
 
 ## 8) Interview resume 
