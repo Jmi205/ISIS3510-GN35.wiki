@@ -1,8 +1,13 @@
 Welcome to the ISIS3510-GN35 wiki!
-# MS2-O1 — Identifying Problems & Validation 
+# MS2
 --- 
 # Problems and Interviews
-
+##Problems selected
+- Clothes in Bogotá (Reuse)
+- Food Waste in Bogota
+- Smart Schedule and friends planner app
+- Campus interactive map application
+---
 ## Activity summary
 - Audio:
 https://youtu.be/cOfES2aEiqo?si=UGl-aoEFnxGc6dBx
@@ -266,7 +271,7 @@ Juliana strongly believes wasting food is one of the most harmful and painful fo
 - “Siempre la pido para llevar y cuando me estoy regresando a la casa, si veo a alguien que la pueda estar necesitando, se la doy.”
 
 ---
-## Selected Problem 3: Smart Schedule and friends planner app
+## Selected Problem 3: **Smart Schedule and friends planner app**
 
 ## 1) Problem Statement
 Students currently waste significant mental energy and time manually cross-referencing schedules across multiple platforms to find shared free time. This fragmented process leads to missed social opportunities and inefficient study group planning. Furthermore, without a centralized way to link their daily schedule to their academic performance, students struggle to adjust their time management based on real-time grade tracking.  
