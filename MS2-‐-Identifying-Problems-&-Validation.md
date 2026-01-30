@@ -593,7 +593,7 @@ This interview was conducted for the Mobile App Development course with Emily, a
 # Journey Maps  
 
 ## Journey Map 1 — Donating Clothes  
-**Persona:** _________________________  
+**Persona:** Sharik 
 **Goal:** Successfully donate clothes with minimal effort and clear impact.  
 **Start:** Decides to get rid of clothes  
 **End:** Clothes handed off to a verified receiver  
@@ -610,7 +610,7 @@ This interview was conducted for the Mobile App Development course with Emily, a
 ---
 
 ## Journey Map 2 — Selling / Giving Away  
-**Persona:** _________________________  
+**Persona:** Sharik  
 **Goal:** Reuse clothes without wasting time dealing with unreliable buyers.  
 **Start:** Decides to sell/give away  
 **End:** Item delivered and transaction completed  
@@ -623,22 +623,6 @@ This interview was conducted for the Mobile App Development course with Emily, a
 | 4. Meet-up | Coordinates location/time | “Is this safe?” | Anxious | Safety concerns | Safe pickup points + identity verification |
 | 5. Completion | Hands off item | “Finally” | Relief | Payment/coordination issues | In-app confirmation + reminders |
 | 6. Reflection | Decides future behavior | “Worth it / not worth it” | Satisfied/annoyed | Bad experiences reduce reuse | Ratings + fewer steps |
-
-
----
-
-| Fase | Qué hace? | Pregunta | Emoción | Touchpoints | Pain points | Necesidad |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1. Disparador (diciembre / clóset lleno) | Decide depurar porque compra ropa nueva y quiere espacio.<br>Se propone hacer depuración (todo o nada). | “¿Qué ya no uso?”<br>“¿Qué hago con lo que está bueno?” | Motivación y ansiedad leve | Casa, clóset, tiempo disponible | El proceso se siente grande desde el inicio. | Un plan para arrancar sin saturarse. |
-| 2. Preparación | Se programa para hacerlo “de una” (bloque largo).<br>Reúne bolsas/cajas y despeja espacio. | “Si no lo hago completo, no funciona.” | Presión y compromiso | Bolsas/cajas, cama/piso, agenda | Requiere muchas horas seguidas y energía. | Estructura y materiales listos. |
-| 3. Vaciar todo el clóset | Saca absolutamente todo (doblado, colgado, zapatos).<br>Hace montones para revisar. | “Necesito verlo todo para decidir bien.” | Shock por la cantidad | Clóset, cama/piso | Volumen abruma y desordena el espacio. | Reducir caos visual y empezar por partes. |
-| 4. Evaluar prenda por prenda | Se prueba, revisa talla y estado.<br>Decide: se queda / dona / desecha. | “Me gusta, pero no la uso.”<br>“¿Está donable?” | Conflicto y apego | Espejo, probador en casa | Soltar prendas cuesta; no hay salida “clara y fácil” para donar a terceros. | Reglas simples de decisión + criterios de donación. |
-| 5. Clasificar y empaquetar (punto crítico) | Intenta doblar/organizar lo que sale.<br>A veces se frena por cansancio. | “No puedo doblar esto.”<br>“Mejor lo guardo otra vez.” | Agobio | Bolsas, cajas, espacio en casa | Punto de abandono: ve la cantidad y “embute” todo de vuelta. | Bajar esfuerzo  dividir la tarea en pasos cortos. |
-| 6. Elegir destino (donar vs botar) | Prefiere donar a alguien cercano (señora que arregla ropa; 2 hijas).<br>Evita puntos anónimos. | “Sé que ellas la usan.”<br>“No confío en donación anónima.”<br>Influye creencia de “energía” en prendas. | Calma cuando hay confianza y trazabilidad | Red personal / relación conocida | Falta confianza en puntos anónimos; una app nueva sin reputación no convence. | Señales fuertes de confianza    transparencia del destino. |
-| 7. Entrega | Entrega directamente a la persona de confianza.<br>Cierra el proceso sin logística compleja. | “Listo, se aprovechó.” | Alivio | Encuentro presencial | Si dependiera de transporte/puntos lejanos, podría posponer. | Conveniencia |
-| 8. Post-experiencia | Vuelve a su rutina; repetirá anual.<br>Recuerda que fue pesado. | “Valió la pena, pero fue agotador.” | Satisfacción ademas de cansancio | Memoria de la experiencia | El recuerdo del esfuerzo aumenta la postergación futura. | Refuerzo del hábito proceso más ligero. |
-| 9. Condición para usar una herramienta | Consideraría una app/herramienta solo si muestra reputación y verificación. | “Si veo reviews buenas sí; si es nueva, no.” | Cautela | App/web y reseñas | Sin prueba social no confía. | Prueba social con verificación. |
-
 
 
 
