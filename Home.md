@@ -318,39 +318,44 @@ Goal: Understand how newcomers navigate campus, what difficulties they face and 
 10. Imagine an interactive campus map that shows routes, building info, services, and recommendations—would you use it? Why or why not? 
 
 ## 6) Interview video/audio
-[Audio Interview](url)
+[Audio Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_delgado2_uniandes_edu_co/IQB65C9iZbRIQLWw56MDRn9XATJ5lZbLrqerfYRczI6zQcM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hsB8iy)
 ## 7) Interview transcript
 
 ## 8) Interview resume 
+The interview was conducted with Santiago Pinilla, a 21-year-old Systems and Computer Engineering student at Universidad de los Andes. The purpose of this interview was to understand whether the hypotheses proposed at the beginning of the project align with the reality and experiences of the target users.
+
+Santiago mentioned that navigating the campus during his first days at the university was not particularly difficult, mainly because the university organized several orientation activities to help new students become familiar with the campus buildings, routes, and available services. However, he pointed out that his main difficulties occurred inside buildings, where finding classrooms and bathrooms was challenging due to the different internal layouts of each building.
+
+He also explained that, after spending a significant amount of time at the university, he is now very familiar with the services offered across campus and does not feel the need for additional help to move around the university. Nevertheless, he believes that an application focused on guiding users inside buildings, suggesting suitable places to study, or indicating the nearest bathrooms could still be useful, especially in specific situations or unfamiliar spaces.
 
 ## 9) Interview Insights
 #### Interviewed 
-- Name:
-- Profile: 
-- Date:
+- Name: Santiago Pinilla
+- Profile: Santiago Pinilla is a 21-year-old Systems and Computer Engineering student at Universidad de los Andes who has been studying on campus for seven semesters.
+- Date: 27/01/2026
 #### Insight 1
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** New students receive enough guidance to acknowledge where are the main building and services in the University. But even after many semesters students stiil struggle with navigation inside buildings 
+- **How?**  By orientation activites, that helped him to locate building and services. 
+- **Why? (assumption)**  Initial orientation is focused on high level campus awarness, while detailed indoor navigation is not that much supported by the university
+- **Who?** New students and visitors entering campus buildings for the first time.
 
 #### Insight 2
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Navigation support feels like temporary and mainly useful during the first semester on campus.
+- **How?**  After the first semester students are expected to move independently, even in unfamiliar builidngs. 
+- **Why? (assumption)** The univesity takes care of short ter support, but continuous support is not quite develped. 
+- **Who?** Students who encounter new buildings, classrooms, or services after their first weeks at the university.
 
 #### Insight 3
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Trust in a campus navigation app depends on the accuracy and usefulness of very specific information.
+- **How?** Santiago insists that an app would be helpful if it provides clear guidance inside building, such locating bathrooms. 
+- **Why? (assumption)** The user only trust in a digital tool if it solves concrete real world problems.
+- **Who?** Students and campus users who need practical, location-specific guidance.
 
 #### Insight 4
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?** Motivation to use a campus map application comes from solving everyday, practical problems rather than basic navigation.
+- **How?** Santiago is confident about navigating campus, he still sees value in an app that helps him with specific problems.
+- **Why? (assumption)** User values time saving featrues and reduced friction in daily activities. 
+- **Who?** Both new and experienced students, looking for efficient ways to move around and use campus spaces.
 
 ### Key quotes
 
