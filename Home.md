@@ -283,6 +283,7 @@ Goal:
 ## Selected Problem 4: **Campus interactive map application**
 
 ## 1) Problem Statement  
+Universidad de los Andes is a large institution, not only in name but also in infrastructure. With many buildings, restaurants, and a constant flow of people, moving around campus can sometimes feel like navigating a maze. This can be challenging, especially for newcomers who are looking for a good place to study, eat, or simply find their way to classes. As a result, this situation may affect how comfortable new students feel during their first days, making their initial integration into university life more difficult than it should be.
 
 ## 2) Target Users  
 - **Primary:**  New students, exchange students, guests and newcomers in general. 
@@ -358,6 +359,10 @@ He also explained that, after spending a significant amount of time at the unive
 - **Who?** Both new and experienced students, looking for efficient ways to move around and use campus spaces.
 
 ### Key quotes
+
+- "En la inducción me mostraron los edificios principales y luego cuando no sabía dónde era usaba el mapa de la universidad"
+- "El mayor problema era cuando tenia que ir a un salón en particular..... El problema es que hay algunos salones muy refundidos"
+- "Una de las grades desventajas es que puedo encontrar los edificios, pero o siempre puedo encontrar los baños.... Se me hacia difícil ubicarlos e primer semestre, tenia que preguntar mucho para llegar"
 
 
 ## 6) Interview video/audio
