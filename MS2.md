@@ -2,7 +2,7 @@ Welcome to the ISIS3510-GN35 wiki!
 # MS2
 --- 
 # Problems and Interviews
-##Problems selected
+## Problems selected
 - Clothes in Bogotá (Reuse)
 - Food Waste in Bogota
 - Smart Schedule and friends planner app
