@@ -369,6 +369,54 @@ He also explained that, after spending a significant amount of time at the unive
 [Audio Interview](https://uniandes-my.sharepoint.com/:v:/g/personal/de_gomezc12_uniandes_edu_co/IQBqSQYQbslnR6yJnSsK2ivAAQ946GytJ5Gglv0HctWwsnw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=xUFZXK)
 ## 7) Interview transcript
 
+**Daniel**: Hola, esta es una entrevista para la materia de construcciones de aplicaciones móviles. Estoy aquí con Emily para hacer la entrevista.
+
+**Emily**: Hola, mi nombre es Emily, estudió Administración de Empresas y tengo 18 años.
+
+**Daniel**: ¿Bueno, para empezar, cómo fue tu experiencia? ¿La primera vez que viniste a la Universidad?
+
+**Emily**: En la primera vez, pues 1 queda superimpactado con el campus que es gigante y pero pues increíble. O sea, es un campo muy lindo, muy completo y es una experiencia muy grata, la verdad.
+
+**Daniel**: ¿Ahora sobre esos primeros días tuviste alguna herramienta o algo que te ayudara a ubicarte al inicio?
+
+**Emily**: Uf preguntando, llegué a todo lado, la verdad, pregunte, pues a mis inductores, a personas, a los monis les pregunté para poder ubicarme, pero pues sí, era un poquito complicado.
+
+**Daniel**: ¿Vale pasando a una situación más concreta, alguna vez llegaste tarde a una clase porque no encontrabas un lugar en el campus?
+
+**Emily**: Muchas veces al principio ni sabía dónde quedaba el SD me tocó ir al O. Entonces no sabía ni dónde estaba.
+
+**Daniel**: ¿Vale ahora sobre tu día a día, cómo haces para encontrar lugares para estudiar?
+
+**Emily**: Y, pues normalmente veo como voy pasando y voy viendo a la gente que se va sentando como en lugares, entonces me hago donde ellos están, pero pues no tengo realmente a quién preguntarle, dónde puedo encontrar estos espacios?
+
+**Daniel**: ¿Bien y con la comida, cómo haces para encontrar lugares para comer en el campus?
+
+**Emily**: Probando de todo un poco la verdad, o sea, voy viendo de pronto que me gusta. Y también encontrando pues precios buenos para lo que quiero, pero pues de tantas opciones 1 no sabe cuáles son buenos, cuáles son un poquito más llenos o de pronto va más económicos. Es muy difícil la verdad saber de tantos lugares que hay.
+
+**Daniel**: ¿vale Y cuando no sabes dónde queda un edificio, qué haces para averiguar dónde está o cómo llegar?
+
+**Emily**: Le pregunto a los monis y que ellos medios me ubiquen, pero es difícil porque no me pueden dar especificaciones concretas y no puedo ver cómo en si el edificio entonces no sé bien cuál es mi salón, cuál a dónde tengo que llegar bien.
+
+**Daniel**: ¿O en general sobre la información del campus, qué información sientes que falta o es difícil de encontrar cuando te estás moviendo por la Universidad?
+
+**Emily**: Uf no realmente lo más difícil para mí es los salones de tantos que hay, no? No sé dónde encontrarlos, o sea, realmente voy pasillo por pasillo intentando encontrar donde estoy.
+
+**Daniel**: ¿Perfecto, entonces, pensando en una posibilidad, qué te haría confiar más en un mapa o aplicación de navegación del campus?
+
+**Emily**: Entro a un mapa una aplicación uf siento que sería bueno una aplicación de navegación porque pues me mostraría realmente bien los espacios donde queda situado cada cosa para entender bien dónde estoy ubicado.
+
+**Daniel**: ¿Vale gracias y para que realmente lo usaras, qué te motivarías a descargar y seguir usando una aplicación del campus?
+
+**Emily**: Primeramente, pues que sea gratis, que esté disponible para pues como iOS y Android y pues que sea muy claro, o sea que sea muy sencilla realmente y que muestre específicamente cada parte del campus, porque sé que de pronto hay una que pues no especifica mucho, entonces no es muy útil que digamos.
+
+**Daniel**: Vale y para cerrar, imagina un mapa interactivo del campus que muestre rutas, información de edificios, servicios y recomendaciones. ¿Lo usarías porque sí o porque no?
+
+**Emily**: Totalmente sería una aplicación increíble. Me ubicaría súper fácil y que traiga recomendaciones de los mismos estudiantes. Siento que es súper clave para que entre nosotros mismos que pues sabemos que es del día a día de todos nos vayamos ubicando, recomendándonos. Sería increíble la verdad que hicieran esa aplicación.
+
+**Daniel**: Vale Emily te agradezco mucho por esta pequeña entrevista.
+
+**Emily**: Dale a ti muchas gracias.
+
 ## 8) Interview resume 
 
 ## 9) Interview Insights
