@@ -230,16 +230,16 @@ Students currently waste significant mental energy and time manually cross-refer
 ## 5) Interview Template   
 Goal: 
 
-1. 
-2. 
-3. 
-4. 
-5.  
-6.
-7. 
-8. 
-9. 
-10. 
+1. How do you currently keep track of your class schedule and your friends' availability?
+2. Tell me about the last time you tried to organize a group study session or a social hangout. What was the most frustrating part of that process?
+3. When you need to find a common free slot with someone, how many steps or apps (WhatsApp, screenshots, calendar) do you usually go through?
+4. How often do you find yourself missing out on social events or study groups simply because you didn't know your friends were free at that time?
+5. How do you currently calculate how much you need to score on a final exam or project to pass a course?
+6. In your experience, how does knowing your current grade standing affect the way you prioritize your social life vs. your study time?
+7. If you had a tool that showed your grades and your schedule in one place, do you think it would change how you spend your "gap hours" between classes?
+8. Under what conditions would you feel comfortable sharing your live academic schedule with your group of friends?
+9. What specific information about your schedule would you prefer to keep private, even from close friends?
+10. If you could automate one single part of your daily student "logistics," what would it be and why?
 
 ## 6) Interview video/audio
 
@@ -307,10 +307,9 @@ Goal:
 2. 
 3. 
 4. 
-5.  
-6.
+5. 
+6. 
 7. 
-8. 
 9. 
 10. 
 ## 6) Interview video/audio
