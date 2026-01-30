@@ -244,14 +244,80 @@ Goal:
 ## 6) Interview video/audio
 
 ## 7) Interview transcript
+**Kevin:** Bueno, la primera pregunta es: ¿Cómo llevas el control de tu horario?
 
-## 8) Interview resume 
+**Allison:** Pues yo tengo como dos formas: una manual, que es más o menos como para inicialmente cuadrar lo que voy a hacer, como la idea inicial; y luego, cuando ya lo tengo armado, lo paso —en este caso— a Notion, que lo estoy utilizando para organizar eso, y en Google Calendar también para... ¿cómo se dice eso?... como sincronizarlos con Google Calendar.
+
+**Kevin:** Súper, listo. La siguiente es: Cuéntame la última vez que intentaste organizar algo, ¿qué fue lo más frustrante?
+
+**Allison:** Pues sobre todo ahora mismo, porque pues yo no soy una persona muy organizada, entonces creo que ha sido muy frustrante intentar acomodarme a darle estructura al tiempo. Y creo que lo más frustrante es justamente querer yo automatizarlo todo, pero no saber por dónde empezar. Entonces siento que eso es un poquito difícil.
+
+**Kevin:** Listo. ¿Cuántos pasos o apps usas normalmente para encontrar un hueco libre en común con otra persona?
+
+**Allison:** Pues normalmente lo planeamos por WhatsApp; a veces hacemos un grupo en WhatsApp y pues ahí preguntamos directamente cuáles son los huecos libres. O en su defecto, también utilizamos en los mismos grupos las encuestas. Entonces ponemos como los bloques de horarios más o menos que tiene las personas y ahí ya vamos decidiendo como por promedio.
+
+**Kevin:** Listo. ¿Qué tan seguido te pierdes de algo solo porque no sabías que tus amigos estaban listos?
+
+**Allison:** ¿Qué tan seguido? Yo creo que no mucho, por lo que pues estamos como en contacto, entonces no... no había mucho como ese chance de perderme mucho de cosas.
+
+**Kevin:** Listo, qué chévere. Ahora, ¿Cómo calculas cuánto necesitas sacar para poder pasar?
+
+**Allison:** Pues yo hago como un promedio a mano y luego lo verifico en la calculadora, más o menos.
+
+**Kevin:** Listo. Ahora, en tu experiencia, ¿cómo saber tu nota actual afecta tu vida social versus el estudio?
+
+**Allison:** Pues yo creo que un montón, pues dependiendo si es una nota baja, pues obviamente voy a tener que ocupar mucho más espacio de mi tiempo libre para ponerme al día y para poder como subir esa nota. Entonces afecta un montón, obviamente.
+
+**Kevin:** Listo. Ahora, si tuvieras notas y horarios en un solo lugar, ¿cambiaría cómo usas tus huecos entre clases?
+
+**Allison:** Sí, claro, porque digamos, yo soy una persona que le gusta de verdad como que todo sea lo más automatizado posible o como lo más eficaz posible. Entonces, si yo puedo visualmente ver las notas y también puedo ver los horarios, eso podría ayudarme un montón para luego ya ocuparme o enfocar mi espacio o mi tiempo en planear cosas con mis amigos.
+
+**Kevin:** Listo. Ahora, ¿bajo qué condiciones te sentirías cómoda compartiendo tu horario académico con tus amigos?
+
+**Allison:** Pues digamos que lo que yo diría ahí es que puede ser porque vayamos a sincronizar una clase; o sea, como que en esos casos yo siento que sí es importante. Como si vamos a meter una materia juntos, o también como para justo mirar cuáles son esos huecos en los que nos podríamos ver, como en los que podríamos coincidir.
+
+**Kevin:** Okay, listo. Ahora, ¿qué información específica de tu horario preferirías mantener privada, incluso ante amigos cercanos?
+
+**Allison:** Mmm... Yo creo que el mostrar todo, todo mi horario. Creo que eso sería, pues así como que se me ocurre a mí.
+
+**Kevin:** Listo. Ahora, si pudieras automatizar una sola parte de tu logística diaria como estudiante, ¿qué sería y por qué?
+
+**Allison:** Yo siento que sería muy chévere si se pudiera automatizar todos los exámenes, los quizzes, como los proyectos fijos que van a haber en la materia. O sea, tipo como si el profesor ya tiene esos eventos ya establecidos, pues como que se automatice inmediatamente en mi horario, o sea, sin que yo tenga que hacerlo a mano, manualmente.
+
+**Kevin:** Listo, súper. Eso sería todo, gracias.
+
+## 8) Interview resume
+###1. Schedule Management & Organization
+**Current Workflow:** Allison uses a hybrid method, starting with manual planning before migrating her schedule to Notion and Google Calendar for synchronization.
+
+**Pain Point:** She identifies as someone who is not naturally organized and feels frustrated when trying to give her time structure.
+
+**Automation Desire:** Her main struggle is the desire to automate her planning without knowing exactly where to start.
+
+###2. Group Coordination & Social Logistics
+**Current Tools:** Coordination happens almost exclusively through WhatsApp, where she uses group chats and the poll feature to find time slots based on the group's "average" availability.
+
+**Social Impact:** She doesn't feel she misses out on many events because she stays in constant contact with her friends.
+
+###3. Academic Performance vs. Social Life
+**Grade Tracking:** She calculates her needed scores manually and then double-checks them with a calculator.
+
+**Prioritization:** Knowing her current grades significantly impacts her social life; low grades force her to sacrifice free time to catch up on studies.
+
+**Value Proposition:** She confirms that having grades and schedules in one place would be highly effective, helping her focus her energy on planning social activities once academic requirements are clear.
+
+###4. Privacy & Ideal Features
+**Data Sharing:** She is comfortable sharing her academic schedule specifically for syncing classes or finding "gap hours" to meet up with friends.
+
+**Privacy Boundaries:** She would prefer not to display her entire, detailed schedule to everyone, even close friends.
+
+**The "Dream" Automation:** Her ideal solution would be an automatic sync of exams, quizzes, and project deadlines directly from the professor's syllabus to her calendar to avoid manual entry. 
 
 ## 9) Interview Insights
 #### Interviewed 
-- Name:
-- Profile: 
-- Date:
+- Name: Allison
+- Profile: She is a graduate student in advertising and marketing, and is currently organizing her schedule to begin master's degree courses.
+- Date: 29/01/2026
 
 #### Insight 1
 - **What?**
