@@ -287,26 +287,26 @@ Goal:
 **Kevin:** Listo, súper. Eso sería todo, gracias.
 
 ## 8) Interview resume
-###1. Schedule Management & Organization
+### 1. Schedule Management & Organization
 **Current Workflow:** Allison uses a hybrid method, starting with manual planning before migrating her schedule to Notion and Google Calendar for synchronization.
 
 **Pain Point:** She identifies as someone who is not naturally organized and feels frustrated when trying to give her time structure.
 
 **Automation Desire:** Her main struggle is the desire to automate her planning without knowing exactly where to start.
 
-###2. Group Coordination & Social Logistics
+### 2. Group Coordination & Social Logistics
 **Current Tools:** Coordination happens almost exclusively through WhatsApp, where she uses group chats and the poll feature to find time slots based on the group's "average" availability.
 
 **Social Impact:** She doesn't feel she misses out on many events because she stays in constant contact with her friends.
 
-###3. Academic Performance vs. Social Life
+### 3. Academic Performance vs. Social Life
 **Grade Tracking:** She calculates her needed scores manually and then double-checks them with a calculator.
 
 **Prioritization:** Knowing her current grades significantly impacts her social life; low grades force her to sacrifice free time to catch up on studies.
 
 **Value Proposition:** She confirms that having grades and schedules in one place would be highly effective, helping her focus her energy on planning social activities once academic requirements are clear.
 
-###4. Privacy & Ideal Features
+### 4. Privacy & Ideal Features
 **Data Sharing:** She is comfortable sharing her academic schedule specifically for syncing classes or finding "gap hours" to meet up with friends.
 
 **Privacy Boundaries:** She would prefer not to display her entire, detailed schedule to everyone, even close friends.
