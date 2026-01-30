@@ -87,8 +87,8 @@ Zharick cuenta que cuando se deshace de su ropa hace un proceso largo y todo o n
 
 ## 9) Interview Insights
 #### Interviewed 
-- Name: Shari
-- Profile: Joven adulta; depura/renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas)
+- Name: Zharick
+- Profile: Joven adulta; estudiante de diseño, renueva ropa anualmente (diciembre); suele donar a alguien cercano (señora que le arregla ropa con dos hijas)
 - Date: 28/01/2026
 
 #### Insight 1
