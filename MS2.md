@@ -1,4 +1,3 @@
-Welcome to the ISIS3510-GN35 wiki!
 # MS2
 --- 
 # Problems and Interviews
