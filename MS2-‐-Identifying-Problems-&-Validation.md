@@ -1,6 +1,13 @@
 Welcome to the ISIS3510-GN35 wiki!
 # MS2-O1 — Identifying Problems & Validation 
 --- 
+# Problems and Interviews
+
+## Activity summary
+1) Audio
+
+2) Transcript
+---
 ## Selected Problem 1: **Clothes in Bogotá (Reuse)**
 
 ## 1) Problem Statement  
@@ -575,7 +582,7 @@ This interview was conducted for the Mobile App Development course with Emily, a
 - “Lo más difícil para mí es los salones… voy pasillo por pasillo intentando encontrar.”
 - “Que sea gratis, que esté disponible para iOS y Android y que sea muy clara.”
 
-## Journey Maps  
+# Journey Maps  
 
 ## Journey Map 1 — Donating Clothes  
 **Persona:** _________________________  
