@@ -419,38 +419,43 @@ He also explained that, after spending a significant amount of time at the unive
 
 ## 8) Interview resume 
 
+This interview was conducted for the Mobile App Development course with Emily, an 18 year old Business Administration student. Emily described her first days on campus as positive but overwhelming due to the campus size and complexity. She mainly navigated by asking induction leaders, monitors, and other people, yet still found it difficult to reach places efficiently. She reported being late multiple times because she could not locate specific buildings and especially classrooms (e.g., SD), often ending up searching “hallway by hallway.” For studying, she tends to sit where she sees other students because she lacks clear information about study spaces. For food, she tries different options but struggles to know which places are good, affordable, or crowded. Emily said she would trust and adopt a campus navigation app if it is free, available on both iOS and Android, simple to use, and provides precise, detailed campus information. She also emphasized that student-based recommendations would be highly valuable.
+
 ## 9) Interview Insights
 #### Interviewed 
-- Name:
-- Profile: 
-- Date:
+- Name: Emily
+- Profile: 18 year old Business Administration student; newcomer to campus
+- Date: 29/01/2026
 
 #### Insight 1
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?**: During her first campus visits, she feels impressed but overwhelmed by the campus size.
+- **How?**: She experiences the environment as beautiful yet confusing, because it is hard to orient quickly.
+- **Why? (assumption)**: The campus scale and lack of clear wayfinding references increase cognitive load for newcomers.
+- **Who?**: New students, exchange students, and visitors who are unfamiliar with campus layout.
 
 #### Insight 2
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?**: She relies on asking people (induction leaders/monitors) to navigate to places.
+- **How?**: She repeatedly asks for directions to reach destinations, but guidance is not always concrete or visual.
+- **Why? (assumption)**: There is no single, reliable, step-by-step navigation source, so the “human help” workaround is common but inefficient.
+- **Who?**: Students who need quick orientation and depend on others for directions. 
 
 #### Insight 3
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?**: She arrives late because she cannot locate specific buildings and especially classrooms (e.g., SD).
+- **How?**: She ends up searching without certainty, sometimes walking through corridors until she finds the correct room.
+- **Why? (assumption)**: The main pain point is classroom-level navigation, high-level maps are not enough without detailed indoor guidance.
+- **Who?**: Students with classes in multiple buildings or first-week students learning room codes and building layouts.
 
 #### Insight 4
-- **What?**
-- **How?** 
-- **Why? (assumption)** 
-- **Who?** 
+- **What?**: She struggles to choose where to study and where to eat because information is scattered and not comparable.
+- **How?**: She follows where others sit to study and “tries different places” to eat, but feels uncertain about price, quality, and crowding.
+- **Why? (assumption)**: A clear, free, cross-platform app with detailed locations plus student recommendations reduces uncertainty and boosts adoption.
+- **Who?**: Students making daily decisions about campus services and spaces with limited time and high uncertainty.
 
 ### Key quotes
 ---
+- “Uf preguntando, llegué a todo lado.”
+- “Lo más difícil para mí es los salones… voy pasillo por pasillo intentando encontrar.”
+- “Que sea gratis, que esté disponible para iOS y Android y que sea muy clara.”
 
 ## Journey Maps  
 
