@@ -637,6 +637,8 @@ This interview was conducted for the Mobile App Development course with Emily, a
 The methodology we used for brainstorming was the following. We created a Padlet where each team member proposed an idea on how to solve the problem we selected. Then, if they wished, they could complement their teammates’ ideas with additional comments or suggestions. Finally, each member could leave a “like” on the comment corresponding to the idea they liked the most. Each participant was allowed to leave one like, and the post with the most likes was selected as the idea to be used for the prototype, taking into account the observations made by the other team members.
 
 In this way, no idea was discarded. We listened to everyone’s proposals, understood different perspectives, and considered multiple approaches to the problem. We believe that this methodology helps us avoid bias and allows us to create more critical and balanced solutions, as they are built from contributions made by all participants.
+
+
 ---
 
 # PROTOTYPE
