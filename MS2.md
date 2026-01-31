@@ -630,9 +630,8 @@ This interview was conducted for the Mobile App Development course with Emily, a
 ---
 
 # Brainstorming
-![Image Padlet](
-<img width="1220" height="860" alt="image" src="https://github.com/user-attachments/assets/c3ea6772-b2ee-4fd8-a55c-8a96c703e232" />
-)
+
+![Image Brainstor](https://imgur.com/a/H4ZxVH2)
 
 The methodology we used for brainstorming was the following. We created a Padlet where each team member proposed an idea on how to solve the problem we selected. Then, if they wished, they could complement their teammates’ ideas with additional comments or suggestions. Finally, each member could leave a “like” on the comment corresponding to the idea they liked the most. Each participant was allowed to leave one like, and the post with the most likes was selected as the idea to be used for the prototype, taking into account the observations made by the other team members.
 
