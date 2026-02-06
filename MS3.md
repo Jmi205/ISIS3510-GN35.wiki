@@ -18,7 +18,7 @@
 
 
 ### Emphaty Map 1
-<img width="1920" height="1080" alt="Copy of Empathy Map Whiteboard in Blue Green Bold Corporate Style" src="https://github.com/user-attachments/assets/d29e3abb-3744-4bbf-a17f-88abd5f7230f" />
+<img width="1384" height="1080" alt="Copy of Empathy Map Whiteboard in Blue Green Bold Corporate Style" src="https://github.com/user-attachments/assets/35146700-5e60-435e-ad57-4c0447e7dbab" />
 
 ---
 
