@@ -56,6 +56,9 @@
 
 
 ### Persona 1
+<img width="1521" height="1636" alt="Persoa1 drawio" src="https://github.com/user-attachments/assets/4b56c5f3-1d3e-438e-8d48-1f14c0ac1e7f" />
+
+
 ---
 
 
