@@ -78,5 +78,5 @@ Our solution a marketplace where people can post their used clothes for sale, al
 ---
 
 
-_**Note:** The images used on this page are available in our [Resources Link](TU_LINK_AQUÍ) for better visibility and higher resolution._
+_**Note:** The images used on this page are available in our [Resources Link](https://github.com/Jmi205/ISIS3510-GN35/wiki/Resources) for better visibility and higher resolution._
 ---
