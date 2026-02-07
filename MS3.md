@@ -11,7 +11,7 @@ Each member of the group had to write on a Padlet an idea they believed could so
 ## Decision Process
 ---
 
-
+In order to select the final idea for the semester, we used a structured brainstorming process using divergence and convergence strategies. First, the divergence phase, each member individually proposed a solution on a padlet board, this allowed a wide range of perspectives and alternatives, without criticism. Then, in the convergence phase, we collectively analyzed all the proposals and discussed the strengths and weaknesses of each one. Instead of discarding ideas, we identifies the most valuable aspects of each one and combined them into a single solution. Through this decision process, we selected a marketplace application for buying, selling and donating second had clothing. 
 
 ## Empathy Maps
 ---
@@ -70,9 +70,15 @@ Each member of the group had to write on a Padlet an idea they believed could so
 
 ### Persona 2
 ---
+<img width="1634" height="1636" alt="Persona1 drawio" src="https://github.com/user-attachments/assets/1260d4f8-ac2f-4555-b5c5-1c904fd694be" />
+
+
 
 ### Persona 3
 ---
+
+<img width="1521" height="1636" alt="Persona2" src="https://github.com/user-attachments/assets/2ea0b475-6bd3-4ad8-9f59-7e89b2383b26" />
+
 
 
 ## Description of the solution 
