@@ -43,6 +43,9 @@
 
 
 ### Emphaty Map 4
+<img width="1400" height="1080" alt="Empathy Map - Pablo Urbina" src="https://github.com/user-attachments/assets/c442e4da-15d7-4943-9261-292198846755" />
+
+
 ---
 
 
