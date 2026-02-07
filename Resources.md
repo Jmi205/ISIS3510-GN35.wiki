@@ -1,0 +1,3 @@
+To ensure the integrity and optimal viewing of our documentation, all visual assets (such as UML diagrams, empathy maps, and prototypes) and non-text file formats have been centralized in our Google Drive repository. If any graphic or diagram does not render correctly within this Wiki due to platform limitations, please refer to the provided link to access the original high-resolution versions.
+
+[📂 Access the Google Drive Folder] https://drive.google.com/drive/folders/18lvMmjjbGEqw5hweeRII7VnP--6J2T2Q?usp=sharing
