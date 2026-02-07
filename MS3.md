@@ -1,11 +1,11 @@
-![alt](url)# MS3
+# MS3
 ---
 
 
 ## Explanation and evidence of brainstorming procces
 ---
 Each member of the group had to write on a Padlet an idea they believed could solve the proposed problem. Afterwards, we met to discuss which idea was the best based on what we had written. It is important to highlight that during this discussion no idea was discarded; instead, we aimed to reach a consensus among all members by gathering the best aspects of each proposal and combining them into a single solution. The purpose of this method was to understand each member’s perspective regarding the problem. The following image is the result of the incial brainstorm process. 
-<img width="1920" height="1080" alt="Empathy Map - Juan Delgado" src="https://github.com/user-attachments/assets/2ef8a69a-2502-4375-889c-1e68cd80b7c8" />
+<img width="1790" height="736" alt="brainstorm" src="https://github.com/user-attachments/assets/ea4e50a5-f4b2-4a10-afb2-242729578493" />
 
 
 ## Decision Process
