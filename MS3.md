@@ -38,6 +38,7 @@
 
 ### Emphaty Map 3
 ---
+<img width="1162" height="811" alt="image" src="https://github.com/user-attachments/assets/eee71624-0af7-464f-b930-0183510a359f" />
 
 
 
