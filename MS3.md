@@ -74,9 +74,9 @@
 
 
 ## Description of the solution
+
 Our solution a marketplace where people can post their used clothes for sale, along with a space to browse and buy second-hand clothes, these solves the problem by removing the stress of figuring out where to buy or sell second-hand items and bringing everything together in one place, our mobile app. Additionally, the solution will include a section where users who want to donate their clothing can connect with wellknown and trustworthy foundations, so they can donate second-hand clothing in a fast, safe, and reliable way.
 ---
-
 
 _**Note:** The images used on this page are available in our [Resources Link](https://github.com/Jmi205/ISIS3510-GN35/wiki/Resources) for better visibility and higher resolution._
 ---
