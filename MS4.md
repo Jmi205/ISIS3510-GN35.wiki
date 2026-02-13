@@ -28,7 +28,6 @@ Catalina
 
 **Solution:** Make the process smaller and easier to finish. Instead of one huge session, the app nudges her to do quick, short rounds (15–20 minutes), with simple buckets like “keep / donate / fix / not sure.” It helps her move little by little and actually get to the donating part without burning out.
 
----
 
 ## PAS 2 — Trust is the real blocker for donating
 
@@ -37,7 +36,7 @@ Catalina
 **Alternative:** She keeps donating only through her personal network. It feels safe, but it depends on having the right person available and it doesn’t scale when she has a lot to give away.
 
 **Solution:** Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
-
+---
 Pablo 
 
 
@@ -49,7 +48,6 @@ Pablo
 
 **Solution:** Make donation easy to finish. The app helps her pick a verified drop-off option that fits her routine (hours, distance, what they accept) and lets her plan a quick drop-off moment. A simple reminder + “fast route” info can turn “I’ll take it someday” into “done.” She’d use a tool like this if it shows verified points and clear rules, and she even mentions options like H&M drop-off. 
 
----
 
 ## PAS 2 — “I might wear it again” (letting go)
 
