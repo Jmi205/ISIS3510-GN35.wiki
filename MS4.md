@@ -13,7 +13,7 @@ We’ll make donating clothes simple and trustworthy inside the app. Users can q
 ***
 
 # Analytics Persona
-
+<img width="1920" height="1080" alt="Mapsnavigation (Google Maps  Apple Maps) for routes + distance  Calendarreminders (optional) for scheduled drop-offs  Notifications (push) for reminders and status updates  Optional sign-in provid" src="https://github.com/user-attachments/assets/e31286b2-4ae1-446d-9750-94e657f194e6" />
 
 ***
 
