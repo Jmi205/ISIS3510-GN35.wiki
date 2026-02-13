@@ -80,7 +80,6 @@ Daniel
 
 ***
 # Context Canvas
-![Context canvas](https://github.com/user-attachments/assets/e31286b2-4ae1-446d-9750-94e657f194e6)
 <img width="1298" height="780" alt="image" src="https://github.com/user-attachments/assets/f5e5c702-04a0-465b-8d69-d051894e9d24" />
 
 ***
