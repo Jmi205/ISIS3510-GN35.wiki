@@ -38,8 +38,6 @@ Catalina
 
 **Solution:** Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
 
-Si me dices **qué formato exacto les piden en los slides** (ej. en bullets cortos o en 1–2 líneas por caja), te lo dejo aún más “copiable” para Lucidchart.
-
 
 ***
 # Context Canva
