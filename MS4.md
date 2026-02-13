@@ -38,6 +38,28 @@ Catalina
 
 **Solution:** Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
 
+Pablo 
+
+
+## PAS 1 — “It’s in the car… and it stays there” (follow-through)
+
+**Problem:** Beatriz already has the intention to donate. She bags the clothes and even puts them in her car to take them to church, but then time gets in the way and the bags just sit there.  She doesn’t lack goodwill—she lacks a simple way to actually complete the last step.
+
+**Alternative:** She keeps the clothes in the car (or moves them back home), and donating becomes something she’ll “do later,” usually pushed to a once-a-year moment. 
+
+**Solution:** Make donation easy to finish. The app helps her pick a verified drop-off option that fits her routine (hours, distance, what they accept) and lets her plan a quick drop-off moment. A simple reminder + “fast route” info can turn “I’ll take it someday” into “done.” She’d use a tool like this if it shows verified points and clear rules, and she even mentions options like H&M drop-off. 
+
+---
+
+## PAS 2 — “I might wear it again” (letting go)
+
+**Problem:** While sorting, Beatriz gets stuck on certain items because they feel meaningful or she remembers looking good in them. She hesitates: “maybe I’ll keep it… it looked nice on me.”  That emotional pause slows the process and makes it easier to postpone donating.
+
+**Alternative:** She keeps more than she planned, or delays the decision entirely with the classic “it might fit again” / “it might come back in fashion” thinking. 
+
+**Solution:** Give her a gentle, low-pressure sorting flow. The app supports a “maybe” box with a simple rule (e.g., set aside and decide later), plus quick prompts that help her separate “I love this” from “I’m keeping it just in case.” It also reinforces that donating through places she trusts (like organizations doing charity work) feels safe and purposeful. 
+
+
 
 ***
 # Context Canva
