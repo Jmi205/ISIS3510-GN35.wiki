@@ -18,6 +18,27 @@ We’ll make donating clothes simple and trustworthy inside the app. Users can q
 ***
 
 # PAS (Problem - Alternative - Solution)
+Catalina
+
+## PAS 1 — The “all-or-nothing” clean-out that becomes overwhelming
+
+**Problem:** When Zharick gets rid of clothes, she goes full “everything out.” She tries things on, sorts by how much she uses them and their condition, and it turns into a long session—around 5 hours. She usually does it once a year, especially in December after buying new clothes. The hardest part isn’t only deciding what stays or goes, it’s seeing the pile and feeling like it’s too much. She’s even stopped mid-way because it felt overwhelming and just put everything back.
+
+**Alternative:** She postpones it. She stores everything again, tells herself she’ll do it later, and the cycle repeats until the next big “clean-out day.”
+
+**Solution:** Make the process smaller and easier to finish. Instead of one huge session, the app nudges her to do quick, short rounds (15–20 minutes), with simple buckets like “keep / donate / fix / not sure.” It helps her move little by little and actually get to the donating part without burning out.
+
+---
+
+## PAS 2 — Trust is the real blocker for donating
+
+**Problem:** Zharick doesn’t feel comfortable with anonymous donations. She’d rather give clothes to someone she knows and trusts (like the woman who helps adjust her clothes) because she feels sure the clothes will be used. She also has a personal trust barrier around donating to strangers, including beliefs about the “energy” connected to clothes. She *would* see value in a donation tool, but only if it feels very trustworthy—verified points and strong reviews. Without real social proof, she wouldn’t use it.
+
+**Alternative:** She keeps donating only through her personal network. It feels safe, but it depends on having the right person available and it doesn’t scale when she has a lot to give away.
+
+**Solution:** Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
+
+Si me dices **qué formato exacto les piden en los slides** (ej. en bullets cortos o en 1–2 líneas por caja), te lo dejo aún más “copiable” para Lucidchart.
 
 
 ***
