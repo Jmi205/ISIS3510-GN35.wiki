@@ -13,7 +13,6 @@ We’ll make donating clothes simple and trustworthy inside the app. Users can q
 ***
 
 # Analytics Persona
-![Context canvas](https://github.com/user-attachments/assets/e31286b2-4ae1-446d-9750-94e657f194e6)
 
 
 ***
@@ -81,6 +80,7 @@ Daniel
 
 ***
 # Context Canvas
+![Context canvas](https://github.com/user-attachments/assets/e31286b2-4ae1-446d-9750-94e657f194e6)
 
 ***
 
