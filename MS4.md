@@ -55,7 +55,26 @@ Pablo
 
 **Alternative:** She keeps more than she planned, or delays the decision entirely with the classic “it might fit again” / “it might come back in fashion” thinking. 
 
-**Solution:** Give her a gentle, low-pressure sorting flow. The app supports a “maybe” box with a simple rule (e.g., set aside and decide later), plus quick prompts that help her separate “I love this” from “I’m keeping it just in case.” It also reinforces that donating through places she trusts (like organizations doing charity work) feels safe and purposeful. 
+**Solution:** Give her a gentle, low-pressure sorting flow. The app supports a “maybe” box with a simple rule (e.g., set aside and decide later), plus quick prompts that help her separate “I love this” from “I’m keeping it just in case.” It also reinforces that donating through places she trusts (like organizations doing charity work) feels safe and purposeful.
+
+---
+Daniel
+
+## PAS 1 — Listing clothes feels slow and exhausting
+
+**Problem:** Valeria wants to sell or donate clothes she no longer uses, but listing each item takes too long. She needs to take photos, write details, define size, condition, and price. She gets tired and ends up storing bags without posting anything.
+
+**Alternative:** She postpones it, or uploads low-quality listings with minimal information and gets little interest.
+
+**Solution:** The app reduces effort with a fast listing flow. It suggests category, size, condition, and price, provides templates, and includes a simple quality checklist. This helps her publish in under a minute and increases the chance of getting matches.
+
+## PAS 2 — Handoffs feel risky and people often don’t show up
+
+**Problem:** When someone is interested, coordinating the handoff feels uncertain. Valeria worries about scams, cancellations, and wasting time going to a meetup where the other person does not show up.
+
+**Alternative:** She stops replying, sells only to people she knows, or gives up and donates informally without control or verification.
+
+**Solution:** The app improves safety and follow-through using verified meetup points, suggested time windows, attendance confirmation, and user ratings. It also offers delivery or safe pickup options to reduce risk and no-shows.
 
 
 
