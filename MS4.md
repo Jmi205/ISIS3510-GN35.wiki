@@ -35,7 +35,10 @@ Catalina
 
 **Alternative:** She keeps donating only through her personal network. It feels safe, but it depends on having the right person available and it doesn’t scale when she has a lot to give away.
 
-**Solution:** Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
+
+
+ **Solution:**  Build trust into the experience from the start. The app shows verified donation points, clear details about who they are and what happens after drop-off, plus ratings/reviews that feel real. If the reputation is strong enough, she can choose a place with confidence instead of avoiding donation because it feels anonymous.
+
 ---
 Pablo 
 
@@ -76,6 +79,24 @@ Daniel
 
 **Solution:** The app improves safety and follow-through using verified meetup points, suggested time windows, attendance confirmation, and user ratings. It also offers delivery or safe pickup options to reduce risk and no-shows.
 
+--- 
+Juanmi
+
+## PAS 1 - "I don't know where my clothes actually go"
+
+**Problem: ** Sofia wants to donate clothes responsibly, but she distrusts about what happens after she drops them off. She worries the clothes might be resold, discarded or not reach people who actually need them. 
+
+**Alternative: ** She ends up keeping the clothes at home while she "research for a good cause", or she end ups giving them randomly to someone close just to get rid of them. 
+
+**Solution: ** The app provides transparency in the transaction. Each user or organization have to show who they are, what they do with the clothes and who benefits from the donation. After donating or transaction, users can see confirmation and impact information. 
+
+## PAS 2 - "I'm not sure my clothes are aceptable"
+
+**Problem: ** Sofia has clothes she no longer wears, but she is unsure whether they are appropriate for donation. Information about donation usually is unclear, she keeps postponing sorting the clothes afraid of wasting time or being rejected. 
+
+**Alternative: ** She postpones donating and stores clothes indefinitely, or she throws some items away, and those might still be usable
+
+**Solution: ** The app clearly shows what each donation point accepts. A simple checklist helps she quickly classify items and match them with the correct organization.  
 
 
 ***
