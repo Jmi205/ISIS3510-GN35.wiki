@@ -96,8 +96,27 @@ Juanmi
 
 **Alternative: ** She postpones donating and stores clothes indefinitely, or she throws some items away, and those might still be usable
 
-**Solution: ** The app clearly shows what each donation point accepts. A simple checklist helps she quickly classify items and match them with the correct organization.  
+**Solution: ** The app clearly shows what each donation point accepts. A simple checklist helps she quickly classify items and match them with the correct organization.
 
+---  
+Kevin
+
+## PAS 1 - The "Will it fit my style?" uncertainty
+
+**Problem:** A major barrier for users when considering second-hand clothes is the inability to visualize how a piece will look with their existing wardrobe. They see an item they like in the app, but they hesitate and stop the process because they aren't sure if it actually matches their style or the clothes they already own.
+
+**Alternative:** The user ends up buying new clothes from fast-fashion retailers because those stores provide professional styling and mannequins that show complete outfits, leading to more textile waste.
+
+**Solution:** Leverage the "Outfit Generator" feature from the app's design. The app allows users to virtually "pair" the listed item with photos of their own digital closet. This removes the aesthetic doubt, reduces the risk of a "bad purchase," and encourages the circular exchange of clothes.
+
+
+## PAS 2 - Safety concerns during physical handoffs
+
+**Problem:** When users see the "Map Location" feature, a natural fear arises about meeting a stranger in an unverified or secluded spot to exchange clothes. This safety concern often leads users—especially younger ones—to abandon the transaction at the last minute to avoid personal risk.
+
+**Alternative:** Users limit their exchanges only to close friends or family, which drastically reduces the app’s reach and the variety of clothing available for the community.
+
+**Solution:** Use the map to highlight "Verified Safe Zones" (such as partner cafes, malls, or spots with security cameras) for the meetups. The app’s integrated chat facilitates the coordination, and a secure QR code confirmation at the meeting point ensures the transaction is completed safely and verified by both parties.
 
 ***
 # Context Canvas
