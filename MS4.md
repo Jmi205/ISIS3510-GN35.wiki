@@ -13,6 +13,7 @@ We’ll make donating clothes simple and trustworthy inside the app. Users can q
 ***
 
 # Analytics Persona
+<img width="1521" height="1636" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/9e52d50a-f434-4979-99ec-ae7d9cee7bc4" />
 
 
 ***
