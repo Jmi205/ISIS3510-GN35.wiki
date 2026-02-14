@@ -152,7 +152,7 @@ Kevin
 # VD Map
 The following is the VD Map, for more details reach the following link. 
 
-<img width="60000" height="4000" alt="VD Map GN 35" src="https://github.com/user-attachments/assets/8f4efa2d-c8b7-4f1c-b36c-1e005cebb838" />
+<img width="600" height="400" alt="VD Map GN 35" src="https://github.com/user-attachments/assets/8f4efa2d-c8b7-4f1c-b36c-1e005cebb838" />
 
 
 ***
