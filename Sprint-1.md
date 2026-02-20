@@ -118,6 +118,11 @@ Kevin
 **Solution:** Use the map to highlight "Verified Safe Zones" (such as partner cafes, malls, or spots with security cameras) for the meetups. The app’s integrated chat facilitates the coordination, and a secure QR code confirmation at the meeting point ensures the transaction is completed safely and verified by both parties.
 
 ***
+# Context Canvas
+<img width="1298" height="780" alt="image" src="https://github.com/user-attachments/assets/f5e5c702-04a0-465b-8d69-d051894e9d24" />
+
+***
+
 
 # Personas
 
@@ -161,9 +166,6 @@ Kevin
 
 ***
 # VD Map
-The following is the VD Map, for more details reach the following link (https://drive.google.com/drive/folders/18lvMmjjbGEqw5hweeRII7VnP--6J2T2Q?usp=sharing). 
-
-<img width="1500" height="800" alt="VD Map GN 35" src="https://github.com/user-attachments/assets/8f4efa2d-c8b7-4f1c-b36c-1e005cebb838" />
 
 
 ***
