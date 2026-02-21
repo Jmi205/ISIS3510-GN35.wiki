@@ -160,17 +160,17 @@ Kevin
 # Personas
 
 ## Prospective 
-###Basic Info
+### Basic Info
 Name: Laura Rincón
 Role: Operations Coordinator form a ONG
 Location: Bogotá
 
-###Type: Prospective User
-Context: Runs drop-off operations and sorting capacity,she needs verified points, clear requirements, and trust signals to reduce fraud and unsuitable donations.
-Persona Goals: stable donation flow, fewer rejected items, stronger trust and transparency, better planning.
-Persona Pain Points: unpredictable volume, unsuitable items, low traceability, hard to plan staff/logistics.
+### Type: Prospective User
+- Context: Runs drop-off operations and sorting capacity,she needs verified points, clear requirements, and trust signals to reduce fraud and unsuitable donations.
+- Persona Goals: stable donation flow, fewer rejected items, stronger trust and transparency, better planning.
+- Persona Pain Points: unpredictable volume, unsuitable items, low traceability, hard to plan staff/logistics.
 
-###Business Questions
+### Business Questions
 - Which donation drop-off points are within ≤ X km of the user?
 - At which step of the Donate and Sell funnels does the highest drop-out occur?
 - Which core app functionalities are used the least?
