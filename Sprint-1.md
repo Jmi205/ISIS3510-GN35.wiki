@@ -10,41 +10,45 @@ Donating clothes shouldn’t feel like a project, but it often does. People want
 We’ll make donating clothes simple and trustworthy inside the app. Users can quickly find nearby drop-off points that match what they want to donate, see clear requirements (what’s accepted, hours, distance), and donate through vetted organizations so they feel confident their clothes actually reach someone. The app guides them step by step, removes uncertainty, and helps turn “I should donate this” into a completed donation with less effort and more trust.
 
 ## Revenue Model
-Swappio uses a freemium + service commission revenue model.
+Model type
 
-Core experience (free): Users can search for nearby verified drop-off points on a map, check what each organization accepts, and follow a guided flow to complete a donation. Keeping this free supports adoption and maximizes social/environmental impact.
+Swappio uses a Freemium + Transaction Commission + Service Commission model. The core experience (listing, browsing, and choosing donation vs. second-hand sale) remains free to maximize adoption and impact.
 
-Commission for a service (paid convenience): Swappio offers optional pickup/delivery through partners. If a user chooses this convenience, Swappio takes a small commission per completed service (transaction-based). Users only pay when they select this option.
+How it works
 
-Optional in-app purchases (freemium add-ons): Swappio can offer optional paid features such as:
+Swappio generates revenue through three complementary streams. First, when a user sells an item classified as second-hand, Swappio charges a small commission per completed sale (donations remain free). Second, Swappio offers optional pickup/delivery through logistics partners; if a user chooses this convenience, Swappio earns a commission per completed service. Third, Swappio offers optional in-app purchases such as temporary featured placement for listings (to increase local visibility) and premium convenience features like advanced scheduling or priority support.
 
-Donation-campaign boost for organizations (temporary featured placement to increase visibility).
+Why this model fits
 
-Premium convenience features for users (e.g., advanced scheduling options or priority support).
-
-This model monetizes convenience and services, not personal data, and keeps donating accessible for everyone.
+This model keeps the social and environmental mission accessible (donations are not paywalled) while monetizing optional value (sales and convenience). It also avoids relying on personal data monetization.
 
 ## Value Proposal
-Positioning statement:
-Swappio helps people who want to donate clothes quickly and responsibly find nearby, verified drop-off points and clear donation requirements—so donating takes minutes, not hours—because we centralize trusted locations, acceptance rules, and guidance in one simple flow.
 
-PAS (Problem – Approach – Solution):
+Positioning statement
 
-Problem: People want to donate clothes, but they often don’t know where to go, what each place accepts, or whether the destination is trustworthy. This uncertainty creates friction and leads to postponing or abandoning donations.
+Swappio helps people give clothing a second life by making it easy to either donate items or sell them as second-hand when they are in good condition, using a location-based experience to connect users with nearby options quickly and safely.
 
-Approach: Use a map-based donation experience with verified organizations, clear acceptance requirements, and a simple guided flow.
+PAS (Problem – Approach – Solution)
 
-Solution: Swappio shows verified donation locations nearby, what they accept, schedules, and step-by-step guidance so users can complete donations confidently and efficiently.
+Problem: People postpone getting rid of clothes because donating is inconvenient and uncertain (where to go, what is accepted, trust), while many reusable garments that could be sold second-hand stay stored at home or end up as waste due to friction.
+Approach: Combine a marketplace flow with a condition-based decision (donate vs. second-hand sale) and a map-based experience to reduce effort and improve clarity.
+Solution: Swappio lets users list items, classify them by condition, and either connect to verified donation points (for donations) or to nearby buyers (for second-hand sales), guided by clear requirements and a straightforward flow.
 
-Key value delivered:
+User needs
 
-For donors: less time and uncertainty; clear guidance; trusted destinations.
+Users need a fast, simple way to decide what to do with each garment (donate or sell), find nearby options, and complete the process with confidence.
 
-For organizations: improved visibility and better-prepared donations (items aligned with their needs).
+Pain points (frequency/intensity)
 
-For society/environment: higher donation completion, reduced textile waste, and stronger local redistribution.
-***
+Friction is frequent (every closet clean-out) and high intensity (uncertainty, time wasted, coordination issues), which leads to abandonment (“I’ll do it later”).
 
+Alternatives
+
+Users currently rely on social media, asking friends, informal groups, random drop-offs, or simply keeping the clothes at home.
+
+Reachability
+
+High: the target audience already uses mobile marketplaces and map-based apps. Swappio can be reached through campus/community channels, social media, and partnerships with donation points and second-hand communities.
 # PAS (Problem - Alternative - Solution)
 Catalina
 
