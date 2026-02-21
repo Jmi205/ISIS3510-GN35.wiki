@@ -293,4 +293,15 @@ Kevin
 
 ***
 
+# Feedback UX/UI
+Recommendations: 
+- A Block Option o Verification System, so we stop bad behavior and protect users while interacting with each other. 
+- The green Color Palette is Ok, but some times is too much green. 
+- Maybe a secondary color, the actual palette looks like a bank or Falabella app
+- Differentiation by color of clothes for sell and donation 
+
+In general aspects people like the colors and the design we use, liquid glass looks modern and user friendly. The green color projects the recycling spirit that we want to transmit through the app.
+
+
+
 
