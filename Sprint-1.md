@@ -205,7 +205,8 @@ Kevin
 # Empathy Map
 
 ### Emphaty Map 1
-[EMV.pdf](https://github.com/user-attachments/files/25455733/EMV.pdf)
+<img width="890" height="748" alt="image" src="https://github.com/user-attachments/assets/d0773599-3054-4d00-82b4-4eaa37ffc5c8" />
+
 
 
 
