@@ -209,8 +209,8 @@ Kevin
 
 | Scenario Name | User Action | System Response | Execution Context |
 | ------------- | ----------- | --------------- | ----------------- |
-|      a         |             |                 |                   |
-|               |             |                 |                   |
+| Guidance un process of donation | The user selects the Donate feature and chooses a nearby drop-off location | The system displays a guided menu where user can look at verifies organizations, requirements and confirm the donation | Normal operation, with internet and location services |
+| Contact a Seller | Ther user searches for secondhand clothing and selects an item in the listing | The systems display the item and the details (Size, Date, Condition, Price, Photos) and enables a secure messaging/contact feature with the seller| Normal operation, with internet connection and user logged|
 |               |             |                 |                   |
 |               |             |                 |                   |
 |               |             |                 |                   |
@@ -227,8 +227,8 @@ Kevin
 
 | Scenario Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
 | ------------- | ------------------ | ---------------------- | ---------------------- | --------------- |
-|               |                    |                        |                        |                 |
-|               |                    |                        |                        |                 |
+| Nearby Drop-off Search Performance | Performance, Usability | The app is Open and the location services are enabled | The user request nearby drop-off points while other users are querying simultaneously | The systems retrieve and displays the information required about drop-off locations within ≤ 2 seconds |
+| Secure Transaction Verification | Security, Trust | User is looking to a transaction to another user/organization | A malicious or unverified user/organization attempts to appear in search results | The system is able to filter out unverified or already reported users/orgs and only shows the approved ones, preventing the user from selecting unsafe options |
 |               |                    |                        |                        |                 |
 |               |                    |                        |                        |                 |
 |               |                    |                        |                        |                 |
