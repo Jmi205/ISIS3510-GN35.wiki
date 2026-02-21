@@ -255,7 +255,7 @@ Kevin
 # VD Map
 The following is the VD Map, for more details reach the following link (https://drive.google.com/drive/folders/18lvMmjjbGEqw5hweeRII7VnP--6J2T2Q?usp=sharing). 
 
-<img width="1400" height="941" alt="image" src="https://github.com/user-attachments/assets/eafc90d5-a014-4ef4-8785-da73b5d14529" />
+<img width="1400" height="800" alt="image" src="https://github.com/user-attachments/assets/eafc90d5-a014-4ef4-8785-da73b5d14529" />
 
 
 ***
