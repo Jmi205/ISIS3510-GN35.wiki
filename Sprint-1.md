@@ -207,10 +207,35 @@ Kevin
 
 # Functional Escenarios
 
+| Scenario Name | User Action | System Response | Execution Context |
+| ------------- | ----------- | --------------- | ----------------- |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+|               |             |                 |                   |
+
 ***
 
 # Quality Scenarios
 
+| Scenario Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
+| ------------- | ------------------ | ---------------------- | ---------------------- | --------------- |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
+|               |                    |                        |                        |                 |
 
 ***
 
