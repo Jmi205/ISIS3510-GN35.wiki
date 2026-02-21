@@ -186,6 +186,8 @@ Kevin
 ## Type 3
 -  At which step of the Donate and Sell funnels does the highest drop-out occur?
 -  Which core app functionalities are used the least?
+-  Which core app functionalities are used the most?
+-  How long it takes to complete a donation and where the delays ocurr? 
   
 ## Type 4
 -  In which areas and time slots do we see the highest concentration of donation attempts vs. confirmed donations (cumulative and historical)?
@@ -204,8 +206,27 @@ Kevin
 ***
 
 # Functional Escenarios
-
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8.
+9. 
+10. 
 # Quality Scenarios
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8.
+9. 
+10. 
 
 
 
