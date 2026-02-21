@@ -211,8 +211,8 @@ Kevin
 | ------------- | ----------- | --------------- | ----------------- |
 | Guidance un process of donation | The user selects the Donate feature and chooses a nearby drop-off location | The system displays a guided menu where user can look at verifies organizations, requirements and confirm the donation | Normal operation, with internet and location services |
 | Contact a Seller | Ther user searches for secondhand clothing and selects an item in the listing | The systems display the item and the details (Size, Date, Condition, Price, Photos) and enables a secure messaging/contact feature with the seller| Normal operation, with internet connection and user logged|
-|               |             |                 |                   |
-|               |             |                 |                   |
+|Confirm donation at a verified drop-off point|The user selects Donate, chooses a verified drop-off point on the map, and taps I’m here to confirm delivery|The system shows the drop-off instructions and requirements, generates a unique QR/PIN for confirmation, registers the donation after validation, and displays a donation status/receipt|Normal operation, with internet, GPS/location services enabled, and user logged in.|
+|Buy second-hand item using a verified safe meeting zone|The user selects a second-hand item, taps Buy, and chooses Meet-up in a Verified Safe Zone to propose a time and place|The system suggests nearby verified safe zones, enables in-app coordination, creates a handoff code (QR/PIN) for the meeting, marks the item as sold after confirmation, and prompts both users to rate the transaction|Normal operation, with internet connection, user logged in, and location services available|
 |               |             |                 |                   |
 |               |             |                 |                   |
 |               |             |                 |                   |
@@ -229,7 +229,7 @@ Kevin
 | ------------- | ------------------ | ---------------------- | ---------------------- | --------------- |
 | Nearby Drop-off Search Performance | Performance, Usability | The app is Open and the location services are enabled | The user request nearby drop-off points while other users are querying simultaneously | The systems retrieve and displays the information required about drop-off locations within ≤ 2 seconds |
 | Secure Transaction Verification | Security, Trust | User is looking to a transaction to another user/organization | A malicious or unverified user/organization attempts to appear in search results | The system is able to filter out unverified or already reported users/orgs and only shows the approved ones, preventing the user from selecting unsafe options |
-|               |                    |                        |                        |                 |
+||||||
 |               |                    |                        |                        |                 |
 |               |                    |                        |                        |                 |
 |               |                    |                        |                        |                 |
