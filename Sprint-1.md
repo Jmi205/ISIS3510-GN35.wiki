@@ -161,9 +161,9 @@ Kevin
 
 ## Prospective 
 ### Basic Info
-Name: Laura Rincón
-Role: Operations Coordinator form a ONG
-Location: Bogotá
+- Name: Laura Rincón
+- Role: Operations Coordinator form a ONG
+- Location: Bogotá
 
 ### Type: Prospective User
 - Context: Runs drop-off operations and sorting capacity,she needs verified points, clear requirements, and trust signals to reduce fraud and unsuitable donations.
