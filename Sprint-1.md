@@ -270,7 +270,7 @@ Kevin
 |Donation Appointment Reminder|The user schedules a specific time for a drop-off at a verified point.|The system saves the appointment and sends a push notification 2 hours before the scheduled time.|Normal operation, requiring background notification permissions.|
 |Supply vs. Demand Insights|An organization manager checks which clothing items are most needed in their area.|The system generates a "Supply vs Demand Gap Analysis" report based on active listings and search history.|Normal operation, processing cumulative historical data from the area.|
 |Report and Block a Suspicious User |The user opens a chat with a buyer or seller and taps Report, selects a reason, and blocks the profile.|The system records the report, blocks future messages and requests from that profile, updates the user’s risk score, and shows a confirmation with next steps.         |Normal operation, user logged in, internet connection available.|
-|Foundation Donation Intake Confirmation|A foundation coordinator scans the donor’s QR code at the drop-off point and confirms item categories and condition. | The system validates the QR, registers the donation as received, updates inventory and impact metrics, and sends the donor a receipt and impact tracking entry.|Normal operation at a verified drop-off location, coordinator logged in, internet connection available, camera permission enabled.                   |
+|Foundation Donation Intake Confirmation|A foundation coordinator scans the donor’s QR code at the drop off point and confirms item categories and condition. | The system validates the QR, registers the donation as received, updates inventory and impact metrics, and sends the donor a receipt and impact tracking entry.|Normal operation at a verified drop-off location, coordinator logged in, internet connection available, camera permission enabled.                   |
 
 
 ***
@@ -287,8 +287,8 @@ Kevin
 |Information Update Reliability|Reliability, Trust.|A drop-off point unexpectedly changes its holiday hours.|The administrator updates the hours in the backend service.|The system pushes an immediate update to all users who have that point saved as a "Favorite".|
 |Inclusive UI Accessibility|Usability.|An older user (e.g., Beatriz, age 61) is using the app for the first time.|The user tries to navigate the app under high-glare outdoor lighting.|The system uses high-contrast colors, large tap targets, and readable text sizes by default.|
 |Fraudulent Profile Detection|Security, Accountability.|A user profile accumulates multiple reports or frequent cancellations.|The system calculates a "Risk (User) Profile" based on recent telemetry.|The system automatically flags the profile for manual review and limits their ability to request new items.|
-|               |                    |                        |                        |                 |
-|               |                    |                        |                        |                 |
+|Recommendation Response Time|Performance, Usability |The app is open on the Home feed and the user applies filters (size, category, price range).                |The user scrolls quickly and updates filters multiple times in a short period. |The system refreshes recommendations in ≤ 2 seconds in most cases, keeps scrolling smooth, and shows a loading skeleton if results take longer.|
+|Push Notification Delivery Reliability|Reliability, Usability |The user has a scheduled donation appointment and notifications are enabled. |The device enters battery saver mode or has intermittent connectivity before the reminder time.|The system retries delivery and ensures the reminder arrives within a few minutes; if delivery fails, the app shows the reminder as an in-app banner the next time the user opens the app.|
 
 
 ***
