@@ -204,6 +204,12 @@ Kevin
 
 # Empathy Map
 
+### Emphaty Map 1
+[EMV.pdf](https://github.com/user-attachments/files/25455733/EMV.pdf)
+
+
+
+
 ***
 
 # Business Questions
