@@ -160,7 +160,7 @@ Kevin
 # Personas
 
 ## Prospective 
-### Basic Info
+1) ### Basic Info
 - Name: Laura Rincón
 - Role: Operations Coordinator form a ONG
 - Location: Bogotá
@@ -178,6 +178,22 @@ Kevin
 - How long it takes to complete a donation and where the delays ocurr?
 - In which areas and time slots do we see the highest concentration of donation attempts vs. confirmed donations (cumulative and historical)?
 
+2) ### Basic Info
+- Name: Valentina Torres
+- Role: Second-hand shopper (and occasional seller)
+- Location: Bogotá
+### Type: Prospective User
+- Context: Uses the app mainly through the second-hand marketplace flow to find nearby, relevant listings and complete purchases with confidence (condition, seller reliability, smooth logistics).
+- Persona Goals: fast discovery of relevant items, high trust in listings/sellers, frictionless checkout, clear delivery/pick-up, repeat buying.
+- Persona Pain Points: too much scrolling (low relevance), uncertainty about real condition, trust issues with sellers, drop-offs during checkout/delivery selection, logistical friction.
+
+### Business Questions
+- Which nearby listings are most relevant to the buyer based on their search history?
+- At which step of the Donate and Sell funnels does the highest drop-out occur?
+- Which core app functionalities are used the least?
+- Which core app functionalities are used the most?
+- Which categories show the highest demand and the lowest supply in active listings in the last month?
+- Which screens have the highest spending time and the best conversion to an action?
 
 
 ## Analytics
