@@ -159,18 +159,18 @@ Kevin
 
 # Personas
 
-## Prospective 
-1) ### Basic Info
+### Prospective 1
+#### Basic Info
 - Name: Laura Rincón
 - Role: Operations Coordinator form a ONG
 - Location: Bogotá
 
-### Type: Prospective User
+#### Type: Prospective User
 - Context: Runs drop-off operations and sorting capacity,she needs verified points, clear requirements, and trust signals to reduce fraud and unsuitable donations.
 - Persona Goals: stable donation flow, fewer rejected items, stronger trust and transparency, better planning.
 - Persona Pain Points: unpredictable volume, unsuitable items, low traceability, hard to plan staff/logistics.
 
-### Business Questions
+#### Business Questions
 - Which donation drop-off points are within ≤ X km of the user?
 - At which step of the Donate and Sell funnels does the highest drop-out occur?
 - Which core app functionalities are used the least?
@@ -178,16 +178,17 @@ Kevin
 - How long it takes to complete a donation and where the delays ocurr?
 - In which areas and time slots do we see the highest concentration of donation attempts vs. confirmed donations (cumulative and historical)?
 
-2) ### Basic Info
+### Prospective 2
+#### Basic Info
 - Name: Valentina Torres
 - Role: Second-hand shopper (and occasional seller)
 - Location: Bogotá
-### Type: Prospective User
+#### Type: Prospective User
 - Context: Uses the app mainly through the second-hand marketplace flow to find nearby, relevant listings and complete purchases with confidence (condition, seller reliability, smooth logistics).
 - Persona Goals: fast discovery of relevant items, high trust in listings/sellers, frictionless checkout, clear delivery/pick-up, repeat buying.
 - Persona Pain Points: too much scrolling (low relevance), uncertainty about real condition, trust issues with sellers, drop-offs during checkout/delivery selection, logistical friction.
 
-### Business Questions
+#### Business Questions
 - Which nearby listings are most relevant to the buyer based on their search history?
 - At which step of the Donate and Sell funnels does the highest drop-out occur?
 - Which core app functionalities are used the least?
