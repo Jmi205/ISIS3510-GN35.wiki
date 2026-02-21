@@ -234,6 +234,8 @@ Kevin
 ## Type 2
 -  Which donation drop-off points are within ≤ X km of the user?
 -  Which nearby listings are most relevant to the buyer based on their search history?
+-  Which donation drop-off points still open and within ≤ X km of the user?
+-  Which is the closest drop-ff point is the closest to the user actual location?
 
 ## Type 3
 -  At which step of the Donate and Sell funnels does the highest drop-out occur?
@@ -255,7 +257,8 @@ Kevin
 # VD Map
 The following is the VD Map, for more details reach the following link (https://drive.google.com/drive/folders/18lvMmjjbGEqw5hweeRII7VnP--6J2T2Q?usp=sharing). 
 
-<img width="1605" height="897" alt="image" src="https://github.com/user-attachments/assets/74fc4c60-ec26-4b14-96b9-dffa876d4c17" />
+<img width="1605" height="897" alt="VD Map GN 35" src="https://github.com/user-attachments/assets/7c3ff5b9-85aa-45ab-8efb-16dd85b8287e" />
+
 
 
 ***
