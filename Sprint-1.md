@@ -269,8 +269,8 @@ Kevin
 |Sustainable Impact Analysis|The user accesses the "Statistics" dashboard to monitor donation trends.|The system displays real-time data on CO2 emissions saved and most donated clothing categories.|Normal operation with access to the Telemetry DB and user behavior data.|
 |Donation Appointment Reminder|The user schedules a specific time for a drop-off at a verified point.|The system saves the appointment and sends a push notification 2 hours before the scheduled time.|Normal operation, requiring background notification permissions.|
 |Supply vs. Demand Insights|An organization manager checks which clothing items are most needed in their area.|The system generates a "Supply vs Demand Gap Analysis" report based on active listings and search history.|Normal operation, processing cumulative historical data from the area.|
-|               |             |                 |                   |
-|               |             |                 |                   |
+|Report and Block a Suspicious User |The user opens a chat with a buyer or seller and taps Report, selects a reason, and blocks the profile.|The system records the report, blocks future messages and requests from that profile, updates the user’s risk score, and shows a confirmation with next steps.         |Normal operation, user logged in, internet connection available.|
+|Foundation Donation Intake Confirmation|A foundation coordinator scans the donor’s QR code at the drop-off point and confirms item categories and condition. | The system validates the QR, registers the donation as received, updates inventory and impact metrics, and sends the donor a receipt and impact tracking entry.|Normal operation at a verified drop-off location, coordinator logged in, internet connection available, camera permission enabled.                   |
 
 
 ***
