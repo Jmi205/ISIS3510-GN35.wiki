@@ -292,6 +292,11 @@ Kevin
 
 
 ***
+# Ethics Module Video
+The following is a link to the video. The video is also recheable by the Resources Page in the wiki. 
+Link: https://drive.google.com/file/d/1gj61xBAMqnNUjYClfiNHwzfPvAW4vZM2/view?usp=sharing
+
+***
 
 # Feedback UX/UI
 Recommendations: 
