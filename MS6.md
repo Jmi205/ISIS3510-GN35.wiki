@@ -14,4 +14,3 @@ We make donating clothes simple and trustworthy. Users can quickly find nearby d
 ## Navigational Patterns
 
 ## UI Prototype
-https://stitch.withgoogle.com/projects/16112712663071135242
