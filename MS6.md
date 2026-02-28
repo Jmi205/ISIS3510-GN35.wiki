@@ -39,7 +39,7 @@ This hierarchy helps users scan the interface quickly and understand what inform
 Plus Jakarta Sans also works well with the Liquid Glass visual style because its clean geometric shapes balance the softness of gradients, blur, and translucent surfaces. This makes the overall interface feel elegant but still usable, which is especially important in a mobile app with content-heavy screens such as product listings, seller profiles, and charity detail pages.
 
 
-<img width="1200" height="1400" alt="swappio_typography_hierarchy" src="https://github.com/user-attachments/assets/294cfc0a-fc5b-49b4-9dbe-4cb4071d2e40" />
+<img width="500" height="500" alt="swappio_typography_hierarchy" src="https://github.com/user-attachments/assets/294cfc0a-fc5b-49b4-9dbe-4cb4071d2e40" />
 
 ## Icons and Images
 
