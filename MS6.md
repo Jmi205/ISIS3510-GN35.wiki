@@ -74,6 +74,61 @@ The treatment of images in the interface is designed to yield prominence to the 
 
 ## Navigational Patterns
 
+Project Specification: ReWearable Mobile App
+
+**Visual Style:** Liquid Glass / Glassmorphism. High background blur (frosted glass effect), soft colorful gradients, thin translucent borders, and high-gloss UI elements.
+
+## Persistent Header
+Present on all screens. Includes:
+
+**Left:** "Back" button (chevron icon).
+
+**Center:** Brand name "ReWearable" + Logo Icon + Dynamic Page Title.
+
+**Right:** Notification Bell icon (with active state indicator).
+
+## Persistent Footer (Navigation Bar)
+
+5-icon layout in this specific order:
+
+1. Home | 2. Donate | 3. Sell | 4. Chat | 5. Profile
+
+## Pages
+
+### Core Pages (5 Screens)
+
+**Home (Marketplace):** A vertical scrolling feed of clothing "Offers."
+- Components: Search bar, Category filters, Product cards (displaying photo, price, and seller name).
+
+**Donating Page:** A directory of local Bogotá charities.
+- Components: Charity cards displaying: Name, Location, Mission Statement, and "Items Needed" tags (e.g., Children, Women, Winter).
+
+**Sell (Form):** A clean input interface for listing items.
+- Fields: Multi-photo uploader, Price input, Size selector (S, M, L, XL), Condition (New, Good, Fair), and Description text box.
+
+**Chat Section:** Inbox for price negotiations and inquiries.
+- Components: List of active conversations showing User Avatar, Name, and Snippet of the last message.
+
+**Profile:** User dashboard and account management.
+- Components: User photo/name, "My Balance" display, and navigation links to: My Purchases, My Listings, Favorites, and Settings.
+
+### Secondary & Detail Pages (6 Screens)
+
+**Product Details:** Expanded view of a marketplace item with full description and "Buy/Message" buttons.
+
+**Charity Details:** Deep dive into a charity’s impact, contact info, and drop-off locations in Bogotá.
+
+**Notifications:** A chronological list of alerts (sales, likes, or messages).
+
+**Purchased Products:** History of items the user has bought.
+
+**Selling Products (My Listings):** Management view of the items the user currently has for sale.
+
+**Favorite Products:** A curated grid of items the user has "saved."
+
+**Buyer Profile:** Important information about buyer.
+
+**Maps Drop-off:** Interactive maps, to see user location and drop-off points available for a item.
 ## UI Prototype
 Link Figma: https://www.figma.com/design/DJuaMqowMRGUZeDt9oPZO0/ReWereable?node-id=0-1&t=JCNotldqVyV2NTHh-1
 
