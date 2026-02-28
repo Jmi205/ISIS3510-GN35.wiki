@@ -33,10 +33,10 @@ The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustai
 Nuestra iconografía se rige por principios de minimalismo, claridad y reconocimiento universal, buscando reducir la carga cognitiva del usuario.
 
 * **Navegación Principal:** Utilizamos iconos de línea delgada (outline) para los elementos inactivos y aplicamos relleno (solid) junto con nuestro color de acento principal (teal/verde azulado) para indicar la pestaña activa o acciones de alta prioridad (como el botón central de "+ Sell"). 
-> **<img width="938" height="301" alt="image" src="https://github.com/user-attachments/assets/4b005ffa-58c1-44da-a2ec-2ebb4f786f52" />**
+> <img width="938" height="301" alt="image" src="https://github.com/user-attachments/assets/4b005ffa-58c1-44da-a2ec-2ebb4f786f52" />
 
 * **Acciones e Interacción:** Para las acciones secundarias y la gestión de elementos, empleamos glifos estándar del mercado (corazones para favoritos, engranajes para configuración, flechas de retroceso). Estos mantienen un tamaño uniforme y un contraste adecuado respecto al fondo.
-> **<img width="938" height="355" alt="image" src="https://github.com/user-attachments/assets/7fdaa686-d89b-4267-8748-76467439a541" />**
+> <img width="938" height="355" alt="image" src="https://github.com/user-attachments/assets/7fdaa686-d89b-4267-8748-76467439a541" />
 
 ### 2. Imágenes (Images)
 
@@ -46,7 +46,7 @@ El tratamiento de las imágenes en la interfaz está diseñado para ceder el pro
 > **<img width="280" height="669" alt="image" src="https://github.com/user-attachments/assets/c971da19-599e-4af9-a7ab-2b4094fdbc98" />**
 
 * **Avatares y Perfiles:** Para representar a los usuarios y organizaciones de manera uniforme y generar confianza, estandarizamos todas las imágenes de perfil utilizando máscaras circulares.
-> **<img width="285" height="740" alt="image" src="https://github.com/user-attachments/assets/7520a766-6122-4347-a2fc-b8ea3cb63d74" />**
+> <img width="285" height="740" alt="image" src="https://github.com/user-attachments/assets/7520a766-6122-4347-a2fc-b8ea3cb63d74" />
 
 ## Navigational Patterns
 
