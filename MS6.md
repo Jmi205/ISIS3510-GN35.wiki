@@ -26,6 +26,21 @@ The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustai
 
 ## Typography
 
+The main typeface used in Swappio is Plus Jakarta Sans. This font was selected because it feels clean, modern, and approachable, while remaining highly readable on mobile screens. Since the app combines marketplace interactions, profile management, and donation information, the typography needed to support both clarity and a polished visual identity.
+
+Different font weights are used to create a clear hierarchy across the interface:
+
+- Bold and Extra Bold are used for titles, prices, section headers, and key calls to action.
+- Medium is used for labels, tabs, and interface controls.
+- Regular is used for descriptions, metadata, supporting text, and secondary information.
+
+This hierarchy helps users scan the interface quickly and understand what information is most important at each moment. For example, product prices, charity names, and main actions must stand out immediately, while supporting details such as locations, tags, and descriptions should remain readable without competing for attention.
+
+Plus Jakarta Sans also works well with the Liquid Glass visual style because its clean geometric shapes balance the softness of gradients, blur, and translucent surfaces. This makes the overall interface feel elegant but still usable, which is especially important in a mobile app with content-heavy screens such as product listings, seller profiles, and charity detail pages.
+
+
+<img width="1200" height="1400" alt="swappio_typography_hierarchy" src="https://github.com/user-attachments/assets/294cfc0a-fc5b-49b4-9dbe-4cb4071d2e40" />
+
 ## Icons and Images
 
 ### 1. Iconografía (Icons)
