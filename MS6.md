@@ -30,24 +30,32 @@ The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustai
 
 ### 1. Iconografía (Icons)
 
-Nuestra iconografía se rige por principios de minimalismo, claridad y reconocimiento universal, buscando reducir la carga cognitiva del usuario.
+# UI/UX Aspects: Iconography and Images
 
-* **Navegación Principal:** Utilizamos iconos de línea delgada (outline) para los elementos inactivos y aplicamos relleno (solid) junto con nuestro color de acento principal (teal/verde azulado) para indicar la pestaña activa o acciones de alta prioridad (como el botón central de "+ Sell"). 
-> <img width="811" height="260" alt="image" src="https://github.com/user-attachments/assets/c692c744-896a-4ac9-982c-cb3028a24bea" />
+In this section, we define the visual standards for the icons and images used in the **4201Software** project application. Our goal is to ensure a cohesive, intuitive, and aesthetically pleasing user experience (UX), facilitating navigation and highlighting the main content.
+
+## 1. Iconography (Icons)
+
+Our iconography is guided by principles of minimalism, clarity, and universal recognition, aiming to reduce the user's cognitive load.
+
+* **Main Navigation:** We use thin outline icons for inactive elements and apply a solid fill along with our primary accent color (teal) to indicate the active tab or high-priority actions (such as the central "+ Sell" button).
+<img width="869" height="279" alt="image" src="https://github.com/user-attachments/assets/5d13ea73-6ef0-45c2-ad76-965a95b292e7" />
 
 
-* **Acciones e Interacción:** Para las acciones secundarias y la gestión de elementos, empleamos glifos estándar del mercado (corazones para favoritos, engranajes para configuración, flechas de retroceso). Estos mantienen un tamaño uniforme y un contraste adecuado respecto al fondo.
-> <img width="486" height="184" alt="image" src="https://github.com/user-attachments/assets/209616eb-3af6-4a64-bf64-6145b21b1eca" />
+* **Actions and Interaction:** For secondary actions and element management, we employ industry-standard glyphs (hearts for favorites, gears for settings, back arrows). These maintain a uniform size and adequate contrast against the background.
+<img width="486" height="184" alt="image" src="https://github.com/user-attachments/assets/be1a4678-82cb-4eac-84fd-3935fdcb0fa3" />
 
-### 2. Imágenes (Images)
 
-El tratamiento de las imágenes en la interfaz está diseñado para ceder el protagonismo al contenido, manteniendo una estructura limpia y ordenada.
+## 2. Images
 
-* **Imágenes de Producto y Tarjetas (Cards):** Las fotografías de los artículos se presentan con fondos limpios (grises claros o blancos) dentro de tarjetas con bordes redondeados. Aplicamos sombras suaves y difuminadas (soft shadows) detrás de las tarjetas para crear un efecto de profundidad sutil que separa el contenido del fondo de la aplicación.
-> <img width="280" height="669" alt="image" src="https://github.com/user-attachments/assets/c971da19-599e-4af9-a7ab-2b4094fdbc98" />
+The treatment of images in the interface is designed to yield prominence to the content, maintaining a clean and orderly structure.
 
-* **Avatares y Perfiles:** Para representar a los usuarios y organizaciones de manera uniforme y generar confianza, estandarizamos todas las imágenes de perfil utilizando máscaras circulares.
-> <img width="285" height="740" alt="image" src="https://github.com/user-attachments/assets/7520a766-6122-4347-a2fc-b8ea3cb63d74" />
+* **Product Images and Cards:** Item photographs are presented with clean backgrounds (light grays or whites) inside cards with rounded corners. We apply soft, blurred shadows behind the cards to create a subtle depth effect that separates the content from the application's background.
+<img width="280" height="669" alt="image" src="https://github.com/user-attachments/assets/75acdf20-f61d-411a-b38d-2250dfd9215d" />
+
+
+* **Avatars and Profiles:** To represent users and organizations uniformly and build trust, we standardize all profile pictures using circular masks.
+<img width="280" height="726" alt="image" src="https://github.com/user-attachments/assets/5fb885a5-2c12-497a-aa03-8f626b8ed5f8" />
 
 ## Navigational Patterns
 
