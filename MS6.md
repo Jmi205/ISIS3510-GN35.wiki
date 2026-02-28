@@ -44,7 +44,7 @@ Nuestra iconografía se rige por principios de minimalismo, claridad y reconocim
 El tratamiento de las imágenes en la interfaz está diseñado para ceder el protagonismo al contenido, manteniendo una estructura limpia y ordenada.
 
 * **Imágenes de Producto y Tarjetas (Cards):** Las fotografías de los artículos se presentan con fondos limpios (grises claros o blancos) dentro de tarjetas con bordes redondeados. Aplicamos sombras suaves y difuminadas (soft shadows) detrás de las tarjetas para crear un efecto de profundidad sutil que separa el contenido del fondo de la aplicación.
-> **<img width="280" height="669" alt="image" src="https://github.com/user-attachments/assets/c971da19-599e-4af9-a7ab-2b4094fdbc98" />**
+> <img width="280" height="669" alt="image" src="https://github.com/user-attachments/assets/c971da19-599e-4af9-a7ab-2b4094fdbc98" />
 
 * **Avatares y Perfiles:** Para representar a los usuarios y organizaciones de manera uniforme y generar confianza, estandarizamos todas las imágenes de perfil utilizando máscaras circulares.
 > <img width="285" height="740" alt="image" src="https://github.com/user-attachments/assets/7520a766-6122-4347-a2fc-b8ea3cb63d74" />
