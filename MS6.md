@@ -37,7 +37,7 @@ Nuestra iconografía se rige por principios de minimalismo, claridad y reconocim
 
 
 * **Acciones e Interacción:** Para las acciones secundarias y la gestión de elementos, empleamos glifos estándar del mercado (corazones para favoritos, engranajes para configuración, flechas de retroceso). Estos mantienen un tamaño uniforme y un contraste adecuado respecto al fondo.
-> <img width="938" height="355" alt="image" src="https://github.com/user-attachments/assets/7fdaa686-d89b-4267-8748-76467439a541" />
+> <img width="486" height="184" alt="image" src="https://github.com/user-attachments/assets/209616eb-3af6-4a64-bf64-6145b21b1eca" />
 
 ### 2. Imágenes (Images)
 
