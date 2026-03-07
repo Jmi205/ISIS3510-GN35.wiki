@@ -1,10 +1,17 @@
 ### MS7
 
 ## 1. Value Proposition Enhancement
+ReWearable strengthens its value proposition by integrating both smart features and Context-Aware System (CAS) features into the user experience. This allows the application to go beyond functioning as a basic second-hand clothing marketplace, since it can deliver a more personalized, efficient, and relevant experience for users who want to buy, sell, or donate clothes. These features increase the practical value of the solution by improving decision-making, reducing user effort, and adapting the service to real usage contexts.
 
 ### 1.1 How do the smart features help generate value?
+The smart features help ReWearable generate value by making the platform more intelligent and personalized. Instead of showing the same content to all users, the application can use data such as preferences, previous interactions, size, style, budget, and location to recommend more relevant items and donation opportunities. This improves the discovery process, reduces the time and effort required to find useful options, and increases the probability of successful matches between users and garments.
+
+In addition, smart features can improve trust and usability. For example, they can support fair price suggestions, highlight relevant listings, and help identify unusual or suspicious behavior in the platform. In this sense, smart features do not only add technological sophistication, but also improve the quality of the experience by transforming data into practical support for user decisions. As a result, ReWearable becomes more useful and attractive than a conventional marketplace, since it offers a more efficient and personalized interaction.
 
 ### 1.2 How do the CAS features help generate value?
+The CAS features help ReWearable generate value by allowing the application to adapt its behavior according to the context of the user. Rather than providing a static experience, the system can respond to contextual information such as location, browsing behavior, interaction history, and preferred pickup or donation areas. This makes the platform more relevant in real situations, because the content and suggestions presented to the user can change depending on their needs and environment.
+
+For example, the application can prioritize nearby clothing items, recommend donation points that are more convenient to access, or notify users when products aligned with their interests become available in their area. This contextual adaptation reduces friction, improves convenience, and increases the perceived usefulness of the solution. Therefore, CAS features generate value by making the experience more dynamic, adaptive, and aligned with the everyday reality of users, which helps ReWearable stand out from less responsive and less personalized alternatives.
 
 ## UI UX Design Foundations
 
