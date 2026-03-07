@@ -54,7 +54,7 @@ Plus Jakarta Sans also works well with the Liquid Glass visual style because its
 
 # UI/UX Aspects: Iconography and Images
 
-In this section, we define the visual standards for the icons and images used in the **4201Software** project application. Our goal is to ensure a cohesive, intuitive, and aesthetically pleasing user experience (UX), facilitating navigation and highlighting the main content.
+In this section, we define the visual standards for the icons and images used in the project application. Our goal is to ensure a cohesive, intuitive, and aesthetically pleasing user experience (UX), facilitating navigation and highlighting the main content.
 
 ## 1. Iconography (Icons)
 
