@@ -50,13 +50,9 @@ Plus Jakarta Sans also works well with the Liquid Glass visual style because its
 
 ### 2.3 Icons and Images
 
-### 1. Iconography (Icons)
-
-# UI/UX Aspects: Iconography and Images
-
 In this section, we define the visual standards for the icons and images used in the project application. Our goal is to ensure a cohesive, intuitive, and aesthetically pleasing user experience (UX), facilitating navigation and highlighting the main content.
 
-## 1. Iconography (Icons)
+#### Iconography
 
 Our iconography is guided by principles of minimalism, clarity, and universal recognition, aiming to reduce the user's cognitive load.
 
@@ -68,7 +64,7 @@ Our iconography is guided by principles of minimalism, clarity, and universal re
 <img width="486" height="184" alt="image" src="https://github.com/user-attachments/assets/be1a4678-82cb-4eac-84fd-3935fdcb0fa3" />
 
 
-## 2. Images
+#### Images
 
 The treatment of images in the interface is designed to yield prominence to the content, maintaining a clean and orderly structure.
 
