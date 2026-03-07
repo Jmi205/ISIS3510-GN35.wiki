@@ -176,3 +176,6 @@ Present on all screens. Includes:
 ### View 12
 <img width="292" height="772" alt="image" src="https://github.com/user-attachments/assets/1ec28d50-688e-4623-a1cd-7c88ca4066f8" />
 
+### Links Mockups
+Figma Final Mockup: https://www.figma.com/design/DJuaMqowMRGUZeDt9oPZO0/ReWereable?node-id=0-1&t=Bq7NxyJSZqz0yWmk-1
+Interactive Prototype: https://www.figma.com/proto/DJuaMqowMRGUZeDt9oPZO0/ReWereable?node-id=1-2&t=OIGDuiQgEljfgOCI-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2
