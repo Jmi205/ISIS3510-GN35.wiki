@@ -26,7 +26,7 @@ The main colors used in the interface are:
 
 Cerulean (#077187) works as the main interactive color. It is used in important buttons, selected navigation states, and highlighted actions because it feels fresh, modern, and trustworthy. Dark Teal (#074F57) reinforces structure and credibility, making it useful for stronger emphasis, headers, and high-importance UI areas. Golden Earth (#A37429) adds warmth and personality to the brand, helping the app feel more human and memorable instead of looking like a generic marketplace.
 
-The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustainability message of the app and are suitable for secondary backgrounds, supportive cards, tags, and lighter visual elements. Together, these colors create a visual identity that feels calm, premium, and community-oriented while still reflecting the circular fashion purpose of the solution.´
+The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustainability message of the app and are suitable for secondary backgrounds, supportive cards, tags, and lighter visual elements. Together, these colors create a visual identity that feels calm, premium, and community-oriented while still reflecting the circular fashion purpose of the solution.
 
 <img width="400" height="400" alt="colores" src="https://github.com/user-attachments/assets/26669f13-9b7d-4371-82b9-269b4291bc71" />
 
