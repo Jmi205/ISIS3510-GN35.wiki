@@ -77,7 +77,7 @@ The treatment of images in the interface is designed to yield prominence to the 
 
 ## Navigational Patterns
 
-Project Specification: ReWearable Mobile App
+Project Specification: Swappio Mobile App
 
 **Visual Style:** Liquid Glass / Glassmorphism. High background blur (frosted glass effect), soft colorful gradients, thin translucent borders, and high-gloss UI elements.
 
@@ -86,7 +86,7 @@ Present on all screens. Includes:
 
 **Left:** "Back" button (chevron icon).
 
-**Center:** Brand name "ReWearable" + Logo Icon + Dynamic Page Title.
+**Center:** Brand name "Swappio" + Logo Icon + Dynamic Page Title.
 
 **Right:** Notification Bell icon (with active state indicator).
 
