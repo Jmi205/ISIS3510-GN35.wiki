@@ -81,7 +81,7 @@ Project Specification: Swappio Mobile App
 
 **Visual Style:** Liquid Glass / Glassmorphism. High background blur (frosted glass effect), soft colorful gradients, thin translucent borders, and high-gloss UI elements.
 
-## Persistent Header
+#### Persistent Header
 Present on all screens. Includes:
 
 **Left:** "Back" button (chevron icon).
@@ -90,7 +90,7 @@ Present on all screens. Includes:
 
 **Right:** Notification Bell icon (with active state indicator).
 
-## Persistent Footer (Navigation Bar)
+#### Persistent Footer (Navigation Bar)
 
 5-icon layout in this specific order:
 
