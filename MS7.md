@@ -10,9 +10,9 @@ In addition, smart features can improve trust and usability. For example, they c
 The CAS features help Swappio generate value by allowing the application to adapt its behavior according to the context of the user. Rather than providing a static experience, the system can respond to contextual information such as location, browsing behavior, interaction history, and preferred pickup or donation areas. This makes the platform more relevant in real situations, because the content and suggestions presented to the user can change depending on their needs and environment.
 
 For example, the application can prioritize nearby clothing items, recommend donation points that are more convenient to access, or notify users when products aligned with their interests become available in their area. This contextual adaptation reduces friction, improves convenience, and increases the perceived usefulness of the solution. Therefore, CAS features generate value by making the experience more dynamic, adaptive, and aligned with the everyday reality of users, which helps Swappio stand out from less responsive and less personalized alternatives.
-## UI UX Design Foundations
+## 2. UI UX Design Foundations
 
-## Color Palette
+### 2.1 Color Palette
 
 Swappio uses a balanced palette of teal, green, and earthy accent tones to communicate trust, sustainability, clarity, and warmth. Instead of relying only on green, the palette combines cooler tones with a warmer accent color to make the interface feel more modern, distinctive, and less repetitive.
 
@@ -31,7 +31,7 @@ The softer tones, Muted Teal (#74A57F) and Celadon (#9ECE9A), support the sustai
 <img width="400" height="400" alt="colores" src="https://github.com/user-attachments/assets/26669f13-9b7d-4371-82b9-269b4291bc71" />
 
 
-## Typography
+### 2.2 Typography
 
 The main typeface used in Swappio is Plus Jakarta Sans. This font was selected because it feels clean, modern, and approachable, while remaining highly readable on mobile screens. Since the app combines marketplace interactions, profile management, and donation information, the typography needed to support both clarity and a polished visual identity.
 
@@ -48,7 +48,7 @@ Plus Jakarta Sans also works well with the Liquid Glass visual style because its
 
 <img width="320" height="320" alt="swappio_typography_hierarchy" src="https://github.com/user-attachments/assets/294cfc0a-fc5b-49b4-9dbe-4cb4071d2e40" />
 
-## Icons and Images
+### 2.3 Icons and Images
 
 ### 1. Iconography (Icons)
 
@@ -79,7 +79,7 @@ The treatment of images in the interface is designed to yield prominence to the 
 * **Avatars and Profiles:** To represent users and organizations uniformly and build trust, we standardize all profile pictures using circular masks.
 <img width="280" height="726" alt="image" src="https://github.com/user-attachments/assets/5fb885a5-2c12-497a-aa03-8f626b8ed5f8" />
 
-## Navigational Patterns
+### 2.4 Navigational Patterns
 
 Project Specification: Swappio Mobile App
 
