@@ -46,7 +46,7 @@ Plus Jakarta Sans also works well with the Liquid Glass visual style because its
 
 ## Icons and Images
 
-### 1. Iconografía (Icons)
+### 1. Iconography (Icons)
 
 # UI/UX Aspects: Iconography and Images
 
