@@ -7,6 +7,10 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 | ID | Business Question | Type | Included in Sprint 1? | Justification / Rationale | Status | Owner | Evidence |
 |----|-------------------|------|------------------------|---------------------------|--------|-------|----------|
 
+## 1.3 Feedback Adjustments
+
+## 1.4 Relationship Between Business Questions and the Solution
+
 
 # Analytics Pipeline
 
