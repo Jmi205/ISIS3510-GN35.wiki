@@ -14,10 +14,22 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 
 # 2. Analytics Pipeline
 
-## 2.2 Analytics Engine
+## 2.1 Analytics Engine
 
-## 2.3 Analytics Pipeline Diagram
+## 2.2 Analytics Pipeline Diagram
 
-# Architectural design
+# 3. Architectural design
+
+## 3.1 High-Level Architecture Diagram
+
+## 3.2 Architectural Components
+
+## 3.3 Architectural Styles
+
+## 3.5 Architectural Patterns
+
+## 3.6 Design Patterns
+
+## 3.7 Architectural Tactics
 
 # Implemented features
