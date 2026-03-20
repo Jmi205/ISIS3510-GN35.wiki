@@ -12,8 +12,6 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 ## 1.4 Relationship Between Business Questions and the Solution
 
 
-### 1.4 Relationship Between Business Questions and the Solution
-
 The business questions defined for Swappio are directly reflected in the design and functionality of the Flutter application.
 
 Questions related to user interaction, such as which items users engage with the most, led to the implementation of activity tracking, messaging, and interaction-based UI updates.
