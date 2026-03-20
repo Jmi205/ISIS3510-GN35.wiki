@@ -82,7 +82,7 @@ The publisher-subscriber pattern is used to handle user activity events, allowin
 
 These patterns improve modularity, reduce complexity, and enhance system flexibility.
 ## 3.6 Design Patterns
-### 3.6 Design Patterns
+
 
 At the application level, Swappio uses design patterns that improve code organization and maintainability.
 
