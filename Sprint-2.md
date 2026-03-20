@@ -10,7 +10,7 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 ## 1.3 Feedback Adjustments
 
 ## 1.4 Relationship Between Business Questions and the Solution
-### 1.4 Relationship Between Business Questions and the Solution
+
 
 The business questions defined for Swappio are directly reflected in the design and functionality of the application.
 
