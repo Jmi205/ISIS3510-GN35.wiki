@@ -82,7 +82,17 @@ The publisher-subscriber pattern is used to handle user activity events, allowin
 
 These patterns improve modularity, reduce complexity, and enhance system flexibility.
 ## 3.6 Design Patterns
+### 3.6 Design Patterns
 
+At the application level, Swappio uses design patterns that improve code organization and maintainability.
+
+The MVVM pattern separates the user interface from business logic and data handling.
+
+The observer pattern allows the interface to update dynamically based on user interactions and data changes.
+
+The singleton pattern is used to manage shared resources such as user sessions.
+
+These patterns contribute to a scalable and maintainable application.
 ## 3.7 Architectural Tactics
 
 # Implemented features
