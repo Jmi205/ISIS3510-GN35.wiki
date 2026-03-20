@@ -62,7 +62,7 @@ Each component has a clear responsibility, which supports modularity and simplif
 
 ### Kotlin 
 
-#### Layered Architecture
+#### 1. Layered Architecture
 This divides the code in different layers, the presentation one, the domain (business) and data layer. 
 
 ---
@@ -81,10 +81,10 @@ These architectural styles ensure a robust and adaptable system design.
 
 ### Kotlin 
 
-#### Clean Architecture
+#### 1. Clean Architecture
 This proposes that our app should not relay the business rules on the UI or the Data Base, this should be an independent component.
 
-#### MVVM (Model - View - ViewModel)
+#### 2. MVVM (Model - View - ViewModel)
 This is the Android standard to build apps. Here we disengage the UI to the state logic. 
 
 ---
@@ -131,11 +131,11 @@ These patterns contribute to a scalable and maintainable application.
 
 ### Kotlin 
 
-#### Availability and Sincronization 
-- Tactics: Daya Synchronization Strategy: The app always writes first in **Room**. Also there is a service that detects when there is internet and syncronizes the changes .
+#### 1. Availability and Synchronization 
+- Tactics: Daya Synchronization Strategy: The app always writes first in **Room**. Also, there is a service that detects when there is internet and synchronizes the changes.
 
-#### Performance
-- Tactics: Image Caching: By using libraries like **Coil** so the images of the products don't dowload every time the user scrolls. 
+#### 2. Performance
+- Tactics: Image Caching: By using libraries like **Coil** so the images of the products don't download every time the user scrolls. 
 
 
 # Implemented features
