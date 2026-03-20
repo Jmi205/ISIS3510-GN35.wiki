@@ -27,7 +27,7 @@ Overall, every feature in Swappio is supported by a clear business question, ens
 # 2. Analytics Pipeline
 
 ## 2.1 Analytics Engine
-### 2.1 Analytics Engine
+
 
 The analytics engine in Swappio is responsible for transforming raw user interaction data into meaningful insights that support decision-making.
 
@@ -43,7 +43,7 @@ The analytics engine plays a key role in enabling continuous improvement, allowi
 ## 3.1 High-Level Architecture Diagram
 
 ## 3.2 Architectural Components
-### 3.2 Architectural Components
+
 
 Swappio is composed of several key components that work together to deliver the full functionality of the system.
 
