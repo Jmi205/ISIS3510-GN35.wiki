@@ -60,6 +60,13 @@ Finally, the analytics engine processes the collected data to generate insights 
 Each component has a clear responsibility, which supports modularity and simplifies system evolution.
 ## 3.3 Architectural Styles
 
+### Kotlin 
+
+#### Layered Architecture
+This divides the code in different layers, the presentation one, the domain (business) and data layer. 
+
+---
+
 Swappio follows a combination of architectural styles that support scalability and clarity.
 
 The system uses a client-server architecture, where the mobile application communicates with backend services to retrieve and update data.
@@ -69,8 +76,18 @@ It also follows a layered architecture, separating the presentation layer, busin
 Additionally, the system incorporates event-driven elements, where user interactions trigger processes such as analytics updates and notifications.
 
 These architectural styles ensure a robust and adaptable system design.
+
 ## 3.5 Architectural Patterns
 
+### Kotlin 
+
+#### Clean Architecture
+This proposes that our app should not relay the business rules on the UI or the Data Base, this should be an independent component.
+
+#### MVVM (Model - View - ViewModel)
+This is the Android standard to build apps. Here we disengage the UI to the state logic. 
+
+---
 
 To structure the system effectively, Swappio incorporates several architectural patterns.
 
@@ -81,8 +98,24 @@ The facade pattern simplifies communication between the frontend and backend ser
 The publisher-subscriber pattern is used to handle user activity events, allowing the system to react to interactions such as likes, messages, and purchases in a decoupled way.
 
 These patterns improve modularity, reduce complexity, and enhance system flexibility.
+
 ## 3.6 Design Patterns
 
+### Kotlin 
+#### 1. Repository Pattern 
+We centralize the access to data by creating a contract, so any repository has to implement it. 
+
+#### 2. Singleton 
+For the DB instance, not locale, we will use this so there is only one instance in charge of the acceso to data. 
+
+#### 3. Observer Pattern 
+We already use this because of the StateFlow and LiveData. The UI observes the changes in the ViewModel and the refresh does changes by itself. 
+
+
+#### 4. Dependency Injection 
+We already use this. Avoiding that the classes create the own dependencies, this makes easier the unitary tests. 
+
+---
 
 At the application level, Swappio uses design patterns that improve code organization and maintainability.
 
@@ -93,6 +126,16 @@ The observer pattern allows the interface to update dynamically based on user in
 The singleton pattern is used to manage shared resources such as user sessions.
 
 These patterns contribute to a scalable and maintainable application.
+
 ## 3.7 Architectural Tactics
+
+### Kotlin 
+
+#### Availability and Sincronization 
+- Tactics: Daya Synchronization Strategy: The app always writes first in **Room**. Also there is a service that detects when there is internet and syncronizes the changes .
+
+#### Performance
+- Tactics: Image Caching: By using libraries like **Coil** so the images of the products don't dowload every time the user scrolls. 
+
 
 # Implemented features
