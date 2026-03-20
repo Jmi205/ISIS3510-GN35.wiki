@@ -181,12 +181,31 @@ These patterns contribute to a scalable and maintainable application.
 - Tactics: Image Caching: By using libraries like **Coil** so the images of the products don't download every time the user scrolls. 
 
 
-# Implemented features
-## Kotlin 
-- Domain: Charity, DropOffPoint, Product, Transaction, User
-- Repository: DropOffRepository, UserRepository ,ProductRepository
-- ViewModel: HomeScreen, ProductDetail, ProfileScreen
-- Screens: HomeScreen, ProductDetail, ProfileScreen 
+# Implemented Features
+
+## Kotlin
+
+### Domain Models
+- Charity  
+- DropOffPoint  
+- Product  
+- Transaction  
+- User  
+
+### Repositories
+- DropOffRepository  
+- UserRepository  
+- ProductRepository  
+
+### ViewModels
+- HomeViewModel  
+- ProductDetailViewModel  
+- ProfileViewModel  
+
+### Screens
+- HomeScreen  
+- ProductDetailScreen  
+- ProfileScreen  
 
 
 # Repositories 
