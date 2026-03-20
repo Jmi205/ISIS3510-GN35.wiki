@@ -12,54 +12,78 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 ## 1.4 Relationship Between Business Questions and the Solution
 
 
-The business questions defined for Swappio are directly reflected in the design and functionality of the application.
+### 1.4 Relationship Between Business Questions and the Solution
 
-Questions related to user interaction, such as which items users engage with the most, led to the implementation of activity tracking, notifications, and messaging systems. These features allow us to observe and analyze how users behave within the platform.
+The business questions defined for Swappio are directly reflected in the design and functionality of the Flutter application.
 
-Questions about location and context influenced the integration of location-based discovery and drop-off maps. These features ensure that the application adapts to the user’s environment and supports real-world decision-making.
+Questions related to user interaction, such as which items users engage with the most, led to the implementation of activity tracking, messaging, and interaction-based UI updates.
 
-Questions focused on user preferences and personalization resulted in features such as favorites and adaptive marketplace content. The system prioritizes items based on user interactions, improving relevance and engagement.
+Questions about location and context influenced the integration of location-based discovery and drop-off features, allowing the app to adapt to the user’s environment.
 
-Finally, questions about engagement and feature usage guided the design of elements like the “Trending” section and interaction-driven UI components.
+Questions focused on personalization resulted in adaptive marketplace content, where the interface dynamically updates based on user behavior.
 
-Overall, every feature in Swappio is supported by a clear business question, ensuring that the solution is not based on assumptions but on measurable objectives aligned with the app’s value proposition of trust, convenience, and sustainability.
+Questions about engagement guided the design of components such as the “Trending” section and interaction-driven UI elements.
+
+In Flutter, these features are implemented through reactive UI updates, where widget states change based on user actions. This ensures that every feature in Swappio is aligned with a measurable objective and contributes to its value proposition of trust, convenience, and sustainability.
 
 # 2. Analytics Pipeline
 
 ## 2.1 Analytics Engine
 
+The analytics engine in Swappio transforms raw user interaction data into meaningful insights that support decision-making.
 
-The analytics engine in Swappio is responsible for transforming raw user interaction data into meaningful insights that support decision-making.
+The Flutter application captures user interactions through widget events, such as taps, navigation actions, likes, messages, and purchases. These interactions are sent to the analytics pipeline in real time.
 
-The system collects data from various user actions within the app, including item views, likes, favorites, messages, purchases, and navigation behavior. This data reflects how users interact with the platform in real time.
+The collected data is processed and aggregated to identify patterns in user behavior, engagement, and feature usage.
 
-Once collected, the data is processed and aggregated to identify patterns and trends. These insights are then used to answer business questions related to user engagement, feature effectiveness, and behavioral patterns.
+These insights are used to answer business questions and improve the application continuously.
 
-The analytics engine plays a key role in enabling continuous improvement, allowing the system to evolve based on actual user behavior rather than assumptions.
+Additionally, the system ensures that user data is collected and processed responsibly, respecting privacy and transparency principles.
+
 ## 2.2 Analytics Pipeline Diagram
 
 # 3. Architectural design
 
 ## 3.1 High-Level Architecture Diagram
+### High-Level Architecture
+
+The architecture of Swappio is designed using Flutter as the frontend framework.
+
+Flutter allows the application to use a declarative UI approach, where the interface is built using widgets that react dynamically to changes in state.
+
+The system is composed of three main parts. The Flutter mobile application handles UI rendering, user interaction, and state management. Backend services manage business logic, APIs, and data storage. The analytics engine processes user interaction data.
+
+This architecture enables fast development, consistent UI behavior, and scalability.
 
 ## 3.2 Architectural Components
 
 
-Swappio is composed of several key components that work together to deliver the full functionality of the system.
+Swappio is composed of several components adapted to Flutter development.
 
-The mobile application acts as the frontend, providing the user interface and capturing user interactions.
+The Flutter mobile application is built using widgets, which define the structure and behavior of the UI.
 
-The API layer facilitates communication between the mobile app and backend services.
+State management controls how data flows through the application and how the interface updates dynamically based on user interactions.
 
-The backend services handle the core business logic, including user management, item listings, transactions, and messaging.
+The API layer connects the Flutter app with backend services.
 
-The database stores all persistent data, such as user information, items, interactions, and transaction history.
+Backend services handle business logic, including user management, item listings, transactions, and messaging.
 
-Finally, the analytics engine processes the collected data to generate insights that improve the system over time.
+The database stores persistent data, while the analytics engine processes interaction data.
 
-Each component has a clear responsibility, which supports modularity and simplifies system evolution.
+This separation ensures modularity, scalability, and efficient data flow.
+
 ## 3.3 Architectural Styles
 
+
+Swappio uses a combination of architectural styles adapted to Flutter development.
+
+The system follows a client-server architecture, where the Flutter app communicates with backend services through APIs.
+
+It also follows a layered architecture, separating presentation, business logic, and data layers.
+
+Additionally, the system incorporates reactive and event-driven behavior, where user interactions trigger UI updates and analytics processes.
+
+These styles ensure a scalable, maintainable, and responsive system.
 ### Kotlin 
 
 #### 1. Layered Architecture
@@ -78,7 +102,16 @@ Additionally, the system incorporates event-driven elements, where user interact
 These architectural styles ensure a robust and adaptable system design.
 
 ## 3.5 Architectural Patterns
+###Flutter 
+Swappio incorporates architectural patterns that support a clean and modular design.
 
+The repository pattern is used to manage data access and persistence between the app and backend.
+
+The facade pattern simplifies communication between the Flutter frontend and backend services.
+
+The publisher-subscriber pattern supports event handling, allowing the system to react to user interactions such as likes, messages, and purchases.
+
+These patterns reduce complexity and improve system flexibility.
 ### Kotlin 
 
 #### 1. Clean Architecture
@@ -100,7 +133,19 @@ The publisher-subscriber pattern is used to handle user activity events, allowin
 These patterns improve modularity, reduce complexity, and enhance system flexibility.
 
 ## 3.6 Design Patterns
+###Flutter 
 
+In Swappio, design patterns are adapted to Flutter’s reactive architecture.
+
+We follow an MVVM-like structure, where the View is represented by Flutter widgets, the ViewModel handles business logic and state, and the Model represents the data.
+
+Flutter naturally implements the observer pattern through its reactive UI system, where widgets rebuild automatically when the state changes.
+
+State management plays a key role in ensuring efficient updates and consistent UI behavior.
+
+Additionally, singleton patterns are used to manage shared resources such as user sessions and configuration data.
+
+These patterns enable a scalable, reactive, and maintainable application.
 ### Kotlin 
 #### 1. Repository Pattern 
 We centralize the access to data by creating a contract, so any repository has to implement it. 
