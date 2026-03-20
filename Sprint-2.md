@@ -141,4 +141,4 @@ These patterns contribute to a scalable and maintainable application.
 # Implemented features
 
 # Repositories 
-- Kotlin: https://github.com/[Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
+- Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
