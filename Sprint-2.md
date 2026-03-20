@@ -182,6 +182,12 @@ These patterns contribute to a scalable and maintainable application.
 
 
 # Implemented features
+## Kotlin 
+- Domain: Charity, DropOffPoint, Product, Transaction, User
+- Repository: DropOffRepository, UserRepository ,ProductRepository
+- ViewModel: HomeScreen, ProductDetail, ProfileScreen
+- Screens: HomeScreen, ProductDetail, ProfileScreen 
+
 
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
