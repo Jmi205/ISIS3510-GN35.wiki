@@ -17,17 +17,17 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 ## 1.4 Relationship Between Business Questions and the Solution
 
 
-The business questions defined for Swappio are directly reflected in the design and functionality of the Flutter application.
+The business questions defined for Swappio are directly reflected in the overall product design and in the implementation decisions of both mobile subgroups.
 
-Questions related to user interaction, such as which items users engage with the most, led to the implementation of activity tracking, messaging, and interaction-based UI updates.
+Questions related to nearby discovery and contextual filtering influenced the design of donation-related flows, charity exploration, and future drop-off point functionality.
 
-Questions about location and context influenced the integration of location-based discovery and drop-off features, allowing the app to adapt to the user’s environment.
+Questions focused on personalization influenced the Home and marketplace experience, where product browsing, category filtering, and future recommendation logic are aligned with the idea of showing more relevant content to users.
 
-Questions focused on personalization resulted in adaptive marketplace content, where the interface dynamically updates based on user behavior.
+Questions about engagement and feature usage are connected to the proposed analytics pipeline, which is intended to track interactions across product browsing, charity discovery, donation actions, and future sell and messaging flows.
 
-Questions about engagement guided the design of components such as the “Trending” section and interaction-driven UI elements.
+In the current state of the project, the Kotlin subgroup already supports part of these flows through implemented screens such as Home, Donate, Product Details, Charity Details, and Profile. The Flutter subgroup contributes to the same overall product goals through its own platform-specific implementation.
 
-In Flutter, these features are implemented through reactive UI updates, where widget states change based on user actions. This ensures that every feature in Swappio is aligned with a measurable objective and contributes to its value proposition of trust, convenience, and sustainability.
+This ensures that Swappio’s features remain aligned with measurable objectives and with the project’s value proposition of trust, convenience, and sustainability.
 
 # 2. Analytics Pipeline
 
