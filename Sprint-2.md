@@ -6,6 +6,11 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 ## 1.2 Implemented / Planned Business Questions
 | ID | Business Question | Type | Included in Sprint 1? | Justification / Rationale | Status | Owner | Evidence |
 |----|-------------------|------|------------------------|---------------------------|--------|-------|----------|
+| BQ1 | Which donation drop-off points are within ≤ X km of the user? | Type 2 | Yes | This question depends on current user location and nearby spatial data. It helps users quickly identify convenient donation options and improves the relevance of the app experience. | Planned | Kotlin subgroup | Donate flow design / Map Drop-off mockup |
+| BQ2 | Which donation drop-off points are still open and within ≤ X km of the user? | Type 2 | Yes | This question combines user location with contextual information such as opening hours. It improves usability by reducing wasted effort and helping users complete donations more efficiently. | Planned | Kotlin subgroup | Charity details view / drop-off preview |
+| BQ3 | Which nearby listings are most relevant to the buyer based on their search history? | Type 2 | Yes | This question supports contextual relevance and future recommendation logic for second-hand discovery. It improves marketplace usability and personalization. | Planned | Group | Home / marketplace flow |
+| BQ4 | At which step of the Donate and Sell funnels does the highest drop-out occur? | Type 3 | Yes | This question requires telemetry and funnel analysis. It helps identify friction points in the main user flows and supports future design and product improvements. | Planned | Group | Proposed analytics pipeline |
+| BQ5 | Which core app functionalities are used the most? | Type 3 | Yes | This question requires usage tracking and aggregation to identify the most valuable product features and guide prioritization decisions. | Planned | Group | Proposed analytics pipeline |
 
 ## 1.3 Feedback Adjustments
 
