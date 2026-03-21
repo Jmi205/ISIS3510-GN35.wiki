@@ -52,7 +52,22 @@ Additionally, the system ensures that user data is collected and processed respo
 
 <img width="1200" height="575" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/acf246a3-aa33-4a30-8fa7-21a4c5e08e20" />
 
+## 2.3 Pipeline Steps
 
+### Step 1. Data Collection
+The mobile applications generate interaction events and operational data from user actions such as searches, filters, navigation, and donations.
+
+### Step 2. Analytics Ingestion
+The analytics ingestion layer receives the events produced by the mobile applications and routes them to the corresponding storage layer.
+
+### Step 3. Data Storage
+The solution separates operational storage from analytics storage. This makes the system easier to maintain and allows transactional data and analytics data to evolve independently.
+
+### Step 4. Processing / Transformation
+Raw events are aggregated and transformed into metrics such as feature usage counts, funnel progression, and contextual indicators.
+
+### Step 5. Visualization / Business Questions
+The processed data supports dashboards, reports, and the answers to the selected business questions.
 
 # 3. Architectural design
 
