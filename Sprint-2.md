@@ -364,7 +364,7 @@ The Flutter application also applies tactics that support maintainability and re
 
 <img width="326" height="699" alt="image" src="https://github.com/user-attachments/assets/c0657a66-4200-483c-8988-bca8cbd63929" />
 
--CharityDetailsScreen
+- CharityDetailsScreen
 
 <img width="335" height="694" alt="image" src="https://github.com/user-attachments/assets/8d37e107-64c9-45c9-a0c7-7db3638e8bbd" />
 
