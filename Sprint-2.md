@@ -65,8 +65,89 @@ This architecture supports Swappio’s main goals: browsing products, exploring 
 
 ## 3.2 Architectural Components
 
+Swappio is composed of several components that separate presentation, logic, and data responsibilities.
 
-Swappio is composed of several components adapted to Flutter development.
+### 3.2.1 Shared Components of the Solution
+
+#### Mobile Applications
+The mobile applications provide the user interface for browsing products, exploring charities, viewing details, managing user information, and navigating across the main sections of the app.
+
+#### Backend / API Layer
+This layer is responsible for data retrieval, business rules, user-related operations, future authentication support, and analytics ingestion.
+
+#### Operational Data Layer
+This layer stores persistent data such as:
+
+- users
+- products
+- charities
+- drop-off points
+- transactions
+- messages
+- favorites
+
+#### Analytics Layer
+The analytics layer captures user interaction events and processes them to answer business questions related to engagement, personalization, discovery, and feature usage.
+
+#### External Services Layer
+This layer includes third-party integrations such as:
+
+- authentication services
+- maps and geolocation services
+- notifications
+- analytics support services
+
+### 3.2.2 Kotlin Subgroup Components
+
+The Kotlin implementation currently follows a simplified MVVM structure and already includes several core app components.
+
+#### Domain Layer
+The domain layer includes the core business entities of the application:
+
+- Product
+- Charity
+- DropOffPoint
+- User
+- Transaction
+- associated status enums
+
+#### Repository Layer
+The repository layer abstracts data access from the UI:
+
+- ProductRepository / ProductRepositoryImpl
+- UserRepository / UserRepositoryImpl
+- CharityRepository / CharityRepositoryImpl
+- DropOffRepository
+
+At the current stage, repository implementations rely on local/mock data.
+
+#### Presentation Layer
+The presentation layer is composed of Jetpack Compose screens and ViewModels:
+
+- HomeScreen / HomeViewModel
+- DonateScreen / DonateViewModel
+- ProfileScreen / ProfileViewModel
+- ProductDetailScreen / ProductDetailViewModel
+- CharityDetailScreen / CharityDetailViewModel
+
+These components manage UI state and expose data to the interface through reactive state handling.
+
+#### Navigation Layer
+Navigation is centralized in `MainActivity` using `NavHost`, `composable`, and parameterized routes such as:
+
+- `home`
+- `donate`
+- `sell`
+- `inbox`
+- `profile`
+- `details/{productId}`
+- `charity_details/{charityId}`
+
+This supports scalable navigation and explicit transitions between screens.
+
+### 3.2.3 Flutter Subgroup Components
+
+Swappio is also composed of several components adapted to Flutter development.
 
 The Flutter mobile application is built using widgets, which define the structure and behavior of the UI.
 
