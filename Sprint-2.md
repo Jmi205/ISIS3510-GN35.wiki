@@ -348,23 +348,28 @@ The Flutter application also applies tactics that support maintainability and re
 - ProfileViewModel  
 
 ### Screens
-- HomeScreen
+#### HomeScreen
+This screen implements the main marketplace experience, including trending products, category browsing, search functionality, and navigation to product details.
 
 <img width="310" height="680" alt="image" src="https://github.com/user-attachments/assets/fd2d9bcc-39ee-402b-a111-2f2c99689ee5" />
 
-- ProductDetailScreen
+#### ProductDetailScreen
+This screen displays the detail of a selected product through route-based navigation with `productId`, supporting the marketplace browsing flow.
 
 <img width="323" height="691" alt="image" src="https://github.com/user-attachments/assets/e67345ef-0414-46c6-8c8c-4f8aff728852" />
 
-- ProfileScreen
+#### ProfileScreen
+This screen presents the user profile and related account information.
 
 <img width="309" height="677" alt="image" src="https://github.com/user-attachments/assets/940c25be-1695-4edc-befc-d6c4f247b1ab" />
 
-- DonateScreen
+#### DonateScreen
+This screen supports the donation flow by displaying charities, categories, search, and charity exploration features.
 
 <img width="326" height="699" alt="image" src="https://github.com/user-attachments/assets/c0657a66-4200-483c-8988-bca8cbd63929" />
 
-- CharityDetailsScreen
+#### CharityDetailScreen
+This screen shows detailed information about a selected charity, including nonprofit verification, impact-related content, items needed, contact information, and a drop-off preview.
 
 <img width="335" height="694" alt="image" src="https://github.com/user-attachments/assets/8d37e107-64c9-45c9-a0c7-7db3638e8bbd" />
 
