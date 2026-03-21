@@ -50,7 +50,7 @@ Additionally, the system ensures that user data is collected and processed respo
 
 ## 2.2 Analytics Pipeline Diagram
 
-<img width="3310" height="575" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/acf246a3-aa33-4a30-8fa7-21a4c5e08e20" />
+<img width="1200" height="575" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/acf246a3-aa33-4a30-8fa7-21a4c5e08e20" />
 
 
 
