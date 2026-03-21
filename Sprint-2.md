@@ -336,6 +336,9 @@ The Flutter application also applies tactics that support maintainability and re
 - ProductDetailScreen  
 - ProfileScreen  
 
+# Video 
+
+Link: [OneDrive Video](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_delgado2_uniandes_edu_co/IQDOVuYpdsBVT6k8FjioC-VRAVbMOiC9cpC6osswPM3u8pQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tnQa1W)
 
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
