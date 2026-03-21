@@ -180,7 +180,7 @@ Navigation is centralized in `MainActivity` using `NavHost`, `composable`, and p
 
 This supports scalable navigation and explicit transitions between screens.
 
-<img width="8192" height="3833" alt="Client Delivery-2026-03-21-040520" src="https://github.com/user-attachments/assets/a6c3b8cc-3a40-42c5-b5f6-367b392a6aa0" />
+<img width="1000" height="300" alt="Client Delivery-2026-03-21-040520" src="https://github.com/user-attachments/assets/a6c3b8cc-3a40-42c5-b5f6-367b392a6aa0" />
 
 
 ### 3.2.3 Flutter Subgroup Components
