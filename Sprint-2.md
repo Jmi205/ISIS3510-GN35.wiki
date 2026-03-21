@@ -103,7 +103,7 @@ This layer includes third-party integrations such as:
 
 ### Kotlin Component Diagram
 
-<img width="900" height="600" alt="MapaConceptual (16)" src="https://github.com/user-attachments/assets/2bec5125-bc65-421e-837e-298cd9508e37" />
+<img width="1500" height="600" alt="MapaConceptual (16)" src="https://github.com/user-attachments/assets/2bec5125-bc65-421e-837e-298cd9508e37" />
 
 The Kotlin implementation currently follows a simplified MVVM structure and already includes several core app components.
 
