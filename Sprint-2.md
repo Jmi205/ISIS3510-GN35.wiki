@@ -349,18 +349,23 @@ The Flutter application also applies tactics that support maintainability and re
 
 ### Screens
 - HomeScreen
+
 <img width="310" height="680" alt="image" src="https://github.com/user-attachments/assets/fd2d9bcc-39ee-402b-a111-2f2c99689ee5" />
 
 - ProductDetailScreen
+
 <img width="323" height="691" alt="image" src="https://github.com/user-attachments/assets/e67345ef-0414-46c6-8c8c-4f8aff728852" />
 
 - ProfileScreen
+
 <img width="309" height="677" alt="image" src="https://github.com/user-attachments/assets/940c25be-1695-4edc-befc-d6c4f247b1ab" />
 
 - DonateScreen
+
 <img width="326" height="699" alt="image" src="https://github.com/user-attachments/assets/c0657a66-4200-483c-8988-bca8cbd63929" />
 
 -CharityDetailsScreen
+
 <img width="335" height="694" alt="image" src="https://github.com/user-attachments/assets/8d37e107-64c9-45c9-a0c7-7db3638e8bbd" />
 
 
