@@ -205,7 +205,7 @@ Additionally, the system incorporates reactive and event-driven behavior, where 
 
 These styles ensure a scalable, maintainable, and responsive system.
 
-## 3.## 3.4 Architectural Patterns
+## 3.4 Architectural Patterns
 
 ### 3.4.1 Kotlin Architectural Patterns
 
