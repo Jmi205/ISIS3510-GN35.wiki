@@ -101,6 +101,10 @@ This layer includes third-party integrations such as:
 
 ### 3.2.2 Kotlin Subgroup Components
 
+### Kotlin Component Diagram
+
+<img width="3800" height="1531" alt="MapaConceptual (16)" src="https://github.com/user-attachments/assets/d1dd9b98-36c4-4286-880a-3ae35f88a48b" />
+
 The Kotlin implementation currently follows a simplified MVVM structure and already includes several core app components.
 
 #### Domain Layer
