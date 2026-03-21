@@ -163,6 +163,37 @@ This separation ensures modularity, scalability, and efficient data flow.
 
 ## 3.3 Architectural Styles
 
+Swappio uses a combination of architectural styles that support modularity, maintainability, and future scalability.
+
+### 3.3.1 Shared Architectural Styles
+
+#### 1. Client-Server Architecture
+Swappio follows a client-server architecture because both mobile applications are designed to consume centralized data and services. The mobile apps are responsible for rendering the interface and capturing user interactions, while backend services are responsible for business logic, persistence, and analytics support.
+
+#### 2. Layered Architecture
+The project also follows a layered architecture, separating presentation responsibilities, business/domain logic, and data access responsibilities. This improves maintainability and allows each layer to evolve independently.
+
+#### 3. Reactive / Event-Driven Behavior
+Swappio incorporates reactive and event-driven behavior, where user interactions trigger interface updates, data changes, and future analytics processes.
+
+### 3.3.2 Kotlin Architectural Styles
+
+#### 1. Layered Architecture
+The Kotlin implementation already reflects a layered organization of responsibilities. The project separates:
+
+- presentation responsibilities through screens and ViewModels
+- business/domain entities through domain models
+- data access responsibilities through repositories
+- navigation responsibilities through dedicated navigation configuration
+
+This separation improves readability, modularity, and maintainability.
+
+#### 2. Reactive UI Style
+The Kotlin app follows reactive behavior through `StateFlow` and `collectAsState()`. This means that when the ViewModel state changes, the Compose UI updates automatically.
+
+This approach is useful because Swappio includes screens with loading, success, and error states, along with search and filtering interactions that should be reflected immediately in the interface.
+
+### 3.3.3 Flutter Architectural Styles
 
 Swappio uses a combination of architectural styles adapted to Flutter development.
 
@@ -173,25 +204,28 @@ It also follows a layered architecture, separating presentation, business logic,
 Additionally, the system incorporates reactive and event-driven behavior, where user interactions trigger UI updates and analytics processes.
 
 These styles ensure a scalable, maintainable, and responsive system.
-### Kotlin 
 
-#### 1. Layered Architecture
-This divides the code in different layers, the presentation one, the domain (business) and data layer. 
+## 3.## 3.4 Architectural Patterns
 
----
+### 3.4.1 Kotlin Architectural Patterns
 
-Swappio follows a combination of architectural styles that support scalability and clarity.
+#### 1. MVVM (Model - View - ViewModel)
+For the Kotlin mobile application, the architectural pattern used is MVVM. This pattern separates the user interface from presentation logic and state management.
 
-The system uses a client-server architecture, where the mobile application communicates with backend services to retrieve and update data.
+- **Model:** domain entities such as Product, Charity, User, and DropOffPoint
+- **View:** Compose screens such as HomeScreen, DonateScreen, and ProfileScreen
+- **ViewModel:** classes such as HomeViewModel, DonateViewModel, and ProfileViewModel, which manage UI state and screen logic
 
-It also follows a layered architecture, separating the presentation layer, business logic, and data management. This separation improves maintainability and allows each layer to evolve independently.
+This pattern improves maintainability, modularity, and testability.
 
-Additionally, the system incorporates event-driven elements, where user interactions trigger processes such as analytics updates and notifications.
+#### 2. Repository Pattern
+Repositories mediate access to data and isolate the ViewModels from direct data source handling. This improves modularity and prepares the app for future backend integration.
 
-These architectural styles ensure a robust and adaptable system design.
+#### 3. Navigation Pattern
+Navigation is implemented with `NavHost`, `composable`, and parameterized routes. This provides a structured and scalable way to manage transitions between screens and detailed views.
 
-## 3.5 Architectural Patterns
-###Flutter 
+### 3.4.2 Flutter Architectural Patterns
+
 Swappio incorporates architectural patterns that support a clean and modular design.
 
 The repository pattern is used to manage data access and persistence between the app and backend.
@@ -201,28 +235,31 @@ The facade pattern simplifies communication between the Flutter frontend and bac
 The publisher-subscriber pattern supports event handling, allowing the system to react to user interactions such as likes, messages, and purchases.
 
 These patterns reduce complexity and improve system flexibility.
-### Kotlin 
 
-#### 1. Clean Architecture
-This proposes that our app should not relay the business rules on the UI or the Data Base, this should be an independent component.
 
-#### 2. MVVM (Model - View - ViewModel)
-This is the Android standard to build apps. Here we disengage the UI to the state logic. 
+## 3.5 Design Patterns
 
----
+### 3.5.1 Kotlin Design Patterns
 
-To structure the system effectively, Swappio incorporates several architectural patterns.
+#### 1. Repository Pattern
+Data access is centralized through repository contracts and implementations, which makes the system more maintainable and prepares it for future backend integration.
 
-The repository pattern is used to manage data access and persistence, providing a clean interface between the application and the database.
+#### 2. Observer Pattern
+The Kotlin implementation already uses reactive observation through `StateFlow` and `collectAsState()`. The UI observes changes in the ViewModel and updates automatically when the state changes.
 
-The facade pattern simplifies communication between the frontend and backend services, reducing complexity and improving usability.
+#### 3. State-Driven UI
+The interface is rendered according to explicit UI states such as:
 
-The publisher-subscriber pattern is used to handle user activity events, allowing the system to react to interactions such as likes, messages, and purchases in a decoupled way.
+- Loading
+- Success
+- Error
 
-These patterns improve modularity, reduce complexity, and enhance system flexibility.
+This improves clarity and reliability in the screen behavior.
 
-## 3.6 Design Patterns
-###Flutter 
+#### 4. Singleton Pattern
+The Singleton pattern is appropriate for future centralized services such as authentication or backend access, although it is mainly considered for future integration rather than fully implemented across the current codebase.
+
+### 3.5.2 Flutter Design Patterns
 
 In Swappio, design patterns are adapted to Flutter’s reactive architecture.
 
@@ -235,41 +272,42 @@ State management plays a key role in ensuring efficient updates and consistent U
 Additionally, singleton patterns are used to manage shared resources such as user sessions and configuration data.
 
 These patterns enable a scalable, reactive, and maintainable application.
-### Kotlin 
-#### 1. Repository Pattern 
-We centralize the access to data by creating a contract, so any repository has to implement it. 
 
-#### 2. Singleton 
-For the DB instance, not locale, we will use this so there is only one instance in charge of the acceso to data. 
+## 3.6 Architectural Tactics
 
-#### 3. Observer Pattern 
-We already use this because of the StateFlow and LiveData. The UI observes the changes in the ViewModel and the refresh does changes by itself. 
+### 3.6.1 Kotlin
 
+#### 1. Performance
 
-#### 4. Dependency Injection 
-We already use this. Avoiding that the classes create the own dependencies, this makes easier the unitary tests. 
+- Search filtering instead of loading unnecessary data
+- Category filtering for products and charities
+- Parameterized navigation to retrieve only required detail data
 
----
+#### 2. Reliability
 
-At the application level, Swappio uses design patterns that improve code organization and maintainability.
+- Explicit UI states: Loading, Success, Error
+- Repository-based data access
+- Separation between domain and UI concerns
 
-The MVVM pattern separates the user interface from business logic and data handling.
+#### 3. Usability
 
-The observer pattern allows the interface to update dynamically based on user interactions and data changes.
+- Persistent bottom navigation
+- Clear separation between Home, Donate, Sell, Inbox, and Profile
+- Search and category filters in key screens
 
-The singleton pattern is used to manage shared resources such as user sessions.
+#### 4. Security
 
-These patterns contribute to a scalable and maintainable application.
+- Verified nonprofit badge in charity details
+- Planned support for authentication in protected flows
 
-## 3.7 Architectural Tactics
+### 3.6.2 Flutter
 
-### Kotlin 
+The Flutter application also applies tactics that support maintainability and responsiveness.
 
-#### 1. Availability and Synchronization 
-- Tactics: Daya Synchronization Strategy: The app always writes first in **Room**. Also, there is a service that detects when there is internet and synchronizes the changes.
-
-#### 2. Performance
-- Tactics: Image Caching: By using libraries like **Coil** so the images of the products don't download every time the user scrolls. 
+- Clear separation between widgets, state management, and service access
+- Reactive UI updates based on user interaction
+- Modular communication with backend services
+- Scalable integration with analytics and external services
 
 
 # Implemented Features
