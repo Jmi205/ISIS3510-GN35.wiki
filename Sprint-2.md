@@ -44,6 +44,8 @@ Additionally, the system ensures that user data is collected and processed respo
 
 ### High-Level Architecture
 
+<img width="1513" height="378" alt="image" src="https://github.com/user-attachments/assets/9b153a66-cdfb-4866-9b8c-1a6019b17968" />
+
 Swappio follows a client-server oriented mobile architecture in which the mobile applications act as the presentation layer, while backend and analytics services support data management, business logic, and future analytical processing.
 
 The project is developed through two subgroups and two mobile technology stacks:
