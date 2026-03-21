@@ -13,6 +13,11 @@ For Sprint 2, Swappio focuses on business questions related to nearby discovery,
 | BQ5 | Which core app functionalities are used the most? | Type 3 | Yes | This question requires usage tracking and aggregation to identify the most valuable product features and guide prioritization decisions. | Planned | Group | Proposed analytics pipeline |
 
 ## 1.3 Feedback Adjustments
+According to the Sprint 1 feedback, the Business Questions section was positively evaluated and the questions were considered correctly categorized and valuable. For that reason, the team kept the original business questions defined in Sprint 1.
+
+The main feedback received in Sprint 1 was related to the consistency and completeness of the prospective user personas, not to the business questions themselves. Therefore, no major changes were required in the BQ set for Sprint 2.
+
+For Sprint 2, the team prioritized the business questions that are more directly connected to the implemented and planned functionality of Swappio, especially the Type 2 questions related to nearby discovery, contextual filtering, and relevant item exploration.
 
 ## 1.4 Relationship Between Business Questions and the Solution
 
