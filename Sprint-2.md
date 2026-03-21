@@ -42,16 +42,26 @@ Additionally, the system ensures that user data is collected and processed respo
 
 # 3. Architectural design
 
-## 3.1 High-Level Architecture Diagram
 ### High-Level Architecture
 
-The architecture of Swappio is designed using Flutter as the frontend framework.
+Swappio follows a client-server oriented mobile architecture in which the mobile applications act as the presentation layer, while backend and analytics services support data management, business logic, and future analytical processing.
 
-Flutter allows the application to use a declarative UI approach, where the interface is built using widgets that react dynamically to changes in state.
+The project is developed through two subgroups and two mobile technology stacks:
 
-The system is composed of three main parts. The Flutter mobile application handles UI rendering, user interaction, and state management. Backend services manage business logic, APIs, and data storage. The analytics engine processes user interaction data.
+- **Kotlin subgroup:** Daniel Gómez and Juan Delgado
+- **Flutter subgroup:** Pablo, Catalina, and Kevin
 
-This architecture enables fast development, consistent UI behavior, and scalability.
+At the current stage, both subgroups contribute to the same product vision, but each platform has its own implementation details and internal architectural decisions.
+
+The architecture is organized around the following main elements:
+
+- **Mobile Applications:** Kotlin and Flutter clients that provide the user interface and user interaction flows.
+- **Backend / API Layer:** responsible for business logic, persistent data access, and future integration with authentication and external services.
+- **Operational Data Layer:** stores application entities such as users, products, charities, drop-off points, and transactions.
+- **Analytics Layer:** processes user interaction events and supports business questions through telemetry and aggregated usage data.
+- **External Services:** services such as authentication, maps/location, notifications, and other third-party integrations.
+
+This architecture supports Swappio’s main goals: browsing products, exploring charities, supporting donate and sell flows, and preparing the application for future context-aware and analytics-driven features.
 
 ## 3.2 Architectural Components
 
