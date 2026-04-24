@@ -28,6 +28,11 @@
 - ProfileScreen
 - ProductDetailScreen
 - CharityDetailScreen
+- HomeViewModel
+- DonateViewModel
+- ProfileViewModel
+- ProductDetailViewModel
+- CharityDetailViewModel
 
 ### Sprint 3 additions
 
