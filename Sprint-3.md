@@ -19,3 +19,7 @@
 
 # 6. Multi-threading / Concurrency Strategy
 ## 6.2 Kotlin Concurrency Strategy
+
+# 7. Implemented Features
+
+## 7.1 Kotlin
