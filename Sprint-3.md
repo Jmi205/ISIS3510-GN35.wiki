@@ -33,6 +33,18 @@
 - ProfileViewModel
 - ProductDetailViewModel
 - CharityDetailViewModel
+- ProductRepository / ProductRepositoryImpl
+- UserRepository / UserRepositoryImpl
+- CharityRepository / CharityRepositoryImpl
+- DropOffRepository
+- Navigation with `NavHost` and parameterized routes
+- Search and category filtering in Home
+- Search and category filtering in Donate
+- Product detail navigation
+- Charity detail navigation
+- Local/mock repository-based data flow
+- Simplified MVVM structure in Kotlin
+- State-driven UI with loading, success, and error states
 
 ### Sprint 3 additions
 
