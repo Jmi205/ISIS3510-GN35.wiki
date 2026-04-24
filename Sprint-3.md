@@ -31,8 +31,8 @@
 
 ### Sprint 3 additions
 
-## 8. Ethics Video`
+## 8. Ethics Video
 
-## 8. App Evidence
+## 9. App Evidence
 
 # 10. Contributions per Team Member
