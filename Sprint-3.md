@@ -22,4 +22,9 @@
 
 # 7. Implemented Features
 
-## 7.1 Kotlin
+### Previously implemented
+- HomeScreen
+- DonateScreen
+- ProfileScreen
+- ProductDetailScreen
+- CharityDetailScreen
