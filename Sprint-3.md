@@ -5,3 +5,17 @@
 ## 2.2 Implemented Business Questions
 | ID | Business Question | Type | Why it is relevant | Platform | Owner | Status | Evidence |
 |----|-------------------|------|--------------------|----------|-------|--------|----------|
+
+# 3. Eventual Connectivity Strategies
+## 3.2 Eventual Connectivity Scenarios
+## 3.3 Kotlin Connectivity Strategy
+
+# 4. Local Storage Strategy
+## 4.2 Kotlin Local Storage Strategy
+## 4.3 Stored Data
+
+# 5. Caching Strategy
+## 5.2 Kotlin Caching Strategy
+
+# 6. Multi-threading / Concurrency Strategy
+## 6.2 Kotlin Concurrency Strategy
