@@ -57,6 +57,12 @@ This strategy allows the app to remain usable in offline read scenarios, while p
 
 # 4. Local Storage Strategy
 ## 4.2 Kotlin Local Storage Strategy
+The Kotlin subgroup uses Firebase Firestore persistent offline cache as its main local storage strategy for previously retrieved remote data.
+
+By enabling Firestore persistence globally, data fetched from Firebase can be stored locally on the device and accessed again when connectivity is lost. This allows the application to keep previously loaded content available without requiring a separate manual persistence layer for the current scope.
+
+This strategy is especially useful for read-oriented screens such as Home, Donate, Product Details, Charity Details, and Profile, where previously retrieved information can still be displayed in offline mode.
+
 ## 4.3 Stored Data
 
 # 5. Caching Strategy
