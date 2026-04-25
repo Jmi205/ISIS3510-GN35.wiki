@@ -13,6 +13,11 @@ Additionally, the current Kotlin implementation was reviewed to keep the main fl
 ## 2.2 Implemented Business Questions
 | ID | Business Question | Type | Why it is relevant | Platform | Owner | Status | Evidence |
 |----|-------------------|------|--------------------|----------|-------|--------|----------|
+| BQ6 | Which core app functionalities are used the least? | Type 3 | It helps identify underused features that may require redesign, simplification, or removal. | Shared | | Planned | Analytics events / usage metrics |
+| BQ7 | How long does it take to complete a donation and where do delays occur? | Type 3 | It helps detect friction points in the donation flow and improve the user experience. | Shared | | Planned | Funnel and timing metrics |
+| BQ8 | In which areas and time slots do we see the highest concentration of donation attempts vs. confirmed donations? | Type 4 | It supports operational and strategic decisions related to donation behavior by area and time. | Shared | | Planned | Donation event aggregation |
+| BQ9 | Which categories show the highest demand and the lowest supply in active listings in the last month? | Type 4 | It helps identify marketplace imbalance and can support future recommendation or inventory strategies. | Shared | | Planned | Listings and search data |
+| BQ10 | Which screens have the highest spending time and the best conversion to an action? | Type 5 | It helps understand which screens generate engagement and which ones actually lead to relevant user actions. | Shared | | Planned | Screen events and conversion metrics |
 
 # 3. Eventual Connectivity Strategies
 ## 3.2 Eventual Connectivity Scenarios
