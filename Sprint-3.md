@@ -16,6 +16,18 @@ Additionally, the current Kotlin implementation was reviewed to keep the main fl
 
 # 3. Eventual Connectivity Strategies
 ## 3.2 Eventual Connectivity Scenarios
+### Scenario 1: Logged-in user opens the app without internet
+If the user already has a valid local session and opens the app without connectivity, the application should allow access in offline mode. In this case, the app displays previously cached data and blocks actions that require backend communication.
+
+### Scenario 2: Non-authenticated user opens the app without internet
+If the user opens the app without connectivity and no valid session exists, the app redirects the user to the authentication flow. Since authentication requires internet access, sign in and sign up actions are blocked until connectivity is restored.
+
+### Scenario 3: Connectivity is lost while using the app
+If the user loses internet connection during app usage, the application keeps the last successfully loaded data on screen. Any action that requires backend synchronization is blocked or deferred, and the app informs the user that they are currently in offline mode.
+
+### Scenario 4: Connectivity is restored
+When connectivity returns, the app allows the user to retry blocked actions and refresh the cached information with updated data from the backend.
+
 ## 3.3 Kotlin Connectivity Strategy
 
 # 4. Local Storage Strategy
