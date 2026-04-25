@@ -166,6 +166,15 @@ https://youtu.be/GkXFk5xkcQM?si=JUqDgfJZEgPkxMdQ
 ## 9. App Evidence
 
 # 10. Contributions per Team Member
+# 10. Contributions per Team Member
+
+| Member | Contributions |
+|--------|---------------|
+| Daniel Gómez | Contributed to the Sprint 3 wiki for the Kotlin platform, including the documentation of eventual connectivity scenarios, Kotlin connectivity strategy, local storage strategy, caching strategy, concurrency strategy, and application evidence. Supported the offline behavior integration by helping define how the app should react when internet connection is unavailable. |
+| Juan Delgado | Implemented Firestore offline persistent cache in the Kotlin application, improved ViewModel dependency handling through ViewModel factories, applied stability fixes after Sprint 2 feedback, and integrated connectivity-related behavior in the Kotlin app. This includes support for cached data display in offline mode and the base behavior for connectivity-aware flows. |
+| Pablo |  |
+| Catalina |  |
+| Kevin |  |
 
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
