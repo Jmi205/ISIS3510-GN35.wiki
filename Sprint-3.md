@@ -69,12 +69,49 @@ By enabling Firestore persistence globally, data fetched from Firebase can be st
 This strategy is especially useful for read-oriented screens such as Home, Donate, Product Details, Charity Details, and Profile, where previously retrieved information can still be displayed in offline mode.
 
 ## 4.3 Stored Data
+With Firestore offline persistence enabled, the Kotlin application can keep locally cached versions of previously retrieved data such as:
+
+- products displayed in Home
+- charities displayed in Donate
+- product detail information
+- charity detail information
+- profile-related data previously loaded from Firebase
+
+The exact availability of data in offline mode depends on whether that information was already requested successfully while the device had connectivity.
 
 # 5. Caching Strategy
 ## 5.2 Kotlin Caching Strategy
+The Kotlin subgroup uses Firebase Firestore persistent cache as its main caching strategy.
+
+When the application retrieves data from Firebase while online, Firestore stores that information locally. If connectivity is later lost, the app can still access and display previously retrieved content from cache.
+
+This strategy improves resilience and supports offline read scenarios without requiring repeated backend requests for already loaded information.
+
+In practice, this caching strategy currently supports screens such as:
+
+- Home
+- Donate
+- Product Details
+- Charity Details
+- Profile
+
+As long as the user has already accessed those screens with internet connection before, cached data can still be shown when offline.
 
 # 6. Multi-threading / Concurrency Strategy
 ## 6.2 Kotlin Concurrency Strategy
+The Kotlin subgroup uses reactive asynchronous state handling to manage connectivity changes without blocking the UI.
+
+Connectivity is observed through a flow-based mechanism in `AndroidConnectivityObserver`, and the current network state is collected in `MainActivity` using `collectAsState`. This allows the UI to react immediately when the device changes between online and offline states.
+
+This strategy ensures that the application can:
+
+- update the interface dynamically when connectivity changes
+- display or hide the global connectivity banner
+- enable or disable online-only actions such as login and registration
+- keep the UI responsive while observing network state
+
+This non-blocking reactive behavior is the main concurrency-related strategy currently implemented in the Kotlin platform.
+
 
 # 7. Implemented Features
 
@@ -103,6 +140,14 @@ This strategy is especially useful for read-oriented screens such as Home, Donat
 - State-driven UI with loading, success, and error states
 
 ### Sprint 3 additions
+- Firestore persistent offline cache enabled globally in `MainActivity`
+- Connectivity detection through `ConnectivityObserver` and `AndroidConnectivityObserver`
+- Global offline banner through `ConnectivityBanner`
+- Offline mode support for previously loaded Firebase data
+- Login blocked when there is no internet connection
+- Register blocked when there is no internet connection
+- Base integration of connectivity state into screens that require online actions
+- Planned blocking of AddProduct when there is no internet connection
 
 ## 8. Ethics Video
 
