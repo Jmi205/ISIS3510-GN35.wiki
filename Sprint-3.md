@@ -161,6 +161,7 @@ This non-blocking reactive behavior is the main concurrency-related strategy cur
 - Planned blocking of AddProduct when there is no internet connection
 
 ## 8. Ethics Video
+https://youtu.be/GkXFk5xkcQM?si=JUqDgfJZEgPkxMdQ
 
 ## 9. App Evidence
 
