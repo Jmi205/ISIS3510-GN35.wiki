@@ -16,17 +16,22 @@ Additionally, the current Kotlin implementation was reviewed to keep the main fl
 
 # 3. Eventual Connectivity Strategies
 ## 3.2 Eventual Connectivity Scenarios
+## 3.2 Eventual Connectivity Scenarios
+
 ### Scenario 1: Logged-in user opens the app without internet
-If the user already has a valid local session and opens the app without connectivity, the application should allow access in offline mode. In this case, the app displays previously cached data and blocks actions that require backend communication.
+If the user already opened the app before while connected, Firebase Firestore can provide previously cached data. In this case, the user can still access screens such as Home, Donate, Product Details, Charity Details, and Profile in offline mode, as long as the data was already retrieved before.
 
 ### Scenario 2: Non-authenticated user opens the app without internet
-If the user opens the app without connectivity and no valid session exists, the app redirects the user to the authentication flow. Since authentication requires internet access, sign in and sign up actions are blocked until connectivity is restored.
+If the user opens the app without connectivity and no valid authenticated session is available, the app redirects the user to the authentication flow. Since login and registration require internet connection, these actions are blocked until connectivity is restored.
 
 ### Scenario 3: Connectivity is lost while using the app
-If the user loses internet connection during app usage, the application keeps the last successfully loaded data on screen. Any action that requires backend synchronization is blocked or deferred, and the app informs the user that they are currently in offline mode.
+If the user loses internet connection during app usage, the application detects the change and switches to offline mode. A connectivity banner is displayed to inform the user that cached data will be shown when available.
 
-### Scenario 4: Connectivity is restored
-When connectivity returns, the app allows the user to retry blocked actions and refresh the cached information with updated data from the backend.
+### Scenario 4: Online-only actions attempted without connectivity
+If the user tries to perform actions that require backend communication, such as login, registration, or adding a new product, the application blocks the action and informs the user that internet connection is required.
+
+### Scenario 5: Connectivity is restored
+When connectivity returns, the application removes the offline warning state and allows the user to retry blocked actions and continue the full online flow.
 
 ## 3.3 Kotlin Connectivity Strategy
 
