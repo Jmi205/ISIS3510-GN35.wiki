@@ -35,6 +35,27 @@ When connectivity returns, the application removes the offline warning state and
 
 ## 3.3 Kotlin Connectivity Strategy
 
+The Kotlin subgroup implemented eventual connectivity using two complementary mechanisms: Firebase Firestore offline persistence and real-time connectivity detection.
+
+First, Firestore persistent cache was enabled globally in `MainActivity`. This allows data retrieved from Firebase to remain available locally, so previously loaded content can still be displayed when the device loses internet connection.
+
+Second, connectivity state is detected through a dedicated observer implemented in:
+
+- `util/connectivity/ConnectivityObserver.kt`
+- `util/connectivity/AndroidConnectivityObserver.kt`
+
+This observer exposes the current network state, allowing the UI to react dynamically when connectivity changes.
+
+The connectivity state is observed from `MainActivity`, where a global `ConnectivityBanner` is displayed whenever the user is offline. This banner informs the user that cached data will be shown when available.
+
+Additionally, screens that require internet to complete critical actions receive the connectivity state explicitly. For example:
+
+- `LoginScreen` blocks authentication when there is no internet connection
+- `RegisterScreen` blocks registration when offline
+- `AddProductScreen` is intended to block product publishing actions that require backend communication
+
+This strategy allows the app to remain usable in offline read scenarios, while preventing invalid online-only actions when connectivity is unavailable.
+
 # 4. Local Storage Strategy
 ## 4.2 Kotlin Local Storage Strategy
 ## 4.3 Stored Data
