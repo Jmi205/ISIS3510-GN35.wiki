@@ -16,7 +16,6 @@ Additionally, the current Kotlin implementation was reviewed to keep the main fl
 
 # 3. Eventual Connectivity Strategies
 ## 3.2 Eventual Connectivity Scenarios
-## 3.2 Eventual Connectivity Scenarios
 
 ### Scenario 1: Logged-in user opens the app without internet
 If the user already opened the app before while connected, Firebase Firestore can provide previously cached data. In this case, the user can still access screens such as Home, Donate, Product Details, Charity Details, and Profile in offline mode, as long as the data was already retrieved before.
