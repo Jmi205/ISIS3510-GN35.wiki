@@ -166,6 +166,8 @@ https://youtu.be/GkXFk5xkcQM?si=JUqDgfJZEgPkxMdQ
 ## 9. App Evidence
 
 # 10. Contributions per Team Member
+During Sprint 3, Each subgroup had specific responsibilities according to its platform and implementation tasks. At the same time, both subgroups supported each other throughout the sprint by sharing progress, reviewing implementation decisions, discussing deliverable requirements, validating behaviors, and helping ensure consistency across the final delivery. Within each subgroup, the work was also collaborative, including implementation, testing, review, bug fixing, documentation, and preparation of the final deliverable.
+
 | Member | Contributions |
 |--------|---------------|
 | Daniel Gómez | Contributed to the Sprint 3 wiki for the Kotlin platform, including the documentation of connectivity scenarios, local storage strategy, caching strategy, concurrency strategy, and app evidence. Supported the definition of offline behavior for the app, reviewed the implemented flows, helped organize screenshots and proof of behavior for the deliverable, and collaborated in the revision of stability details and small bug fixes related to user experience and consistency. |
