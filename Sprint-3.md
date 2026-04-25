@@ -37,6 +37,8 @@ If the user loses internet connection during app usage, the application detects 
 
 ### Scenario 4: Online-only actions attempted without connectivity
 If the user tries to perform actions that require backend communication, such as login, registration, or adding a new product, the application blocks the action and informs the user that internet connection is required.
+#### Add Product Offline Restriction Evidence
+<img width="361" height="791" alt="image" src="https://github.com/user-attachments/assets/5b27b09a-f0b1-47d9-976b-1ff76bfa7d37" />
 
 ### Scenario 5: Connectivity is restored
 When connectivity returns, the application removes the offline warning state and allows the user to retry blocked actions and continue the full online flow.
