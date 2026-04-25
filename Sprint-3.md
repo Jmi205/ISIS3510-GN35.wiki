@@ -30,6 +30,10 @@ If the user opens the app without connectivity and no valid authenticated sessio
 
 ### Scenario 3: Connectivity is lost while using the app
 If the user loses internet connection during app usage, the application detects the change and switches to offline mode. A connectivity banner is displayed to inform the user that cached data will be shown when available.
+#### Offline Mode Evidence
+<img width="357" height="792" alt="image" src="https://github.com/user-attachments/assets/440af0ca-83c6-4384-9944-c107d401ade7" />
+
+
 
 ### Scenario 4: Online-only actions attempted without connectivity
 If the user tries to perform actions that require backend communication, such as login, registration, or adding a new product, the application blocks the action and informs the user that internet connection is required.
