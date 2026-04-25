@@ -73,3 +73,7 @@ When connectivity returns, the app allows the user to retry blocked actions and 
 ## 9. App Evidence
 
 # 10. Contributions per Team Member
+
+# Repositories 
+- Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
+- Dart + Flutter [k-alvarezr/SwappIO-Flutter](https://github.com/k-alvarezr/SwappIO-Flutter.git)
