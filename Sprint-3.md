@@ -1,4 +1,12 @@
 ## 1. Improvements after feedback
+Based on the feedback received after Sprint 2, the Kotlin subgroup introduced several improvements to make the application more stable and consistent.
+
+The purchase-related flow was adjusted by blocking screen rotation in order to avoid unintended state recreation and UI inconsistencies during navigation and interaction.
+
+Form behavior was also improved to reduce issues related to state loss, incomplete input handling, and unstable transitions between screens. These adjustments were made to prevent the problems identified during the previous oral evaluation.
+
+Additionally, the current Kotlin implementation was reviewed to keep the main flows more stable before continuing with the Sprint 3 features related to connectivity, local storage, caching, and concurrency.
+
 # 2. Sprint 3 Business Questions
 
 ## 2.1 Overview
