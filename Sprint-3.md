@@ -27,6 +27,11 @@ If the user already opened the app before while connected, Firebase Firestore ca
 
 ### Scenario 2: Non-authenticated user opens the app without internet
 If the user opens the app without connectivity and no valid authenticated session is available, the app redirects the user to the authentication flow. Since login and registration require internet connection, these actions are blocked until connectivity is restored.
+#### Authentication Offline Restriction Evidence
+<img width="349" height="736" alt="image" src="https://github.com/user-attachments/assets/6efae923-9bc9-4a43-a063-60678a38ef90" />
+
+<img width="354" height="741" alt="image" src="https://github.com/user-attachments/assets/6c816e6b-777b-4874-84ff-d12ebdd7bfdb" />
+
 
 ### Scenario 3: Connectivity is lost while using the app
 If the user loses internet connection during app usage, the application detects the change and switches to offline mode. A connectivity banner is displayed to inform the user that cached data will be shown when available.
