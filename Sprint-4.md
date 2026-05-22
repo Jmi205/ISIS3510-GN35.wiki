@@ -28,21 +28,29 @@
 
 
 ## Business Questions
+
 ### Juan Delgado 
-#### Sprint 2 BQs
-* *What are the current available products in the marketplace?*
-* *Who is the owner/seller of a specific item, and where is it located?*
+#### Sprint 2 BQs (Core Marketplace & Identity)
+* **Product Discovery:** What are all the current available vintage and second-hand items listed on the marketplace?
+* **Item Details:** What is the specific price, condition, size, and stylistic description of a selected product?
+* **Seller Context:** Who is the owner of a specific item, what is their location, and how can a buyer identify them?
+* **User Identity:** How can a user securely authenticate and manage their session within the application?
+* **Profile & Assets:** What is the user's current account balance and basic profile information?
 
-#### Sprint 3 BQs
-* *How can a user securely purchase an item and ensure it is immediately taken off the market?*
-* *How can buyers and sellers communicate directly to resolve doubts before a transaction?*
+#### Sprint 3 BQs (Transactions & Communication)
+* **Transaction Execution:** How can a buyer securely simulate a payment and process the checkout for a specific item?
+* **Inventory Consistency:** How does the system guarantee that a purchased item is instantly removed from the public catalog (status changed to "SOLD") to prevent double-spending?
+* **Purchase Tracking:** How do we atomically link a successful transaction to the buyer's historical purchase record?
+* **Peer-to-Peer Negotiation:** How can buyers and sellers communicate in real-time within the app to negotiate prices or clarify item details?
+* **Data Quality Assurance:** How do we guarantee that new product listings meet platform standards before hitting the database (e.g., minimum price restrictions, text lengths, currency formatting)?
 
-#### Sprint 4 BQs
-* *What is the total financial and environmental impact of a specific user (total spent vs. total earned)?*
-* *What were the user's most recent search interests?*
-* *How can a user customize their application experience (theme and notifications)?*
-
-## Eventual Connectivity Strategy(ies)
+#### Sprint 4 BQs (Analytics, Offline-First, & UX)
+* **Financial Impact:** What is the total monetary value a specific user has earned from completed sales?
+* **Consumer Spending:** What is the total amount of money a specific user has spent on the platform?
+* **Active Engagement:** How many active, unsold listings does a user currently manage?
+* **Search Optimization (UX):** What are the user's most recent search queries, and how can we display them instantly without querying the network?
+* **Resilience (Eventual Connectivity):** How can the system guarantee that a user's effort to create a new listing is successfully published even if their internet connection drops during the process?
+* **User Preferences:** What are the user's local settings regarding UI themes (Dark Mode) and push notifications?## Eventual Connectivity Strategy(ies)
 1. **Optimistic UI & Persistent Cache:** We globally enabled **Firestore Persistent Cache**. This allows the app to serve previously fetched data (like the home feed) without an internet connection. For simple writes (like sending a chat message), the UI updates immediately (Optimistic UI) while Firestore handles the background queuing, syncing the data the moment the connection is restored.
 2. **Background Queuing for Complex Writes:** For operations involving binary files (e.g., uploading a new product with images to Firebase Storage), we implemented Android **WorkManager**. When offline, the app saves the image URIs locally and enqueues an `UploadProductWorker` with a `NetworkType.CONNECTED` constraint. This guarantees that the user's effort is not lost, and the upload will execute transparently as soon as the OS detects a stable connection, even if the app is closed.
 
@@ -55,5 +63,4 @@
 * **CPU Concurrency (Computational):** Once the data is retrieved, we use `withContext(Dispatchers.Default)` to switch to a CPU-optimized thread pool. Here, the app iterates through potentially hundreds of records to filter active listings and calculate mathematical totals (earnings/spent), completely offloading this heavy lifting from the UI thread.
 
 ## Caching Strategy(ies)
-* **Implementation:** We created a local `search_cache` table with a DAO that automatically stores the user's search queries and retrieves the top 5 most recent ones using a Kotlin `Flow`.
-* **Justification:** While DataStore is great for key-value preferences, Room provides a robust, relational local database capable of sorting and querying structured data. This caching strategy vastly improves UX by providing zero-latency search suggestions the moment the user opens the search bar, while simultaneously reducing redundant read requests and bandwidth usage from our Firebase backend.
+
