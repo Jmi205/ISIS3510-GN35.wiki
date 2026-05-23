@@ -470,10 +470,10 @@ This sprint we profiled the Flutter app using **Flutter DevTools**, found concre
 4. **Repeated Backend Reads:** Several screens created new `Futures` directly inside their `build` method. A cosmetic UI rebuild triggered completely new Firebase reads.
 
 ### Implemented Optimizations:
-* **Bounded Image Decoding:** Product card images now use a bounded decode width of 700 pixels, and product detail images use 1400 pixels (`cacheWidth`).
-* **Element Reuse:** Product grids in Home, Activity, and Seller Profile now pass `ValueKey(product.id)` to `ProductCardView`, allowing Flutter to reuse grid elements efficiently.
-* **Parallel Loading:** `ProductViewModel.loadHomeData()` now uses `Future.wait` to load all data concurrently.
-* **Future Caching:** `SellerProfileView` and `CharityDetailView` now cache their loading `Future` in the State class (`initState`), preventing redundant network requests on rebuilds.
+* **Bounded Image Decoding:** Product card images use a bounded decode width of `700` pixels, and product detail images use `1400` pixels.
+* **Element Reuse:** Product grids in Home, Activity, and Seller Profile now pass `ValueKey(product.id)` to `ProductCardView`. This allows Flutter to reuse grid elements efficiently without heavy element matching.
+* **Parallel Loading:** `ProductViewModel.loadHomeData()` uses `Future.wait` to load all data concurrently.
+* **Future Caching:** `ChatListView`, `CharityDetailView`, `DropoffMapView`, and `SellerProfileView` now cache their loading `Futures` in state and recreate them only on explicit retry. This prevents redundant backend reads after harmless state rebuilds.
 
 ### Profiling Before & After Optimization
 
@@ -554,7 +554,7 @@ The features below are grouped by team member and organized by sprint to clearly
 * **Offline-tolerant Listing Creation:** Structured product publishing logic using a Firestore `WriteBatch` that securely queues pending offline drafts locally and commits them automatically when connection returns.
 
 ##### Sprint 4 (Current)
-* **App Settings Management:** Integrated modern preference preference managers allowing users to toggle local application configurations like Dark Mode and Push Notifications instantly via device storage (`AppThemeView`).
+* **App Settings Management:** Integrated modern preference managers allowing users to toggle local application configurations like Dark Mode and Push Notifications instantly via device storage (`AppThemeView`).
 
 ## App Evidence
 
@@ -643,108 +643,46 @@ left as future work.
 
 ## Local Storage Strategy
 
-The Flutter app uses the shared_preferences package as its local storage layer,
-wrapped in a single service called LocalStorageServiceModel. It is initialized at
-startup from CacheConfigurationModel.initialize(), together with the Firestore
-settings.
-shared_preferences was chosen because the data the app needs to keep on the device
-is small and structured: cached document snapshots, a product draft, a list of
-pending actions, the user's favorites, and the last selected category. This does not
-justify a full embedded database, and shared_preferences keeps every read and write
-asynchronous so the UI isolate is not blocked.
-LocalStorageServiceModel stores three kinds of data:
+The Flutter app implements an explicit app-level local storage abstraction in the Model layer through the `LocalStorageServiceModel`. While Firestore provides implicit offline persistence, relying solely on it is insufficient for strict control over device resources. 
 
-Cached reads. Product lists, individual product details, categories and the
-current user are saved as JSON entries. Each entry is wrapped with a cachedAt and
-expiresAt timestamp, so the service can tell whether cached data is still fresh.
-Each data type has its own time-to-live: ten minutes for product lists, fifteen
-for product details, thirty for the user profile and twenty-four hours for
-categories.
-User preferences. The last category the user selected is stored as a plain string
-and restored the next time the home screen loads.
-Offline work. A product draft and a list of pending actions are stored so that
-work done offline is not lost. The pending actions list supports adding, updating,
-removing and de-duplicating entries by a dedupe key.
+* **Implementation:** The app utilizes `shared_preferences` isolated strictly within `LocalStorageServiceModel`. It is initialized at startup from `CacheConfigurationModel.initialize()`.
+* **Persisted Data:** The local storage persists the product draft, pending offline actions, and the last selected category locally without storing sensitive credentials.
+* **Performance:** Keeping data like cached document snapshots and user preferences here ensures every read and write is asynchronous, preventing the UI isolate from being blocked.
 
-The pending actions list is what makes offline writes possible, and it is described
-in more detail in the Eventual Connectivity section below.
-
-Multi-threading Strategy
-Flutter runs Dart code on a single UI isolate driven by an event loop, so the app
-does not use OS thread pools. Instead it relies on asynchronous, non-blocking I/O and
-parallel future composition so the UI isolate is never blocked.
-Every Firebase call in FirebaseFirestoreServiceViewModel and
-FirebaseAuthServiceViewModel is async/await. Network and disk work is handled off the
-UI by the platform, and the event loop keeps rendering frames while requests are in
-flight.
-The clearest example is ProductViewModel.loadHomeData(). The home screen needs four
-independent reads: the current user, the trending products, the product tags and the
-sync state. Instead of awaiting them one after another, they are launched together
-with Future.wait, so the four requests overlap and the screen's loading time depends
-on the slowest request rather than the sum of all four. ActivityView._loadData() uses
-the same pattern to fetch the user document and the user's products at once.
-ConnectivityServiceViewModel and the Firestore service both expose broadcast Streams,
-so connectivity changes and sync-state updates are delivered asynchronously and
-several widgets can listen without polling.
-The pending-actions sync also runs without blocking the UI: it is started with
-unawaited(syncPendingActions()) when the device reconnects, so the queue is replayed
-in the background while the rest of the app keeps responding. For CPU-bound work,
-Flutter's compute() helper, which spawns a separate isolate, would be the right tool,
-but the current aggregation is light enough that it is not needed yet.
-
+---
 
 ## Multi-threading / Concurrency Strategy
 
-Flutter operates on a single UI isolate driven by an event loop. Instead of spawning multiple OS threads, our concurrency strategy focuses on asynchronous parallel I/O and strict write-blocking to prevent UI thread lockups and duplicate backend operations.
+Flutter operates on a single UI isolate driven by an event loop. Instead of spawning multiple OS threads, our app uses two explicit concurrency strategies outside the View layer:
 
-1. **Parallel Loading (I/O Concurrency):**
-   Instead of fetching required collections sequentially, we use `Future.wait`. For example, `ProductViewModel.loadHomeData()` loads the current user, the product list, categories, and sync state in parallel. This drastic reduction in wait time prevents independent database reads from blocking each other.
+1. **Home Parallel Loading (I/O Concurrency):**
+   `ProductViewModel.loadHomeData()` uses `Future.wait` to load the current user, product list, categories, and sync state in parallel. This improves Home startup because independent reads no longer wait for each other sequentially. The View calls one ViewModel method and only renders the returned state.
 
 2. **Write Single-Flight Guards (In-memory Concurrency Control):**
-   To prevent concurrency bugs caused by users double-tapping buttons before a network request resolves, `ProductViewModel`, `UserViewModel`, and `ChatViewModel` maintain small in-memory write key sets. If a duplicate operation (like favorite, follow, purchase, or donate) is triggered while the first one is running, the concurrent duplicate call is immediately rejected.
+   To prevent concurrency bugs caused by users double-tapping buttons, `ProductViewModel`, `UserViewModel`, and `ChatViewModel` keep small in-memory write locks. If a duplicate operation is triggered while the first one is running, the concurrent duplicate call is immediately rejected.
 
-3. **Background Sync:** `FirebaseFirestoreServiceModel` syncs the persisted offline queue automatically using an `_isSyncing` boolean flag to prevent duplicate concurrent sync loops running at the same time.
-
+---
 
 ## Caching Strategy
 
-The app utilizes an advanced two-layer caching mechanism to reduce redundant database reads, lower latency, and provide a seamless offline experience.
+The app uses an explicit app-level cache in the Model layer through `LocalStorageServiceModel`. Firestore offline persistence is still allowed, but it is not the only cache.
 
-1. **Explicit Application-Level Cache (Primary):**
-   Data fetched from Firebase is cached locally with strictly enforced Time-To-Live (TTL) expiration policies. 
+1. **Cached Data & TTL Policies:**
    * **Product list:** 10 minute TTL.
    * **Product detail:** 15 minute TTL.
    * **Categories:** 24 hour TTL.
    * **Current user profile & favorites:** 30 minute TTL.
 
-   *Behavior:* Fresh cached data is returned to the View immediately to achieve 0ms load times. Concurrently, the Model layer triggers a background network refresh to update the cache. If the network request fails, the app safely falls back to the stale cached data. 
+2. **Read Behavior:**
+   * Fresh cached products and product details are returned immediately. 
+   * When fresh cached data is shown, the Model layer starts a background refresh and updates the cache if network data is available.
+   * If a network refresh fails, stale cached data is used as a fallback when available.
+   * If cache reads fail or contain corrupted data, the local entry is discarded and the app continues with the network path.
 
-2. **Cache Invalidation:**
-   The cache is actively invalidated based on user actions. For example, when a user successfully creates, deletes, purchases, or donates a product, the cache is immediately invalidated so stale, unavailable listings are not shown.
+3. **Invalidation Behavior:**
+   * When data changes (e.g., creating a product or updating status), the cache is kept consistent by actively invalidating the stale local entries so the UI does not show outdated states.
 
-3. **Implicit Firestore Cache (Secondary):**
-   In `main.dart`, we maintain `persistenceEnabled: true`. This serves as a secondary fallback layer ensuring that documents completely outside the app's primary caching logic (such as chat messages or previous profile views) remain accessible if the user loses connectivity abruptly.
-The caching strategy has three layers.
-The first layer is the Firestore persistent disk cache, configured in
-CacheConfigurationModel. Firestore keeps an on-device copy of every document the app
-reads, so repeated reads of the catalog, profile or activity can be served without
-the network.
-The second layer is the app's own cache inside LocalStorageServiceModel. Product
-lists, product details, categories and the current user are stored as JSON in
-shared_preferences, each entry tagged with a cachedAt and an expiresAt timestamp.
-When a screen loads, the product view model reads this cache first: if cached data
-exists it is shown immediately, and a ProductCacheState tells the UI whether the data
-is still fresh or may be out of date while the network refresh runs in the
-background. This gives the user instant content instead of an empty screen, and the
-per-type time-to-live (ten minutes for product lists, fifteen for details,
-twenty-four hours for categories, thirty minutes for the user) keeps stale data from
-living forever.
-The third layer is in-memory view-model state. Once a screen has its data, tag
-filtering and search run on the in-memory list through filterProducts, with no
-network or disk access, so filtering is instant as the user types.
-When data changes, the cache is kept consistent: creating a product adds it to the
-cached list, and invalidateProduct removes a product from both the detail cache and
-the list cache.
+---
 
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
