@@ -102,6 +102,9 @@ The Kotlin app uses Jetpack DataStore as its main local storage mechanism for Sp
 * **Network Concurrency (I/O):** Instead of fetching data sequentially, we use `async` with `Dispatchers.IO` to launch parallel threads. This allows us to fetch both the "User Products" collection and the "User Purchases" collection from Firebase at the exact same time, drastically reducing loading times.
 * **CPU Concurrency (Computational):** Once the data is retrieved, we use `withContext(Dispatchers.Default)` to switch to a CPU-optimized thread pool. Here, the app iterates through potentially hundreds of records to filter active listings and calculate mathematical totals (earnings/spent), completely offloading this heavy lifting from the UI thread.
 
+* **Reactive Cache Loading:** The Recently Viewed Products feature exposes cached products through a Flow-based repository and collects them from the ViewModel using Compose state. This allows the UI to react to local cache changes without blocking the main thread.
+
+
 ## Caching Strategy(ies)
 
 The Kotlin app uses multiple caching layers to improve resilience, reduce repeated backend requests, and support offline access.
