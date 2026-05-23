@@ -512,6 +512,28 @@ This Flutter app and the native Android app are two implementations of the same
 product. The feature list and business questions are shared; the implementation
 strategies differ because Flutter and Android-native provide different tools.
 
+<html>
+<body>
+<!--StartFragment--><p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">This Flutter app and the native Android app are two implementations of the same
+product. The feature list and business questions are shared; the implementation
+strategies differ because Flutter and Android-native provide different tools.</p>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Business Questions</h3>
+<p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">The Flutter team defined three business questions for this sprint. They belong to
+Sprint 4 and continue the business question set defined in Sprint 1.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+ID | Business Question | Type | Owner | Related feature
+-- | -- | -- | -- | --
+BQ13 | What percentage of active users enable Dark Mode in the app settings? | Type 3 | Catalina Alvarez | App Settings Management
+BQ14 | Which app screens generate the highest engagement and conversion to relevant actions? | Type 5 | Kevin Alvarez | Reports Dashboard
+BQ15 | Which product searches or categories show repeated user interest during browsing sessions? | Type 4 | Pablo Urbina | Search, Catalog and Reports
+
+</div>
+<p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">All three are Sprint 4 business questions. The data needed to answer them comes from
+the app's own usage: the settings state for BQ13, screen and action events for BQ14,
+and search and category activity for BQ15.</p><!--EndFragment-->
+</body>
+</html>
+
 ---
 ## Analytics Stack and Pipeline Architecture
 
