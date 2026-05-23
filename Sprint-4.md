@@ -316,3 +316,7 @@ Some screens, such as HomeView._load(), still await requests one by one. For
 CPU-bound work, Flutter's compute() helper, which spawns a separate isolate, would be
 the right tool, but the current dashboard aggregation is light enough that it is not
 needed yet.
+
+# Repositories 
+- Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
+- Dart + Flutter [k-alvarezr/SwappIO-Flutter](https://github.com/k-alvarezr/SwappIO-Flutter.git)
