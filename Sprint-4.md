@@ -1,5 +1,13 @@
 # Value Proposition
 
+SwappIO is a marketplace for vintage and second-hand clothing that helps users give clothes a second life through resale, donation, and circular consumption. The app reduces the friction of informal second-hand commerce by combining authentication, product listings, product details, direct buyer-seller chat, donation discovery, checkout simulation, user activity tracking, and offline-tolerant access.
+
+The value proposition is supported by the implemented features across the sprints. Sprint 2 introduced the core marketplace and donation experience. Sprint 3 improved reliability under poor connectivity through Firestore offline persistence, connectivity detection, offline feedback, and restrictions for online-only actions. Sprint 4 strengthens the product by adding user insights, settings personalization, local caching, and performance-oriented improvements.
+
+The implemented business questions help the team understand user behavior, app performance, product interest, and engagement. For example, the User Impact Dashboard provides personal transaction insight, while the Recently Viewed Products cache helps identify products that users return to and want to reconsider.
+
+The revenue model remains aligned with the original proposal: SwappIO can monetize through transaction commissions on completed sales, optional logistics or pickup services, and premium visibility features such as promoted listings. The collected data about product views, searches, transactions, style tags, and user activity supports future decisions about promoted categories, pricing strategies, and marketplace optimization.
+
 # Design, implement and justify micro-optimization strategies within the app
 
 # Functionalities and Design details
