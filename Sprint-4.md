@@ -10,6 +10,135 @@ The revenue model remains aligned with the original proposal: SwappIO can moneti
 
 # Design, implement and justify micro-optimization strategies within the app
 
+## Kotlin Micro-optimization Strategy
+
+### Optimized Feature
+
+The Kotlin subgroup selected the `HomeScreen` catalog flow for micro-optimization because it includes product list rendering, image loading, search interactions, filtering, product cards, and navigation to product details.
+
+This screen was selected because it is one of the most frequently used screens in the app and because small inefficiencies in catalog loading or product rendering can affect the overall user experience.
+
+### Profiling Before Optimization
+
+The `HomeScreen` flow was profiled using Android Studio Profiler before applying the optimization.
+
+Device used:
+- motorola moto g(20)
+- Android 11
+- API 30
+
+Profiler tool:
+- Android Studio Profiler
+- Find CPU Hotspots
+- Callstack Sample
+
+Tested flow:
+- Open `HomeScreen`.
+- Scroll through the product catalog.
+- Use the search bar.
+- Open a product detail.
+- Return to `HomeScreen`.
+
+Initial profiling duration:
+- 39.7 seconds
+
+#### Before Optimization - CPU Summary
+
+<img width="1841" height="563" alt="home_profiler_before_summary" src="https://github.com/user-attachments/assets/b667be19-5cb0-4f95-8ad2-3d09285024ca" />
+
+
+#### Before Optimization - Top Down Analysis
+
+<img width="1850" height="575" alt="home_profiler_before_top_down" src="https://github.com/user-attachments/assets/56bfcd03-4fa7-4b1d-a5a8-425cbbed57a4" />
+
+
+### Observed Issue
+
+Before the optimization, `HomeScreen` called `loadHomeData()` every time the screen resumed. This meant that when the user opened a product detail and returned to Home, the app could reload user data, tags, and products again.
+
+This behavior could generate unnecessary backend calls, UI loading work, and recompositions. It also made the Home catalog flow a good candidate for micro-optimization.
+
+### Implemented Optimization
+
+The Kotlin subgroup implemented several micro-optimizations in the Home catalog flow.
+
+1. **Avoid unnecessary Home reloads**
+
+`HomeScreen` now calls `refreshHomeDataIfNeeded()` instead of always calling `loadHomeData()` on every `ON_RESUME`. This prevents repeated data loading when the user returns from `ProductDetailScreen` shortly after the data was already loaded.
+
+2. **Parallel data loading**
+
+Home data requests for the user profile, product tags, and trending products are executed in parallel using `async` with `Dispatchers.IO`. This reduces sequential waiting time when loading independent data sources.
+
+3. **Stable product list rendering**
+
+`LazyVerticalGrid` now uses stable keys with `key = { product.id }`. This allows Compose to better identify product items during recomposition, filtering, and scrolling.
+
+4. **Reduced ProductCard object recreation**
+
+`ProductCard` now remembers the image URL and placeholder painter, reducing repeated object creation during recomposition.
+
+### Code Evidence
+
+Before optimization:
+
+```kotlin
+if (event == Lifecycle.Event.ON_RESUME) {
+    viewModel.loadHomeData()
+}
+```
+
+After optimization:
+
+<img width="543" height="105" alt="image" src="https://github.com/user-attachments/assets/aba34385-5a14-4e31-b0e4-145612af8e3f" />
+
+
+Before optimization:
+
+```kotlin
+items(state.filteredProducts) { product ->
+    ProductCard(
+        product = product,
+        isFavorite = state.favoriteIds.contains(product.id),
+        onFavoriteClick = { onToggleFavorite(product.id) },
+        onClick = { onProductClick(product.id) }
+    )
+}
+```
+
+After optimization:
+
+```kotlin
+<img width="686" height="338" alt="image" src="https://github.com/user-attachments/assets/29a6b436-0742-4124-89b0-b1597322ab00" />
+```
+
+ProductCard optimization:
+
+<img width="727" height="200" alt="image" src="https://github.com/user-attachments/assets/63ef3519-3288-4a22-9a93-81a45fa13864" />
+
+### Profiling After Optimization
+
+The same `HomeScreen` flow was profiled again after applying the optimization.
+
+Final profiling duration:
+- 33.24 seconds
+
+#### After Optimization - CPU Summary
+
+<img width="1864" height="390" alt="home_profiler_after_summary" src="https://github.com/user-attachments/assets/d5fa4074-ae36-4d72-9797-9feececa8fba" />
+
+
+#### After Optimization - Top Down Analysis
+
+<img width="1840" height="528" alt="home_profiler_after_top_down" src="https://github.com/user-attachments/assets/db165ec7-bf1a-4643-99f3-1a22c58ee7f0" />
+
+
+### Result
+
+After the optimization, the profiled `HomeScreen` flow duration was reduced from 39.7 seconds to 33.24 seconds under the same test scenario. This represents an approximate reduction of 16.3% in the measured flow duration.
+
+The optimization also improves the user experience by preventing unnecessary reloads when returning to Home, reducing repeated UI work, and making product list rendering more stable during scrolling, searching, and navigation.
+
 # Functionalities and Design details
 ## Features
 ### Juan Delgado
