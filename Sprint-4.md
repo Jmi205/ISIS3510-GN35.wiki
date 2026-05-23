@@ -279,6 +279,12 @@ The RecentlyViewedScreen also includes an empty state for cases where no product
 
 <img width="328" height="728" alt="recent3" src="https://github.com/user-attachments/assets/3dc9ccd2-3cad-4b09-b442-dd509f2d2459" />
 
+#### Offline Behavior Evidence
+
+After the products were cached locally, the device was placed in airplane mode. The RecentlyViewedScreen continued displaying the cached products because the feature reads from local DataStore instead of requesting Firebase.
+
+<img width="375" height="800" alt="image" src="https://github.com/user-attachments/assets/dfcacade-ce28-4665-9627-d8cb532a6644" />
+
 
 # Sprint 4 - Flutter App
 
