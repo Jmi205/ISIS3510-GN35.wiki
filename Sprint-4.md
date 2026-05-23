@@ -749,3 +749,6 @@ the list cache.
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
 - Dart + Flutter [k-alvarezr/SwappIO-Flutter](https://github.com/k-alvarezr/SwappIO-Flutter.git)
+
+# Ethics Video Link
+Link to Ethics Video: [Ethics Video Sprint 4 - One Drive](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_delgado2_uniandes_edu_co/IQDRIH_VjkoSTZeePRrzo6dRAYXZXwi9dJLYAUOZ6nwAMpQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vcTu5q)
