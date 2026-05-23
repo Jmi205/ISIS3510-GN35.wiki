@@ -32,7 +32,6 @@ The revenue model remains aligned with the original proposal: SwappIO can moneti
 #### Sprint 4 (Current)
 * **User Impact Dashboard (Stats):** A concurrent dashboard calculating total earnings, spending, and active listings.
 * **App Settings Management:** A settings screen to toggle Dark Mode and Notifications using modern local storage.
-* **Recent Searches (Caching):** An offline-first search history feature that provides instant, zero-latency search suggestions.
 
 ### Daniel Gómez
 
