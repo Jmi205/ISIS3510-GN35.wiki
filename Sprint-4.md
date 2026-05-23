@@ -78,6 +78,18 @@
 
 ## Caching Strategy(ies)
 
+The Kotlin app uses multiple caching layers to improve resilience, reduce repeated backend requests, and support offline access.
+
+1. **Firestore Persistent Cache:** Firestore persistent cache is enabled globally. This allows previously retrieved remote data, such as products, user profiles, charities, product details, and activity data, to remain available locally when connectivity is lost.
+
+2. **Recently Viewed Products Cache:** Sprint 4 adds a local caching feature for recently viewed products. When a user opens a product detail screen, lightweight metadata from that product is saved locally using Jetpack DataStore. This metadata includes product id, name, price, image URL, brand, size, location, condition, style tags, owner id, view count, and last viewed timestamp.
+
+3. **RecentlyViewedScreen:** The cached products are displayed in a new RecentlyViewedScreen. Since the screen reads from local DataStore instead of Firebase, it can load quickly and remain available without internet connection.
+
+4. **Cache Size Management:** The local recently viewed cache keeps the most recent products and limits the stored list to avoid unnecessary growth.
+
+5. **Business Value:** This caching strategy improves product rediscovery. Users can return to items they were considering without searching again, and the app can use this information to understand which products or styles generate repeated interest.
+
 # Sprint 4 - Flutter App
 
 ## Value Proposition
