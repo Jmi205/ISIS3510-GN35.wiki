@@ -378,7 +378,7 @@ strategies differ because Flutter and Android-native provide different tools.
 | :--- | :--- | :--- |
 | ¿Cuántos milisegundos tarda la aplicación en cargar y renderizar el catálogo principal en el inicio de sesión? | Type 1| Kevin Alvarez| 
 | ¿Cuál es el estado de inventario actual ("AVAILABLE" o "SOLD") del producto que el usuario está visualizando? | Type 2| Pablo Urbina| 
-| ¿La implementación de restricciones numéricas y formateo de divisas en el formulario de creación reduce los errores de ingreso de datos? | Type 3 | Sprint 2 | Catalina Alvarez| 
+| ¿La implementación de restricciones numéricas y formateo de divisas en el formulario de creación reduce los errores de ingreso de datos? | Type 3 | Catalina Alvarez| 
 | ¿Cuáles son las etiquetas de estilo (styleTags) y condiciones más demandadas a nivel global en la plataforma durante el último mes? | Type 4 | Kevin Alvarez| 
 | ¿Cuántas transacciones atómicas fallan o son revertidas por errores de Firestore Batch durante el checkout por día? | Type 1| Pablo Urbina| 
 | ¿Cuáles son las 5 consultas de búsqueda más recientes realizadas y cacheadas por un usuario específico? | Type 2 | Kevin Alvarez| 
