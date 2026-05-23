@@ -184,19 +184,37 @@ The optimization also improves the user experience by preventing unnecessary rel
 
 ## Business Questions
 
-| Business Questions | Type Question | Owner |
-| :--- | :--- | :--- |
-| ¿Cuántos milisegundos tarda la aplicación en cargar y renderizar el catálogo principal en el inicio de sesión? | Type 1 | Juan Delgado|
-| ¿Cuántas transacciones atómicas fallan o son revertidas por errores de Firestore Batch durante el checkout por día? | Type 1 | Juan Delgado|
-| ¿Cuáles son las 5 consultas de búsqueda más recientes realizadas y cacheadas por un usuario específico? | Type 2 | Juan Delgado |
-| ¿Cuál es el monto total exacto de dinero ganado (ventas) y gastado (compras) por un usuario en su historial? | Type 2 | Juan Delgado |
-| ¿Cuál es el estado de inventario actual ("AVAILABLE" o "SOLD") del producto que el usuario está visualizando? | Type 2 | Juan Delgado |
-| ¿Qué porcentaje de usuarios activos utiliza el interruptor para cambiar al "Dark Mode" en los primeros 3 días tras el registro? | Type 3 | Juan Delgado |
-| ¿Cuántos mensajes directos se intercambian en promedio en un chat antes de que el comprador ejecute el pago simulado? | Type 3 | Juan Delgado |
-| ¿La implementación de restricciones numéricas y formateo de divisas en el formulario de creación reduce los errores de ingreso de datos? | Type 3 | Juan Delgado|
-| ¿Cuáles son las etiquetas de estilo (`styleTags`) y condiciones más demandadas a nivel global en la plataforma durante el último mes? | Type 4 | Juan Delgado |
-| ¿Cuál es el volumen total en dólares transaccionado por código postal para identificar las áreas con mayor densidad de comercio circular? | Type 4 | Juan Delgado |
-| ¿La visualización métrica del "Impact Dashboard" aumenta el número de publicaciones mensuales de un usuario activo? | Type* | Juan Delgado |
+The following table summarizes the Business Questions defined across Sprint 2, Sprint 3, and Sprint 4. Sprint 4 introduces five new Business Questions, different from the previous ones, and aligned with the new features implemented during this sprint.
+
+### Sprint 2 Business Questions
+
+| ID | Business Question | Type | Owner / Platform | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| BQ1 | Which donation drop-off points are within ≤ X km of the user? | Type 2 | Kotlin subgroup | Planned / Defined |
+| BQ2 | Which donation drop-off points are still open and within ≤ X km of the user? | Type 2 | Kotlin subgroup | Planned / Defined |
+| BQ3 | Which nearby listings are most relevant to the buyer based on their search history? | Type 2 | Group | Planned / Defined |
+| BQ4 | At which step of the Donate and Sell funnels does the highest drop-out occur? | Type 3 | Group | Planned / Defined |
+| BQ5 | Which core app functionalities are used the most? | Type 3 | Group | Planned / Defined |
+
+### Sprint 3 Business Questions
+
+| ID | Business Question | Type | Owner / Platform | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| BQ6 | Which core app functionalities are used the least? | Type 3 | Shared | Planned |
+| BQ7 | How long does it take to complete a donation and where do delays occur? | Type 3 | Shared | Planned |
+| BQ8 | In which areas and time slots do we see the highest concentration of donation attempts vs. confirmed donations? | Type 4 | Shared | Planned |
+| BQ9 | Which categories show the highest demand and the lowest supply in active listings in the last month? | Type 4 | Shared | Planned |
+| BQ10 | Which screens have the highest spending time and the best conversion to an action? | Type 5 | Shared | Planned |
+
+### Sprint 4 Business Questions
+
+| ID | Business Question | Type Question | Owner | Related Feature | Platform |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| BQ11 | Which products has a specific user recently viewed and cached locally for offline access? | Type 2 | Daniel Gómez | Recently Viewed Products Cache | Kotlin |
+| BQ12 | What is the total amount of money earned and spent by a user in their transaction history? | Type 2 | Juan Delgado | User Impact Dashboard | Kotlin |
+| BQ13 | What percentage of active users enable Dark Mode in the app settings? | Type 3 | Catalina Alvarez | App Settings Management | Flutter |
+| BQ14 | Which app screens generate the highest engagement and conversion to relevant actions? | Type 5 | Kevin Alvarez | Reports Dashboard | Flutter |
+| BQ15 | Which product searches or categories show repeated user interest during browsing sessions? | Type 4 | Pablo Urbina | Search, Catalog or Reports Feature | Flutter |
 
 ## Eventual Connectivity Strategy
 
