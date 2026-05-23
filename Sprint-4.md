@@ -26,6 +26,26 @@
 * **App Settings Management:** A settings screen to toggle Dark Mode and Notifications using modern local storage.
 * **Recent Searches (Caching):** An offline-first search history feature that provides instant, zero-latency search suggestions.
 
+### Daniel Gómez
+
+#### Sprint 2
+* **Donate Screen:** Implemented the donation browsing experience, including charity exploration and category-based navigation.
+* **Charity Detail Screen:** Implemented the detailed charity view with nonprofit information, impact content, contact information, and drop-off preview.
+* **Domain and Repository Support:** Contributed to the Kotlin domain models and repository-based structure used by the donation and marketplace flows.
+
+#### Sprint 3
+* **Connectivity Observer:** Implemented the Kotlin network state observer used to detect online and offline states.
+* **Global Connectivity Banner:** Added a global offline banner that informs users when the app is working with limited connectivity.
+* **Offline Authentication Restriction:** Integrated connectivity state into authentication screens to block login and registration when there is no internet connection.
+* **Connectivity State Integration:** Supported the restriction of online-only actions when connectivity is unavailable.
+* **Sprint 3 Connectivity Documentation:** Documented the Kotlin eventual connectivity, local storage, caching, and concurrency strategies.
+
+#### Sprint 4 (Current)
+* **Recently Viewed Products Cache:** Implemented a new caching feature that stores products opened by the user in local persistent storage.
+* **RecentlyViewedScreen:** Added a new screen where users can access products they previously opened.
+* **Offline Recent Products Access:** Recently viewed products remain available without internet connection because the screen reads from a local DataStore cache.
+* **Product Detail Tracking:** Integrated the cache with `ProductDetailViewModel`, so each product opened by the user is saved as recently viewed.
+
 
 ## Business Questions
 
