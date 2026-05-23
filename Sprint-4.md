@@ -44,12 +44,12 @@ Initial profiling duration:
 
 #### Before Optimization - CPU Summary
 
-<img width="800" height="300" alt="home_profiler_before_summary" src="https://github.com/user-attachments/assets/b667be19-5cb0-4f95-8ad2-3d09285024ca" />
+<img width="900" height="300" alt="home_profiler_before_summary" src="https://github.com/user-attachments/assets/b667be19-5cb0-4f95-8ad2-3d09285024ca" />
 
 
 #### Before Optimization - Top Down Analysis
 
-<img width="1850" height="575" alt="home_profiler_before_top_down" src="https://github.com/user-attachments/assets/56bfcd03-4fa7-4b1d-a5a8-425cbbed57a4" />
+<img width="950" height="400" alt="home_profiler_before_top_down" src="https://github.com/user-attachments/assets/56bfcd03-4fa7-4b1d-a5a8-425cbbed57a4" />
 
 
 ### Observed Issue
