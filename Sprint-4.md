@@ -461,6 +461,54 @@ promote, which is what the dashboard measures.
 
 ## Micro-optimization Strategies
 
+This sprint we profiled the Flutter app using **Flutter DevTools**, found concrete performance bottlenecks, and applied targeted micro-optimizations. 
+
+### Problems found while profiling:
+1. **High Image Memory Usage:** Product thumbnails and detail images were decoded at their original, full-source resolution (e.g., 4K camera photos) even though the UI only displayed them in small bounded boxes, causing massive memory footprint spikes.
+2. **Unstable Grid Rendering:** Product grids did not pass stable keys. When the list refreshed, Flutter had to perform heavy element matching, causing frame drops (jank) during scroll.
+3. **Sequential Data Loading:** The Home screen waited for independent data sources sequentially, increasing the total time a user stared at a loading screen.
+4. **Repeated Backend Reads:** Several screens created new `Futures` directly inside their `build` method. A cosmetic UI rebuild triggered completely new Firebase reads.
+
+### Implemented Optimizations:
+* **Bounded Image Decoding:** Product card images now use a bounded decode width of 700 pixels, and product detail images use 1400 pixels (`cacheWidth`).
+* **Element Reuse:** Product grids in Home, Activity, and Seller Profile now pass `ValueKey(product.id)` to `ProductCardView`, allowing Flutter to reuse grid elements efficiently.
+* **Parallel Loading:** `ProductViewModel.loadHomeData()` now uses `Future.wait` to load all data concurrently.
+* **Future Caching:** `SellerProfileView` and `CharityDetailView` now cache their loading `Future` in the State class (`initState`), preventing redundant network requests on rebuilds.
+
+### Profiling Before & After Optimization
+
+*(The flow profiled was: Open HomeView, scroll through the product catalog, open ProductDetailView, and return).*
+
+#### 1. Memory Profiling (Image Decoding Issue)
+Before the optimization, decoding full-resolution images caused the memory to spike dangerously high. By applying `cacheWidth`, the memory footprint was drastically reduced and stabilized.
+
+<img width="1600" height="164" alt="image" src="https://github.com/user-attachments/assets/5c8de8db-5a3f-40db-a494-a1d3cd963a22" />
+<img width="1600" height="732" alt="image" src="https://github.com/user-attachments/assets/ea1dd528-e956-471b-acf4-7a8b38bd0aa7" />
+<img width="1600" height="174" alt="image" src="https://github.com/user-attachments/assets/2cead9bc-6fdf-469e-8c26-0cb892bb18a8" />
+
+
+#### 2. Performance Profiling (Frame Build Times)
+Before caching the futures and using `ValueKey`, scrolling triggered UI jank (red frames exceeding the 16ms budget). After optimization, the frame build times are stable and strictly green.
+
+<img width="1600" height="133" alt="image" src="https://github.com/user-attachments/assets/fe3669ac-f042-4392-9158-d2275c3a6c9c" />
+<img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/1c66ac06-ae14-4818-b3e2-39f243d9d619" />
+<img width="1600" height="631" alt="image" src="https://github.com/user-attachments/assets/8f8caa92-c7b5-4fc8-9b3c-4a302bcfde7f" />
+
+
+### Code Evidence (Implementation Snippets)
+
+**1. Bounded Image Decoding (Reducing Memory Pressure)**
+<img width="522" height="219" alt="image" src="https://github.com/user-attachments/assets/04c7cf2c-84e1-4ae7-a16b-19f5ee68364b" />
+
+**2. Parallel Data Loading (Home Start-up Time)**
+<img width="705" height="240" alt="image" src="https://github.com/user-attachments/assets/c75de471-a684-49cd-8ce4-552bd0b1dd14" />
+
+**3. Stable Grid Rendering (Improving FPS during scroll)**
+<img width="513" height="92" alt="image" src="https://github.com/user-attachments/assets/a9cb3967-facd-443c-bbd5-2e49cf913397" />
+
+**4. Caching Futures inside State (Avoid repeating reads on rebuild)**
+<img width="875" height="391" alt="image" src="https://github.com/user-attachments/assets/9fd8e3d6-7897-4f81-b1e9-cf16da8c5db7" />
+
 ---
 
 ## Functionalities and Design Details
