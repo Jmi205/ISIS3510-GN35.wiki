@@ -160,41 +160,46 @@ promote, which is what the dashboard measures.
 
 ### Features
 
-The features below are grouped by sprint.
+The features below are grouped by team member and organized by sprint to clearly demonstrate individual contributions across the development lifecycle.
 
-Sprint 2
-- User Authentication: registration and login through Firebase Authentication
-  (FirebaseAuthServiceViewModel).
-- Home Feed and Catalog: browse available second-hand items, with tag filtering and
-  in-memory search (HomeView).
-- Product Details: item condition, images, description and seller information
-  (ProductDetailView, SellerProfileView).
-- User Profile: user information and profile picture (ProfileView).
-- Direct Chat System: real-time buyer-seller messaging (ChatListView,
-  ChatDetailView, ChatViewModel).
-- Add Product Form: listing form with image selection, input validation and currency
-  formatting (AddProductView, SellView).
+#### Kevin Alvarez
 
-Sprint 3
-- Checkout and Payment Simulation: checkout flow with a mocked payment gateway
-  (MockPaymentGatewayViewModel).
-- Atomic Purchase Processing: purchaseProduct runs a Firestore runTransaction that
-  debits the buyer, credits the seller, marks the product as sold, and updates both
-  users' purchases and listings arrays in one atomic operation.
-- Atomic Donation Processing: donateProduct runs a Firestore runTransaction that
-  marks the product as donated, links it to the charity, and updates the owner's
-  listings.
-- Offline-tolerant Listing Creation: createProduct uses a Firestore WriteBatch. With
-  offline persistence enabled, a listing created without connection is queued locally
-  and committed when the connection returns.
+##### Sprint 2
+* **User Authentication:** Implemented secure registration and login flows through Firebase Authentication (`FirebaseAuthServiceViewModel`).
+* **User Profile:** Developed the primary profile view showcasing user information and profile picture customization (`ProfileView`).
 
-Sprint 4
-- Impact / Reports Dashboard: ReportsDashboardView shows bar, pie and table
-  visualizations with fl_chart and reacts to connectivity changes, showing an offline
-  banner.
-- Connectivity-aware UI: ConnectivityServiceViewModel exposes a broadcast
-  Stream<bool> of online/offline status that views subscribe to.
-- App Settings Management: see the Local Storage section.
+##### Sprint 3
+* **Checkout & Payment Simulation:** Designed the main checkout interface with custom visual input masks for credit cards and fully functional payment simulation (`MockPaymentGatewayViewModel`).
+
+##### Sprint 4 (Current)
+* **Impact / Reports Dashboard:** Created the analytics dashboard showcasing transaction history, earnings, and circular economy metrics using `fl_chart` visualizations, completely integrated with an offline-aware cache system (`ReportsDashboardView`).
+
+
+#### Pablo Urbina
+
+##### Sprint 2
+* **Home Feed and Catalog:** Developed the main clothing marketplace catalog featuring custom tag-based filtering and optimized in-memory search operations (`HomeView`).
+* **Product Details:** Implemented item details layouts displaying item condition, descriptions, imagery, and dedicated seller profiles (`ProductDetailView`, `SellerProfileView`).
+
+##### Sprint 3
+* **Atomic Purchase Processing:** Formulated transactional purchase logic via Firestore `runTransaction` to handle debiting, crediting, updating item status to "SOLD", and appending records atomically.
+* **Atomic Donation Processing:** Engineered the donation processing flow via Firestore `runTransaction` to atomically mark clothing items as donated, link them to the charity, and update user listings.
+
+##### Sprint 4 (Current)
+* **Connectivity-aware UI:** Built the centralized network status observer exposing a broadcast `Stream<bool>` of real-time online/offline connectivity states to adapt active views dynamically (`ConnectivityServiceViewModel`).
+
+
+#### Catalina Alvarez
+
+##### Sprint 2
+* **Direct Chat System:** Built real-time peer-to-peer messaging layouts and channels to connect buyers and sellers directly within the marketplace (`ChatListView`, `ChatDetailView`, `ChatViewModel`).
+* **Add Product Form:** Formulated secure product creation forms with native device image selection, input character validations, and automatic currency formatting (`AddProductView`, `SellView`).
+
+##### Sprint 3
+* **Offline-tolerant Listing Creation:** Structured product publishing logic using a Firestore `WriteBatch` that securely queues pending offline drafts locally and commits them automatically when connection returns.
+
+##### Sprint 4 (Current)
+* **App Settings Management:** Integrated modern preference preference managers allowing users to toggle local application configurations like Dark Mode and Push Notifications instantly via device storage (`AppThemeView`).
 
 This Flutter app and the native Android app are two implementations of the same
 product. The feature list and business questions are shared; the implementation
@@ -246,6 +251,45 @@ left as future work.
 ---
 
 ## Local Storage Strategy
+
+The Flutter app implements an explicit app-level local storage abstraction in the Model layer through the `LocalStorageServiceModel`. While Firestore provides implicit offline persistence, relying solely on it is insufficient for strict control over device resources. 
+
+* **Implementation:** The app utilizes `SharedPreferences` isolated strictly within `LocalStorageServiceModel`. 
+* **Persisted Data:** The local storage persists the product draft, pending offline actions (such as product creation and favorite toggles), and cached read models without storing sensitive credentials.
+* **Eventual Connectivity Sync:** The local storage maintains an offline queue for eventual connectivity. Pending actions are safely queued and managed by this service, and `FirebaseFirestoreServiceModel` automatically syncs this queue in the background when connectivity returns.
+
+
+## Multi-threading / Concurrency Strategy
+
+Flutter operates on a single UI isolate driven by an event loop. Instead of spawning multiple OS threads, our concurrency strategy focuses on asynchronous parallel I/O and strict write-blocking to prevent UI thread lockups and duplicate backend operations.
+
+1. **Parallel Loading (I/O Concurrency):**
+   Instead of fetching required collections sequentially, we use `Future.wait`. For example, `ProductViewModel.loadHomeData()` loads the current user, the product list, categories, and sync state in parallel. This drastic reduction in wait time prevents independent database reads from blocking each other.
+
+2. **Write Single-Flight Guards (In-memory Concurrency Control):**
+   To prevent concurrency bugs caused by users double-tapping buttons before a network request resolves, `ProductViewModel`, `UserViewModel`, and `ChatViewModel` maintain small in-memory write key sets. If a duplicate operation (like favorite, follow, purchase, or donate) is triggered while the first one is running, the concurrent duplicate call is immediately rejected.
+
+3. **Background Sync:** `FirebaseFirestoreServiceModel` syncs the persisted offline queue automatically using an `_isSyncing` boolean flag to prevent duplicate concurrent sync loops running at the same time.
+
+
+## Caching Strategy
+
+The app utilizes an advanced two-layer caching mechanism to reduce redundant database reads, lower latency, and provide a seamless offline experience.
+
+1. **Explicit Application-Level Cache (Primary):**
+   Data fetched from Firebase is cached locally with strictly enforced Time-To-Live (TTL) expiration policies. 
+   * **Product list:** 10 minute TTL.
+   * **Product detail:** 15 minute TTL.
+   * **Categories:** 24 hour TTL.
+   * **Current user profile & favorites:** 30 minute TTL.
+
+   *Behavior:* Fresh cached data is returned to the View immediately to achieve 0ms load times. Concurrently, the Model layer triggers a background network refresh to update the cache. If the network request fails, the app safely falls back to the stale cached data. 
+
+2. **Cache Invalidation:**
+   The cache is actively invalidated based on user actions. For example, when a user successfully creates, deletes, purchases, or donates a product, the cache is immediately invalidated so stale, unavailable listings are not shown.
+
+3. **Implicit Firestore Cache (Secondary):**
+   In `main.dart`, we maintain `persistenceEnabled: true`. This serves as a secondary fallback layer ensuring that documents completely outside the app's primary caching logic (such as chat messages or previous profile views) remain accessible if the user loses connectivity abruptly.
 
 ---
 
