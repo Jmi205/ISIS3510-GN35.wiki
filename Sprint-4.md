@@ -118,6 +118,40 @@ The Kotlin app uses multiple caching layers to improve resilience, reduce repeat
 
 5. **Business Value:** This caching strategy improves product rediscovery. Users can return to items they were considering without searching again, and the app can use this information to understand which products or styles generate repeated interest.
 
+# App Evidence
+
+## Kotlin Sprint 4 Evidence
+
+### Recently Viewed Products Cache
+
+The Recently Viewed Products Cache feature was implemented as a Sprint 4 caching feature for the Kotlin app. When the user opens a product detail screen, lightweight product metadata is stored locally using Jetpack DataStore. This allows the app to display recently viewed products without requesting Firebase again.
+
+This feature supports:
+- local caching through DataStore
+- offline access to previously viewed products
+- product rediscovery
+- a new Sprint 4 view: `RecentlyViewedScreen`
+
+#### Profile Access Evidence
+
+The Profile screen now includes a new activity option called **Recently Viewed**. This option allows the user to navigate to the new RecentlyViewedScreen.
+
+<img width="342" height="728" alt="recent1" src="https://github.com/user-attachments/assets/7079a0d4-6e90-471d-9fdc-3cbfad3f35cd" />
+
+
+#### Cached Products Evidence
+
+After opening a product detail screen, the product is saved locally and appears in the RecentlyViewedScreen. The screen displays cached product metadata such as image, name, price, brand, size, and location.
+
+<img width="325" height="727" alt="recent2" src="https://github.com/user-attachments/assets/68a5215b-5372-42ec-beee-19251a7a502b" />
+
+#### Empty State / Clear Cache Evidence
+
+The RecentlyViewedScreen also includes an empty state for cases where no products have been cached yet or when the user clears the recently viewed cache.
+
+<img width="328" height="728" alt="recent3" src="https://github.com/user-attachments/assets/3dc9ccd2-3cad-4b09-b442-dd509f2d2459" />
+
+
 # Sprint 4 - Flutter App
 
 ## Value Proposition
