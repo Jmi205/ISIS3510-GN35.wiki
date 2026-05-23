@@ -60,7 +60,7 @@ The revenue model remains aligned with the original proposal: SwappIO can moneti
 | :--- | :--- | :--- |
 | ¿Cuántos milisegundos tarda la aplicación en cargar y renderizar el catálogo principal en el inicio de sesión? | Type 1 | Juan Delgado|
 | ¿Cuántas transacciones atómicas fallan o son revertidas por errores de Firestore Batch durante el checkout por día? | Type 1 | Juan Delgado|
-| ¿Qué porcentaje de las tareas encoladas por WorkManager (subidas offline) se completan exitosamente al recuperar la conexión? | Type 1 | Juan Delgado|
+|
 | ¿Cuáles son las 5 consultas de búsqueda más recientes realizadas y cacheadas por un usuario específico? | Type 2 | Juan Delgado |
 | ¿Cuál es el monto total exacto de dinero ganado (ventas) y gastado (compras) por un usuario en su historial? | Type 2 | Juan Delgado |
 | ¿Cuál es el estado de inventario actual ("AVAILABLE" o "SOLD") del producto que el usuario está visualizando? | Type 2 | Juan Delgado |
