@@ -124,12 +124,12 @@ Final profiling duration:
 
 #### After Optimization - CPU Summary
 
-<img width="1864" height="390" alt="home_profiler_after_summary" src="https://github.com/user-attachments/assets/d5fa4074-ae36-4d72-9797-9feececa8fba" />
+<img width="900" height="400" alt="home_profiler_after_summary" src="https://github.com/user-attachments/assets/d5fa4074-ae36-4d72-9797-9feececa8fba" />
 
 
 #### After Optimization - Top Down Analysis
 
-<img width="1840" height="528" alt="home_profiler_after_top_down" src="https://github.com/user-attachments/assets/db165ec7-bf1a-4643-99f3-1a22c58ee7f0" />
+<img width="950" height="400" alt="home_profiler_after_top_down" src="https://github.com/user-attachments/assets/db165ec7-bf1a-4643-99f3-1a22c58ee7f0" />
 
 
 ### Result
