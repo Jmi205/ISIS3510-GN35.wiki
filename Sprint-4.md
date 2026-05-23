@@ -65,8 +65,21 @@
 | ¿La visualización métrica del "Impact Dashboard" aumenta el número de publicaciones mensuales de un usuario activo? | Type* | Juan Delgado |
 
 ## Eventual Connectivity Strategy
-1. **Optimistic UI & Persistent Cache:** We globally enabled **Firestore Persistent Cache**. This allows the app to serve previously fetched data (like the home feed) without an internet connection. For simple writes (like sending a chat message), the UI updates immediately (Optimistic UI) while Firestore handles the background queuing, syncing the data the moment the connection is restored.
-2. **Background Queuing for Complex Writes:** For operations involving binary files (e.g., uploading a new product with images to Firebase Storage), we implemented Android **WorkManager**. When offline, the app saves the image URIs locally and enqueues an `UploadProductWorker` with a `NetworkType.CONNECTED` constraint. This guarantees that the user's effort is not lost, and the upload will execute transparently as soon as the OS detects a stable connection, even if the app is closed.
+
+1. **Firestore Persistent Cache:** The Kotlin app globally enables Firestore persistent cache. This allows previously fetched remote data, such as the home feed, product details, profile data, charities, and activity-related information, to remain available when the device loses internet connection.
+
+2. **Connectivity Detection and UI Feedback:** The app observes connectivity changes through `ConnectivityObserver` and `AndroidConnectivityObserver`. When the device is offline, a global `ConnectivityBanner` is displayed to inform the user that cached data may be shown.
+
+3. **Online-only Action Restrictions:** Actions that require an active backend connection, such as login, registration, checkout, and product publishing with image upload, are restricted or handled carefully when the device is offline. This avoids incomplete operations, failed uploads, and inconsistent backend state.
+
+4. **Settings Offline Access:** App settings such as Dark Mode and Notifications work offline because they are stored locally using Jetpack DataStore.
+
+5. **Recently Viewed Products Offline Access:** The Recently Viewed Products feature supports offline usage because it reads from a local DataStore cache. Once a user opens a product detail screen, lightweight product metadata is saved locally. If the device later loses connectivity, the `RecentlyViewedScreen` can still display the cached products without requesting Firebase.
+
+6. **Sprint 4 Feature Strategies:** 
+   - The User Impact Dashboard relies on Firestore data and can benefit from Firestore persistent cache when previously loaded data is available.
+   - App Settings work offline because preferences are stored locally using DataStore.
+   - Recently Viewed Products work offline because they are stored in a local cache.
 
 ## Local storage Strategy(ies).
 
