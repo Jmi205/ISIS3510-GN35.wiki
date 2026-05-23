@@ -108,9 +108,8 @@ items(state.filteredProducts) { product ->
 
 After optimization:
 
-```kotlin
 <img width="686" height="338" alt="image" src="https://github.com/user-attachments/assets/29a6b436-0742-4124-89b0-b1597322ab00" />
-```
+
 
 ProductCard optimization:
 
