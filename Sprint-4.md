@@ -44,7 +44,7 @@ Initial profiling duration:
 
 #### Before Optimization - CPU Summary
 
-<img width="1200" height="600" alt="home_profiler_before_summary" src="https://github.com/user-attachments/assets/b667be19-5cb0-4f95-8ad2-3d09285024ca" />
+<img width="800" height="300" alt="home_profiler_before_summary" src="https://github.com/user-attachments/assets/b667be19-5cb0-4f95-8ad2-3d09285024ca" />
 
 
 #### Before Optimization - Top Down Analysis
