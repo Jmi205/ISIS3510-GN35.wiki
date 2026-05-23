@@ -556,31 +556,32 @@ The features below are grouped by team member and organized by sprint to clearly
 ##### Sprint 4 (Current)
 * **App Settings Management:** Integrated modern preference preference managers allowing users to toggle local application configurations like Dark Mode and Push Notifications instantly via device storage (`AppThemeView`).
 
-This Flutter app and the native Android app are two implementations of the same
-product. The feature list and business questions are shared; the implementation
-strategies differ because Flutter and Android-native provide different tools.
+## App Evidence
 
-<html>
-<body>
-<!--StartFragment--><p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">This Flutter app and the native Android app are two implementations of the same
-product. The feature list and business questions are shared; the implementation
-strategies differ because Flutter and Android-native provide different tools.</p>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Business Questions</h3>
-<p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">The Flutter team defined three business questions for this sprint. They belong to
-Sprint 4 and continue the business question set defined in Sprint 1.</p>
-<div class="overflow-x-auto w-full px-2 mb-6">
-ID | Business Question | Type | Owner | Related feature
--- | -- | -- | -- | --
-BQ13 | What percentage of active users enable Dark Mode in the app settings? | Type 3 | Catalina Alvarez | App Settings Management
-BQ14 | Which app screens generate the highest engagement and conversion to relevant actions? | Type 5 | Kevin Alvarez | Reports Dashboard
-BQ15 | Which product searches or categories show repeated user interest during browsing sessions? | Type 4 | Pablo Urbina | Search, Catalog and Reports
+### 1. Administrative & Business Analytics Dashboard (Kevin Alvarez)
+As specified in our Analytics Stack design, global business intelligence metrics and high-level Business Questions (BQs) are strictly decoupled from the client application to protect sensitive data and optimize mobile performance. 
 
-</div>
-<p class="font-claude-response-body break-words whitespace-pre-wrap leading-[1.7]">All three are Sprint 4 business questions. The data needed to answer them comes from
-the app's own usage: the settings state for BQ13, screen and action events for BQ14,
-and search and category activity for BQ15.</p><!--EndFragment-->
-</body>
-</html>
+The web-based Administrative Dashboard is built using `Streamlit` and integrates securely with Firebase via the `firebase-admin` SDK. It processes raw database collections using `Pandas` to deliver real-time operational insights:
+
+#### Real-time Analytics Stack & Category Demand (BQ6 & BQ15)
+The administrative presentation layer renders dynamic Plotly visualizations mapping global style tag preferences and active product category distribution to understand marketplace trends.
+
+<img width="743" height="433" alt="image" src="https://github.com/user-attachments/assets/d1dc1eb7-d8d3-4125-a528-b683b516eeeb" />
+
+#### User Engagement Pipeline & Financial Ingestion (BQ9 & BQ10)
+The pipeline monitors administrative metrics, mapping user interaction types (screen views, favorites, and real-time chat concurrency) alongside securely processed online transaction volumes.
+
+<img width="1449" height="368" alt="image" src="https://github.com/user-attachments/assets/6aa28e58-f483-4a96-be55-589e2f82bcac" />
+
+---
+
+### 2. Centralized Connectivity Observer & UI State (Pablo Urbina)
+To ensure high resilience under unstable network scenarios, the Flutter client application uses a continuous stream provider to detect changes in network status. 
+
+#### Context-Aware Feedback
+When connection is lost, the reactive UI architecture captures the state changes emitted by the centralized network provider, notifying the user through real-time feedback channels that they are browsing cached disk documents securely.
+
+**[ARRASTRA AQUÍ TU CAPTURA DE PANTALLA MÓVIL: Muestra el banner de conectividad o estado offline en el teléfono]**
 
 ---
 ## Analytics Stack and Pipeline Architecture
