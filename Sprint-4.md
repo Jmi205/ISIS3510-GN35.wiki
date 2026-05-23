@@ -201,7 +201,7 @@ product. The feature list and business questions are shared; the implementation
 strategies differ because Flutter and Android-native provide different tools.
 
 ### Business Questions
-Business Question | Type | Owner
+|Business Question | Type | Owner
 -- | -- | -- | --
 ¿Cuántos milisegundos tarda la aplicación en cargar y renderizar el catálogo principal en el inicio de sesión? | Type 1| Kevin Alvarez
 ¿Cuál es el estado de inventario actual ("AVAILABLE" o "SOLD") del producto que el usuario está visualizando? | Type 2| Pablo Urbina
@@ -213,7 +213,7 @@ Business Question | Type | Owner
 ¿Cuál es el volumen total en dólares transaccionado por código postal para identificar las áreas con mayor densidad de comercio circular? | Type 4 | Pablo Urbina
 ¿Cuál es el monto total exacto de dinero ganado (ventas) y gastado (compras) por un usuario en su historial? | Type 2| Catalina Alvarez
 ¿Qué porcentaje de usuarios activos utiliza el interruptor para cambiar al "Dark Mode" en los primeros 3 días tras el registro? | Type 3 | Pablo Urbina
-¿La visualización métrica del "Impact Dashboard" aumenta el número de publicaciones mensuales de un usuario activo? | Type 4 | Kevin Alvarez
+¿La visualización métrica del "Impact Dashboard" aumenta el número de publicaciones mensuales de un usuario activo? | Type 4 | Kevin Alvarez |
 
 ---
 
