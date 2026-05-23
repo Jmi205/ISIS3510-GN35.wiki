@@ -1,22 +1,114 @@
 # Value Proposition
 
-SwappIO is a marketplace for vintage and second-hand clothing that helps users give clothes a second life through resale, donation, and circular consumption. The app reduces the friction of informal second-hand commerce by combining authentication, product listings, product details, direct buyer-seller chat, donation discovery, checkout simulation, user activity tracking, and offline-tolerant access.
-
-The value proposition is supported by the implemented features across the sprints. Sprint 2 introduced the core marketplace and donation experience. Sprint 3 improved reliability under poor connectivity through Firestore offline persistence, connectivity detection, offline feedback, and restrictions for online-only actions. Sprint 4 strengthens the product by adding user insights, settings personalization, local caching, and performance-oriented improvements.
-
-The implemented business questions help the team understand user behavior, app performance, product interest, and engagement. For example, the User Impact Dashboard provides personal transaction insight, while the Recently Viewed Products cache helps identify products that users return to and want to reconsider.
-
-The revenue model remains aligned with the original proposal: SwappIO can monetize through transaction commissions on completed sales, optional logistics or pickup services, and premium visibility features such as promoted listings. The collected data about product views, searches, transactions, style tags, and user activity supports future decisions about promoted categories, pricing strategies, and marketplace optimization.
+SwappIO is a marketplace for vintage and second-hand clothing. The value proposition
+for the Flutter app is based on the features and business questions that are actually
+implemented.
+For buyers and sellers, the app turns informal resale into a guided flow:
+authenticated identity, product detail with seller information, direct buyer-seller
+chat, and a checkout with a simulated payment gateway.
+Transaction integrity is central. Purchases and donations run as Firestore
+transactions and batched writes that update the product status, the buyer and seller
+balances, and the user's listings and purchases arrays as a single atomic operation.
+A purchase either fully completes or fully fails, so the catalog can never show an
+item as both available and already paid for.
+The app stays usable under poor connectivity, which is the real context of a mobile
+marketplace used on the street or in transit. Firestore offline persistence lets
+users keep browsing the catalog and their activity, and writes are queued and synced
+automatically when the connection returns.
+The Impact Dashboard turns app usage into insight. Charts built with fl_chart show
+feature usage, category demand versus supply, and screen performance.
+Revenue model: SwappIO is transaction-based, taking a commission on each completed
+sale processed through the payment gateway, with optional promoted listings. The
+data already collected (transaction volume, styleTags demand, and activity per area)
+is the data needed to set commissions and decide which categories or zones to
+promote, which is what the dashboard measures.
 
 # Design, implement and justify micro-optimization strategies within the app
 
 ## Kotlin Micro-optimization Strategy
+This sprint we profiled the app, found concrete performance problems, and applied
+targeted micro-optimizations. The optimizations below are documented in the
+repository file PERFORMANCE_OPTIMIZATIONS.md.
+Problems found while profiling:
+
+Several screens created new Futures inside their build method, so a harmless
+rebuild could repeat a Firebase or model read.
+Product grids did not pass stable keys, which makes Flutter do more element
+matching work when a product list refreshes.
+Product thumbnails and detail images were decoded at their full source size even
+though the UI only needed a bounded display size, which raised image memory use.
+
+Optimizations applied:
+
+ChatListView, CharityDetailView, DropoffMapView and SellerProfileView now cache
+their loading Future in state and recreate it only on an explicit retry, so a
+cosmetic rebuild no longer triggers a new network read.
+Product grids in Home, Activity and Seller Profile now pass ValueKey(product.id)
+to ProductCardView, so Flutter can reuse grid elements after a refresh instead of
+rematching them.
+Product card images use a bounded decode width of 700 pixels and product detail
+images a bounded decode width of 1400 pixels, which lowers image decode memory.
+ConnectivityServiceModel now exposes disposal for its connectivity stream
+subscription, and the Home screen cancels its sync subscription in dispose, which
+avoids leaked subscriptions.
+Favorite taps on Home update the local favorite state optimistically instead of
+triggering a full user reload, removing an unnecessary network round trip.
+Safe const constructors were added where widgets have static inputs, reducing
+rebuild cost.
+
+How it was measured:
+The profiling was done with Flutter DevTools. The Performance view was used to
+compare Home and Product Detail frame times before and after scrolling the product
+grids; the Memory view was used to compare image memory while opening Product Detail
+and scrolling product cards; and the network and Firebase logs were used to confirm
+that screens with cached Futures no longer repeat reads on cosmetic rebuilds. The
+before and after captures from DevTools are attached in this section.
 
 ### Optimized Feature
+Features
+The features below are grouped by sprint.
+Sprint 2
 
-The Kotlin subgroup selected the `HomeScreen` catalog flow for micro-optimization because it includes product list rendering, image loading, search interactions, filtering, product cards, and navigation to product details.
+User Authentication: registration and login through Firebase Authentication
+(FirebaseAuthServiceViewModel).
+Home Feed and Catalog: browse available second-hand items, with tag filtering and
+in-memory search (HomeView).
+Product Details: item condition, images, description and seller information
+(ProductDetailView, SellerProfileView).
+User Profile: user information and profile picture (ProfileView).
+Direct Chat System: real-time buyer-seller messaging (ChatListView,
+ChatDetailView, ChatViewModel).
+Add Product Form: listing form with image selection, input validation and currency
+formatting (AddProductView, SellView).
 
-This screen was selected because it is one of the most frequently used screens in the app and because small inefficiencies in catalog loading or product rendering can affect the overall user experience.
+Sprint 3
+
+Checkout and Payment Simulation: checkout flow with a mocked payment gateway
+(MockPaymentGatewayViewModel).
+Atomic Purchase Processing: purchaseProduct runs a Firestore runTransaction that
+debits the buyer, credits the seller, marks the product as sold, and updates both
+users' purchases and listings arrays in one atomic operation.
+Atomic Donation Processing: donateProduct runs a Firestore runTransaction that
+marks the product as donated, links it to the charity, and updates the owner's
+listings.
+Offline-tolerant Listing Creation: createProduct uses a Firestore WriteBatch. With
+offline persistence enabled, a listing created without connection is queued locally
+and committed when the connection returns.
+
+Sprint 4
+
+Impact / Reports Dashboard: ReportsDashboardView shows bar, pie and table
+visualizations with fl_chart and reacts to connectivity changes, showing an offline
+banner.
+Connectivity-aware UI: ConnectivityServiceViewModel exposes a broadcast
+Stream<bool> of online/offline status that views subscribe to.
+Offline-first caching and sync: cached product, category and user data with per-type expiry, plus a pending-actions queue that replays offline writes when the connection returns (LocalStorageServiceModel, see the Local Storage and Eventual Connectivity sections).
+
+This Flutter app and the native Android app are two implementations of the same
+product. The feature list and business questions are shared; the implementation
+strategies differ because Flutter and Android-native provide different tools.
+Business Questions
+To be completed: list the business questions implemented in the Flutter app, each labelled with its sprint (2, 3 or 4).
 
 ### Profiling Before Optimization
 
@@ -249,6 +341,35 @@ The Kotlin app uses Jetpack DataStore as its main local storage mechanism for Sp
 
 * **Reactive Cache Loading:** The Recently Viewed Products feature exposes cached products through a Flow-based repository and collects them from the ViewModel using Compose state. This allows the UI to react to local cache changes without blocking the main thread.
 
+The Flutter app combines Firestore offline persistence with its own pending-actions
+queue, so the app stays usable offline and finishes the user's work once the
+connection returns.
+Firestore offline persistence is the first layer. In CacheConfigurationModel,
+Firestore is configured with persistenceEnabled set to true and cacheSizeBytes set
+to Settings.CACHE_SIZE_UNLIMITED, so any document already fetched stays readable with
+no connection.
+On top of that, the app has its own queue for writes that should survive being
+offline. When a write such as creating a product, toggling a favorite or sending a
+chat message happens without connection, the Firestore service does not just fail.
+It saves the change to the local cache so the UI updates immediately, and it adds a
+pending action to LocalStorageServiceModel describing the operation, its payload, a
+dedupe key and an attempts counter.
+The sync engine lives in the Firestore service. It listens to the connectivity
+stream, and when the device comes back online it calls syncPendingActions(). That
+method walks the stored pending actions, replays each one against Firestore
+(createProduct, setFavorite or sendMessage), and removes it on success. If one fails,
+its attempts counter and last error are updated and it stays in the queue for the
+next attempt, so a single failing action does not block the others.
+The current sync status is exposed through EventualConnectivityStateModel, which
+carries whether the app is online, whether it is syncing, how many actions are
+pending and the last error. The Firestore service publishes this state on a
+broadcast stream, and the home screen subscribes to it to show the user a banner
+when there is cached or pending data.
+One limitation: atomic transactions used by purchaseProduct and donateProduct still
+need a live connection, because Firestore does not queue transactions offline. A
+purchase attempted offline fails with a clear error instead of appearing to succeed,
+which is the right behaviour for a payment.
+
 
 ## Caching Strategy(ies)
 
@@ -451,11 +572,54 @@ left as future work.
 
 ## Local Storage Strategy
 
-The Flutter app implements an explicit app-level local storage abstraction in the Model layer through the `LocalStorageServiceModel`. While Firestore provides implicit offline persistence, relying solely on it is insufficient for strict control over device resources. 
+The Flutter app uses the shared_preferences package as its local storage layer,
+wrapped in a single service called LocalStorageServiceModel. It is initialized at
+startup from CacheConfigurationModel.initialize(), together with the Firestore
+settings.
+shared_preferences was chosen because the data the app needs to keep on the device
+is small and structured: cached document snapshots, a product draft, a list of
+pending actions, the user's favorites, and the last selected category. This does not
+justify a full embedded database, and shared_preferences keeps every read and write
+asynchronous so the UI isolate is not blocked.
+LocalStorageServiceModel stores three kinds of data:
 
-* **Implementation:** The app utilizes `SharedPreferences` isolated strictly within `LocalStorageServiceModel`. 
-* **Persisted Data:** The local storage persists the product draft, pending offline actions (such as product creation and favorite toggles), and cached read models without storing sensitive credentials.
-* **Eventual Connectivity Sync:** The local storage maintains an offline queue for eventual connectivity. Pending actions are safely queued and managed by this service, and `FirebaseFirestoreServiceModel` automatically syncs this queue in the background when connectivity returns.
+Cached reads. Product lists, individual product details, categories and the
+current user are saved as JSON entries. Each entry is wrapped with a cachedAt and
+expiresAt timestamp, so the service can tell whether cached data is still fresh.
+Each data type has its own time-to-live: ten minutes for product lists, fifteen
+for product details, thirty for the user profile and twenty-four hours for
+categories.
+User preferences. The last category the user selected is stored as a plain string
+and restored the next time the home screen loads.
+Offline work. A product draft and a list of pending actions are stored so that
+work done offline is not lost. The pending actions list supports adding, updating,
+removing and de-duplicating entries by a dedupe key.
+
+The pending actions list is what makes offline writes possible, and it is described
+in more detail in the Eventual Connectivity section below.
+
+Multi-threading Strategy
+Flutter runs Dart code on a single UI isolate driven by an event loop, so the app
+does not use OS thread pools. Instead it relies on asynchronous, non-blocking I/O and
+parallel future composition so the UI isolate is never blocked.
+Every Firebase call in FirebaseFirestoreServiceViewModel and
+FirebaseAuthServiceViewModel is async/await. Network and disk work is handled off the
+UI by the platform, and the event loop keeps rendering frames while requests are in
+flight.
+The clearest example is ProductViewModel.loadHomeData(). The home screen needs four
+independent reads: the current user, the trending products, the product tags and the
+sync state. Instead of awaiting them one after another, they are launched together
+with Future.wait, so the four requests overlap and the screen's loading time depends
+on the slowest request rather than the sum of all four. ActivityView._loadData() uses
+the same pattern to fetch the user document and the user's products at once.
+ConnectivityServiceViewModel and the Firestore service both expose broadcast Streams,
+so connectivity changes and sync-state updates are delivered asynchronously and
+several widgets can listen without polling.
+The pending-actions sync also runs without blocking the UI: it is started with
+unawaited(syncPendingActions()) when the device reconnects, so the queue is replayed
+in the background while the rest of the app keeps responding. For CPU-bound work,
+Flutter's compute() helper, which spawns a separate isolate, would be the right tool,
+but the current aggregation is light enough that it is not needed yet.
 
 
 ## Multi-threading / Concurrency Strategy
@@ -489,7 +653,27 @@ The app utilizes an advanced two-layer caching mechanism to reduce redundant dat
 
 3. **Implicit Firestore Cache (Secondary):**
    In `main.dart`, we maintain `persistenceEnabled: true`. This serves as a secondary fallback layer ensuring that documents completely outside the app's primary caching logic (such as chat messages or previous profile views) remain accessible if the user loses connectivity abruptly.
-
+The caching strategy has three layers.
+The first layer is the Firestore persistent disk cache, configured in
+CacheConfigurationModel. Firestore keeps an on-device copy of every document the app
+reads, so repeated reads of the catalog, profile or activity can be served without
+the network.
+The second layer is the app's own cache inside LocalStorageServiceModel. Product
+lists, product details, categories and the current user are stored as JSON in
+shared_preferences, each entry tagged with a cachedAt and an expiresAt timestamp.
+When a screen loads, the product view model reads this cache first: if cached data
+exists it is shown immediately, and a ProductCacheState tells the UI whether the data
+is still fresh or may be out of date while the network refresh runs in the
+background. This gives the user instant content instead of an empty screen, and the
+per-type time-to-live (ten minutes for product lists, fifteen for details,
+twenty-four hours for categories, thirty minutes for the user) keeps stale data from
+living forever.
+The third layer is in-memory view-model state. Once a screen has its data, tag
+filtering and search run on the in-memory list through filterProducts, with no
+network or disk access, so filtering is instant as the user types.
+When data changes, the cache is kept consistent: creating a product adds it to the
+cached list, and invalidateProduct removes a product from both the detail cache and
+the list cache.
 ---
 
 ## Multi-threading Strategy
