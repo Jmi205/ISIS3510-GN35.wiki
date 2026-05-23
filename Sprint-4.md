@@ -18,7 +18,7 @@
 
 * **Checkout & Payment Simulation:** A checkout screen with UI masks for credit cards and payment simulation.
 * **Atomic Purchase Processing:** Backend integration using Firestore Batch transactions to simultaneously record the purchase, update the product status to "SOLD", and link the purchase to the buyer's profile securely.
-* **Offline Uploads (Eventual Connectivity):** Ability to queue new product listings when there is no internet connection.
+* **Online-only Product Publishing Restriction:** Product publishing actions that require backend communication and image upload are restricted when there is no internet connection, preventing incomplete uploads and inconsistent backend state.
 
 
 #### Sprint 4 (Current)
