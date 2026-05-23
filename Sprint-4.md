@@ -69,8 +69,14 @@
 2. **Background Queuing for Complex Writes:** For operations involving binary files (e.g., uploading a new product with images to Firebase Storage), we implemented Android **WorkManager**. When offline, the app saves the image URIs locally and enqueues an `UploadProductWorker` with a `NetworkType.CONNECTED` constraint. This guarantees that the user's effort is not lost, and the upload will execute transparently as soon as the OS detects a stable connection, even if the app is closed.
 
 ## Local storage Strategy(ies).
-* **Implementation:** We use DataStore to save user configurations such as the "Dark Mode" toggle and "Push Notifications" status. 
-* **Justification:** DataStore runs entirely on Kotlin Coroutines and exposes data as a reactive `Flow`. This guarantees that all read and write operations to the local disk are performed asynchronously, ensuring the Main UI Thread is never blocked, which aligns perfectly with our Clean Architecture and reactive Compose UI.
+
+The Kotlin app uses Jetpack DataStore as its main local storage mechanism for Sprint 4 features.
+
+* **Settings Storage:** DataStore is used to save user configurations such as the Dark Mode toggle and Push Notifications status. These preferences are persisted locally and exposed as reactive `Flow` values, allowing the UI to update automatically when the user changes a setting.
+
+* **Recently Viewed Products Storage:** DataStore is also used to persist a lightweight local cache of products opened by the user. The cached product metadata includes product id, name, price, image URL, brand, size, location, condition, style tags, owner id, view count, and last viewed timestamp.
+
+* **Justification:** DataStore works asynchronously and integrates naturally with Kotlin Coroutines and Flow. This prevents local disk operations from blocking the main UI thread and supports a reactive Compose UI. It also allows selected data to remain available when the device has no internet connection.
 
 ## Multi-threading Strategy(ies).
 * **Network Concurrency (I/O):** Instead of fetching data sequentially, we use `async` with `Dispatchers.IO` to launch parallel threads. This allows us to fetch both the "User Products" collection and the "User Purchases" collection from Firebase at the exact same time, drastically reducing loading times.
