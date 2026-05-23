@@ -745,31 +745,6 @@ network or disk access, so filtering is instant as the user types.
 When data changes, the cache is kept consistent: creating a product adds it to the
 cached list, and invalidateProduct removes a product from both the detail cache and
 the list cache.
----
-
-## Multi-threading Strategy
-
-Flutter runs Dart code on a single UI isolate driven by an event loop, so the app
-does not use OS thread pools. Instead it relies on asynchronous, non-blocking I/O and
-parallel future composition so the UI isolate is never blocked.
-
-Every Firebase call in FirebaseFirestoreServiceViewModel and
-FirebaseAuthServiceViewModel is async/await. Network and disk work is handled off the
-UI by the platform, and the event loop keeps rendering frames while requests are in
-flight.
-
-In ActivityView._loadData(), the user document and the user's products are fetched at
-the same time with Future.wait, instead of one after the other. The two independent
-network requests overlap, so the screen's loading time depends on the slower request
-rather than the sum of both.
-
-ConnectivityServiceViewModel exposes a broadcast Stream, so connectivity events are
-delivered asynchronously and several widgets can listen without polling.
-
-Some screens, such as HomeView._load(), still await requests one by one. For
-CPU-bound work, Flutter's compute() helper, which spawns a separate isolate, would be
-the right tool, but the current dashboard aggregation is light enough that it is not
-needed yet.
 
 # Repositories 
 - Kotlin: [Jmi205/SwappIO-Kotlin](https://github.com/Jmi205/SwappIO-Kotlin)
