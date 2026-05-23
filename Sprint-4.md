@@ -316,21 +316,3 @@ Some screens, such as HomeView._load(), still await requests one by one. For
 CPU-bound work, Flutter's compute() helper, which spawns a separate isolate, would be
 the right tool, but the current dashboard aggregation is light enough that it is not
 needed yet.
-
----
-
-## Caching Strategy
-
-The caching strategy has two layers.
-
-The primary layer is the Firestore persistent disk cache. As set in main.dart,
-Firestore keeps an on-device copy of every document the app reads. Repeated reads of
-the catalog, profile or activity are served from this cache instead of the network,
-which reduces latency and data usage and makes the app usable offline. This is the
-same mechanism used by the eventual connectivity strategy.
-
-The secondary layer is in-memory view-model state. Stateful views such as HomeView
-load their data once in initState and keep it in fields (_products, _tags,
-_favoriteIds). Tag filtering and search then work on this in-memory list:
-_filteredProducts recomputes locally with no network or disk access, so filtering is
-instant as the user types.
