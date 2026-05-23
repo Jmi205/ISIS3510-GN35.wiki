@@ -558,17 +558,17 @@ The features below are grouped by team member and organized by sprint to clearly
 
 ## App Evidence
 
-### 1. Administrative & Business Analytics Dashboard (Kevin Alvarez)
+### 1. Report Dashboard (Kevin Alvarez)
 As specified in our Analytics Stack design, global business intelligence metrics and high-level Business Questions (BQs) are strictly decoupled from the client application to protect sensitive data and optimize mobile performance. 
 
 The web-based Administrative Dashboard is built using `Streamlit` and integrates securely with Firebase via the `firebase-admin` SDK. It processes raw database collections using `Pandas` to deliver real-time operational insights:
 
-#### Real-time Analytics Stack & Category Demand (BQ6 & BQ15)
+#### Real-time Analytics Stack & Category Demand
 The administrative presentation layer renders dynamic Plotly visualizations mapping global style tag preferences and active product category distribution to understand marketplace trends.
 
 <img width="743" height="433" alt="image" src="https://github.com/user-attachments/assets/d1dc1eb7-d8d3-4125-a528-b683b516eeeb" />
 
-#### User Engagement Pipeline & Financial Ingestion (BQ9 & BQ10)
+#### User Engagement Pipeline & Financial Ingestion
 The pipeline monitors administrative metrics, mapping user interaction types (screen views, favorites, and real-time chat concurrency) alongside securely processed online transaction volumes.
 
 <img width="1449" height="368" alt="image" src="https://github.com/user-attachments/assets/6aa28e58-f483-4a96-be55-589e2f82bcac" />
@@ -581,7 +581,7 @@ To ensure high resilience under unstable network scenarios, the Flutter client a
 #### Context-Aware Feedback
 When connection is lost, the reactive UI architecture captures the state changes emitted by the centralized network provider, notifying the user through real-time feedback channels that they are browsing cached disk documents securely.
 
-**[ARRASTRA AQUÍ TU CAPTURA DE PANTALLA MÓVIL: Muestra el banner de conectividad o estado offline en el teléfono]**
+<img width="418" height="798" alt="image" src="https://github.com/user-attachments/assets/51764e85-92f5-4dd4-8471-cb3b80ca78e0" />
 
 ---
 ## Analytics Stack and Pipeline Architecture
